@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T21:36:45Z",
+  "lastUpdated": "2026-11-28T21:37:50Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -73495,7 +73495,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -73993,9 +73993,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 77,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Youssef Enriquez",
                 "teamName": "Alavés",
-                "text": null
+                "text": "Ángel Pérez"
               }
             ]
           }
