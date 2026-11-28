@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T21:28:01Z",
+  "lastUpdated": "2026-11-28T21:29:07Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -73493,10 +73493,10 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "0-2",
+          "result": "1-2",
           "state": "in",
-          "clock": "69'",
-          "statusText": "Second Half",
+          "clock": "70'",
+          "statusText": "In Progress",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
           "details": {
@@ -73942,6 +73942,15 @@
                 "playerName": "Selu Diallo",
                 "teamName": "Alavés",
                 "text": "Abde Rebbach"
+              },
+              {
+                "id": "55834497_19",
+                "type": "GOAL",
+                "minute": 69,
+                "extraTime": null,
+                "playerName": "Kylian Mbappé",
+                "teamName": "Real Madrid",
+                "text": null
               }
             ]
           }
@@ -77627,7 +77636,7 @@
     {
       "player": "Kylian Mbappé",
       "team": "Real Madrid",
-      "goals": 13,
+      "goals": 14,
       "penalties": 3
     },
     {
