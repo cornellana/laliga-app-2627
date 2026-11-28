@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T21:54:14Z",
+  "lastUpdated": "2026-11-28T21:55:19Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -73492,11 +73492,11 @@
           "away": "Alavés",
           "jornada": 14,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "1-2",
-          "state": "in",
-          "clock": "90'+5'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
           "details": {
