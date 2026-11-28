@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T20:24:12Z",
+  "lastUpdated": "2026-11-28T20:25:18Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -73495,7 +73495,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "23'",
+          "clock": "24'",
           "statusText": "First Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -73870,7 +73870,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "55826555_1",
+                "type": "GOAL",
+                "minute": 22,
+                "extraTime": null,
+                "playerName": "Toni Martínez",
+                "teamName": "Alavés",
+                "text": null
+              }
+            ]
           }
         }
       ]
@@ -78514,6 +78524,12 @@
     {
       "player": "Thomas Lemar",
       "team": "Elche",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Toni Martínez",
+      "team": "Alavés",
       "goals": 1,
       "penalties": null
     },
