@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T21:20:23Z",
+  "lastUpdated": "2026-11-28T21:21:28Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -73493,9 +73493,9 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "0-2",
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -73915,6 +73915,15 @@
                 "playerName": "Carlos Espí",
                 "teamName": "Real Madrid",
                 "text": "Arda Güler"
+              },
+              {
+                "id": "55832925_16",
+                "type": "GOAL",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "Ángel Pérez",
+                "teamName": "Alavés",
+                "text": null
               }
             ]
           }
@@ -78012,6 +78021,12 @@
       "penalties": null
     },
     {
+      "player": "Ángel Pérez",
+      "team": "Alavés",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Aaron Mayol",
       "team": "Valencia",
       "goals": 1,
@@ -78644,12 +78659,6 @@
     {
       "player": "Álvaro Carreras",
       "team": "Real Madrid",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Ángel Pérez",
-      "team": "Alavés",
       "goals": 1,
       "penalties": null
     }
