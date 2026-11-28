@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T21:49:51Z",
+  "lastUpdated": "2026-11-28T21:50:56Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -73495,7 +73495,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "90'+1'",
+          "clock": "90'+2'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -74020,7 +74020,7 @@
                 "type": "RED_CARD",
                 "minute": 88,
                 "extraTime": null,
-                "playerName": "Jude Bellingham",
+                "playerName": "Second yellow card to Jude Bellingham",
                 "teamName": "Real Madrid",
                 "text": null
               }
