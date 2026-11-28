@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T21:19:18Z",
+  "lastUpdated": "2026-11-28T21:20:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -73495,7 +73495,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "60'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -73903,9 +73903,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 59,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Ander Guevara",
                 "teamName": "Alavés",
-                "text": null
+                "text": "Denis Suárez"
+              },
+              {
+                "id": "55832853_15",
+                "type": "SUBSTITUTION",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": "Carlos Espí",
+                "teamName": "Real Madrid",
+                "text": "Arda Güler"
               }
             ]
           }
