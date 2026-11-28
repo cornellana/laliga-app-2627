@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T20:48:14Z",
+  "lastUpdated": "2026-11-28T21:05:03Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -73495,8 +73495,8 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "45'+1'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
           "details": {
@@ -73878,6 +73878,24 @@
                 "extraTime": null,
                 "playerName": "Toni Martínez",
                 "teamName": "Alavés",
+                "text": null
+              },
+              {
+                "id": "55830544_3",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Bernardo Silva",
+                "teamName": "Real Madrid",
+                "text": "Aurélien Tchouaméni"
+              },
+              {
+                "id": "55830618_4",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Real Madrid",
                 "text": null
               }
             ]
