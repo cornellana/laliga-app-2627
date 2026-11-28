@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T21:33:29Z",
+  "lastUpdated": "2026-11-28T21:34:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -73949,6 +73949,24 @@
                 "minute": 69,
                 "extraTime": null,
                 "playerName": "Kylian Mbappé",
+                "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "55835129_20",
+                "type": "YELLOW_CARD",
+                "minute": 74,
+                "extraTime": null,
+                "playerName": "Antonio Sivera",
+                "teamName": "Alavés",
+                "text": null
+              },
+              {
+                "id": "55835130_21",
+                "type": "YELLOW_CARD",
+                "minute": 74,
+                "extraTime": null,
+                "playerName": "Ibrahima Konaté",
                 "teamName": "Real Madrid",
                 "text": null
               }
