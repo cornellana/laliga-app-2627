@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T21:34:34Z",
+  "lastUpdated": "2026-11-28T21:35:40Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -73495,7 +73495,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "75'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -73968,6 +73968,24 @@
                 "extraTime": null,
                 "playerName": "Ibrahima Konaté",
                 "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "55835333_22",
+                "type": "YELLOW_CARD",
+                "minute": 74,
+                "extraTime": null,
+                "playerName": "Jude Bellingham",
+                "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "55835349_23",
+                "type": "YELLOW_CARD",
+                "minute": 75,
+                "extraTime": null,
+                "playerName": "Selu Diallo",
+                "teamName": "Alavés",
                 "text": null
               }
             ]
