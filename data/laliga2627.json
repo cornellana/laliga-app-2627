@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T21:23:39Z",
+  "lastUpdated": "2026-11-28T21:24:44Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -73495,7 +73495,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "64'",
+          "clock": "65'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -73922,6 +73922,24 @@
                 "minute": 61,
                 "extraTime": null,
                 "playerName": "Ángel Pérez",
+                "teamName": "Alavés",
+                "text": null
+              },
+              {
+                "id": "55833668_17",
+                "type": "SUBSTITUTION",
+                "minute": 64,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Alavés",
+                "text": null
+              },
+              {
+                "id": "55833669_18",
+                "type": "SUBSTITUTION",
+                "minute": 64,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Alavés",
                 "text": null
               }
