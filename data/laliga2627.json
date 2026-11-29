@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T17:35:53Z",
+  "lastUpdated": "2026-11-29T17:36:58Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75136,7 +75136,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "4'",
+          "clock": "5'",
           "statusText": "First Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -75511,7 +75511,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "55887003_3",
+                "type": "PENALTY",
+                "minute": 3,
+                "extraTime": null,
+                "playerName": "Georges Mikautadze",
+                "teamName": "Villarreal",
+                "text": null
+              }
+            ]
           }
         },
         {
@@ -79235,6 +79245,12 @@
       "penalties": null
     },
     {
+      "player": "Georges Mikautadze",
+      "team": "Villarreal",
+      "goals": 4,
+      "penalties": 2
+    },
+    {
       "player": "Giuliano Simeone",
       "team": "Atlético",
       "goals": 4,
@@ -79293,12 +79309,6 @@
       "team": "FC Barcelona",
       "goals": 3,
       "penalties": null
-    },
-    {
-      "player": "Georges Mikautadze",
-      "team": "Villarreal",
-      "goals": 3,
-      "penalties": 1
     },
     {
       "player": "Gonçalo Guedes",
