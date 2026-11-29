@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T16:33:26Z",
+  "lastUpdated": "2026-11-29T16:34:32Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74576,7 +74576,7 @@
           "done": false,
           "result": "1-3",
           "state": "in",
-          "clock": "56'",
+          "clock": "57'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -75004,6 +75004,15 @@
                 "extraTime": null,
                 "playerName": "Raphinha",
                 "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "55882713_9",
+                "type": "SUBSTITUTION",
+                "minute": 56,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Deportivo",
                 "text": null
               }
             ]
