@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T18:20:28Z",
+  "lastUpdated": "2026-11-29T18:36:13Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75136,8 +75136,8 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "45'+3'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
           "details": {
