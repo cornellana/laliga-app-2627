@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:25:24Z",
+  "lastUpdated": "2026-11-29T21:26:29Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75705,7 +75705,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "63'",
+          "clock": "64'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -76169,6 +76169,15 @@
                 "playerName": "Héctor Fort",
                 "teamName": "R. Sociedad",
                 "text": "Jon Aramburu"
+              },
+              {
+                "id": "55905292_12",
+                "type": "GOAL",
+                "minute": 64,
+                "extraTime": null,
+                "playerName": "Juan Iglesias",
+                "teamName": "Sevilla",
+                "text": null
               }
             ]
           }
@@ -80136,6 +80145,12 @@
       "penalties": 1
     },
     {
+      "player": "Juan Iglesias",
+      "team": "Sevilla",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Julián Alvarez",
       "team": "Atlético",
       "goals": 2,
@@ -80534,12 +80549,6 @@
     {
       "player": "João Cancelo",
       "team": "FC Barcelona",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Juan Iglesias",
-      "team": "Sevilla",
       "goals": 1,
       "penalties": null
     },
