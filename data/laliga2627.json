@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T17:02:51Z",
+  "lastUpdated": "2026-11-29T17:03:56Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74576,7 +74576,7 @@
           "done": false,
           "result": "1-4",
           "state": "in",
-          "clock": "85'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -75101,9 +75101,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 84,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Karim Adeyemi",
                 "teamName": "FC Barcelona",
-                "text": null
+                "text": "Anthony Gordon"
               }
             ]
           }
