@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T15:25:30Z",
+  "lastUpdated": "2026-11-29T15:26:35Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74574,9 +74574,9 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "1-1",
           "state": "in",
-          "clock": "9'",
+          "clock": "10'",
           "statusText": "First Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -74968,6 +74968,15 @@
                 "extraTime": null,
                 "playerName": "João Cancelo",
                 "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "55876806_3",
+                "type": "GOAL",
+                "minute": 9,
+                "extraTime": null,
+                "playerName": "Pierre-Emerick Aubameyang",
+                "teamName": "Deportivo",
                 "text": null
               }
             ]
@@ -78680,6 +78689,12 @@
       "penalties": 1
     },
     {
+      "player": "Pierre-Emerick Aubameyang",
+      "team": "Deportivo",
+      "goals": 6,
+      "penalties": null
+    },
+    {
       "player": "Álex Baena",
       "team": "Atlético",
       "goals": 6,
@@ -78694,12 +78709,6 @@
     {
       "player": "Jude Bellingham",
       "team": "Real Madrid",
-      "goals": 5,
-      "penalties": null
-    },
-    {
-      "player": "Pierre-Emerick Aubameyang",
-      "team": "Deportivo",
       "goals": 5,
       "penalties": null
     },
