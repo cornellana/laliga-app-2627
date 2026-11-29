@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:48:16Z",
+  "lastUpdated": "2026-11-29T21:49:22Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75705,7 +75705,7 @@
           "done": false,
           "result": "1-3",
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -76230,6 +76230,24 @@
                 "minute": 84,
                 "extraTime": null,
                 "playerName": "Youssouf Fofana",
+                "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "55907504_21",
+                "type": "YELLOW_CARD",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": "Youssouf Fofana",
+                "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "55907565_22",
+                "type": "YELLOW_CARD",
+                "minute": 86,
+                "extraTime": null,
+                "playerName": "Andrés Castrín",
                 "teamName": "Sevilla",
                 "text": null
               }
