@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:34:07Z",
+  "lastUpdated": "2026-11-29T21:35:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75705,7 +75705,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "72'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -76169,6 +76169,15 @@
                 "playerName": "Héctor Fort",
                 "teamName": "R. Sociedad",
                 "text": "Jon Aramburu"
+              },
+              {
+                "id": "55906029_14",
+                "type": "YELLOW_CARD",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": "Odysseas Vlachodimos",
+                "teamName": "Sevilla",
+                "text": null
               }
             ]
           }
