@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:54:50Z",
+  "lastUpdated": "2026-11-29T21:55:55Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75705,7 +75705,7 @@
           "done": false,
           "result": "2-3",
           "state": "in",
-          "clock": "90'+3'",
+          "clock": "90'+4'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -76265,9 +76265,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 90,
                 "extraTime": 2,
-                "playerName": null,
+                "playerName": "Arouna Sangante",
                 "teamName": "Sevilla",
-                "text": null
+                "text": "Youssouf Fofana"
               }
             ]
           }
