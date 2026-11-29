@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T19:15:28Z",
+  "lastUpdated": "2026-11-29T19:16:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75136,7 +75136,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "85'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -75652,7 +75652,7 @@
                 "type": "YELLOW_CARD",
                 "minute": 84,
                 "extraTime": null,
-                "playerName": "Carlos Macià",
+                "playerName": "Carlos Maciá",
                 "teamName": "Villarreal",
                 "text": null
               }
