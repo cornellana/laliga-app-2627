@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:35:12Z",
+  "lastUpdated": "2026-11-29T21:36:17Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75705,7 +75705,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "73'",
+          "clock": "74'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -76173,11 +76173,29 @@
               {
                 "id": "55906029_14",
                 "type": "YELLOW_CARD",
-                "minute": 72,
+                "minute": 71,
                 "extraTime": null,
                 "playerName": "Odysseas Vlachodimos",
                 "teamName": "Sevilla",
                 "text": null
+              },
+              {
+                "id": "55906181_15",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Arsen Zakharyan",
+                "teamName": "R. Sociedad",
+                "text": "Carlos Soler"
+              },
+              {
+                "id": "55906182_16",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Dani Díaz",
+                "teamName": "R. Sociedad",
+                "text": "Takefusa Kubo"
               }
             ]
           }
