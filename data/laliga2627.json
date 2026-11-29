@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:46:06Z",
+  "lastUpdated": "2026-11-29T21:47:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75703,9 +75703,9 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "1-2",
+          "result": "1-3",
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -76223,6 +76223,15 @@
                 "playerName": "Beñat Turrientes",
                 "teamName": "R. Sociedad",
                 "text": "Jon Gorrotxategi"
+              },
+              {
+                "id": "55907386_20",
+                "type": "GOAL",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": "Youssouf Fofana",
+                "teamName": "Sevilla",
+                "text": null
               }
             ]
           }
@@ -80256,6 +80265,12 @@
       "penalties": null
     },
     {
+      "player": "Youssouf Fofana",
+      "team": "Sevilla",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Ángel Pérez",
       "team": "Alavés",
       "goals": 2,
@@ -80884,12 +80899,6 @@
       "team": "Deportivo",
       "goals": 1,
       "penalties": 1
-    },
-    {
-      "player": "Youssouf Fofana",
-      "team": "Sevilla",
-      "goals": 1,
-      "penalties": null
     },
     {
       "player": "Yuri Berchiche",
