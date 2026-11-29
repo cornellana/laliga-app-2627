@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T17:36:58Z",
+  "lastUpdated": "2026-11-29T17:38:03Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75136,7 +75136,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "5'",
+          "clock": "6'",
           "statusText": "First Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -75331,7 +75331,7 @@
               ]
             },
             "awayLineup": {
-              "formation": "4-4-2",
+              "formation": "4-3-3",
               "players": [
                 {
                   "id": "119620",
@@ -75377,7 +75377,7 @@
                   "id": "255889",
                   "jersey": 18,
                   "name": "Pape Gueye",
-                  "position": "CM-L",
+                  "position": "CM",
                   "isStarter": true,
                   "events": null
                 },
@@ -75385,7 +75385,7 @@
                   "id": "415438",
                   "jersey": 16,
                   "name": "Carlos Macià",
-                  "position": "CM-R",
+                  "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
@@ -75393,23 +75393,7 @@
                   "id": "240623",
                   "jersey": 14,
                   "name": "Santi Comesaña",
-                  "position": "LM",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "284769",
-                  "jersey": 17,
-                  "name": "Tajon Buchanan",
                   "position": "RM",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "294039",
-                  "jersey": 21,
-                  "name": "Tani Oluwaseyi",
-                  "position": "CF-L",
                   "isStarter": true,
                   "events": null
                 },
@@ -75417,7 +75401,23 @@
                   "id": "300002",
                   "jersey": 9,
                   "name": "Georges Mikautadze",
-                  "position": "CF-R",
+                  "position": "F",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "294039",
+                  "jersey": 21,
+                  "name": "Tani Oluwaseyi",
+                  "position": "LF",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "284769",
+                  "jersey": 17,
+                  "name": "Tajon Buchanan",
+                  "position": "RF",
                   "isStarter": true,
                   "events": null
                 },
