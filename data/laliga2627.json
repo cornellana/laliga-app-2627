@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T17:11:33Z",
+  "lastUpdated": "2026-11-29T17:12:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74573,11 +74573,11 @@
           "away": "FC Barcelona",
           "jornada": 14,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "1-5",
-          "state": "in",
-          "clock": "90'+4'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Riazor",
           "venueCity": "La Coruña",
           "details": {
@@ -75111,6 +75111,15 @@
                 "minute": 90,
                 "extraTime": 1,
                 "playerName": "Raphinha",
+                "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "55885697_25",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 4,
+                "playerName": "Lamine Yamal",
                 "teamName": "FC Barcelona",
                 "text": null
               }
