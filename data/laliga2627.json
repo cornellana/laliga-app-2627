@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T20:06:21Z",
+  "lastUpdated": "2026-11-29T20:07:26Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75703,9 +75703,9 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "state": "in",
-          "clock": "2'",
+          "clock": "3'",
           "statusText": "First Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -76088,7 +76088,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "55897438_1",
+                "type": "GOAL",
+                "minute": 2,
+                "extraTime": null,
+                "playerName": "Félix Correia",
+                "teamName": "Sevilla",
+                "text": null
+              }
+            ]
           }
         }
       ]
@@ -79862,6 +79872,12 @@
       "penalties": null
     },
     {
+      "player": "Félix Correia",
+      "team": "Sevilla",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Gabriel Jesus",
       "team": "FC Barcelona",
       "goals": 3,
@@ -80026,12 +80042,6 @@
     {
       "player": "Enes Ünal",
       "team": "Getafe",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Félix Correia",
-      "team": "Sevilla",
       "goals": 2,
       "penalties": null
     },
