@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T19:13:18Z",
+  "lastUpdated": "2026-11-29T19:14:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75136,7 +75136,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "83'",
+          "clock": "84'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -75634,18 +75634,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 82,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Borja Iglesias",
                 "teamName": "Celta",
-                "text": null
+                "text": "Williot Swedberg"
               },
               {
                 "id": "55893547_27",
                 "type": "SUBSTITUTION",
                 "minute": 82,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Jones El Abdellaoui",
                 "teamName": "Celta",
-                "text": null
+                "text": "Hugo Álvarez"
               }
             ]
           }
