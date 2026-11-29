@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T20:41:14Z",
+  "lastUpdated": "2026-11-29T20:42:20Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75703,9 +75703,9 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "0-2",
           "state": "in",
-          "clock": "37'",
+          "clock": "39'",
           "statusText": "First Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -76095,6 +76095,15 @@
                 "minute": 2,
                 "extraTime": null,
                 "playerName": "Félix Correia",
+                "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "55901299_2",
+                "type": "GOAL",
+                "minute": 37,
+                "extraTime": null,
+                "playerName": "Rubén Vargas",
                 "teamName": "Sevilla",
                 "text": null
               }
@@ -80666,6 +80675,12 @@
     {
       "player": "Rubén García",
       "team": "Osasuna",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Rubén Vargas",
+      "team": "Sevilla",
       "goals": 1,
       "penalties": null
     },
