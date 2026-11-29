@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:24:19Z",
+  "lastUpdated": "2026-11-29T21:25:24Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75705,7 +75705,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "62'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -76142,6 +76142,33 @@
                 "playerName": "Luka Sucic",
                 "teamName": "R. Sociedad",
                 "text": null
+              },
+              {
+                "id": "55905120_9",
+                "type": "SUBSTITUTION",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "Giorgi Kochorashvili",
+                "teamName": "Sevilla",
+                "text": "Jon Guridi"
+              },
+              {
+                "id": "55905121_10",
+                "type": "SUBSTITUTION",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "Isaac Romero",
+                "teamName": "Sevilla",
+                "text": "Lucas Stassin"
+              },
+              {
+                "id": "55905122_11",
+                "type": "SUBSTITUTION",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "Héctor Fort",
+                "teamName": "R. Sociedad",
+                "text": "Jon Aramburu"
               }
             ]
           }
