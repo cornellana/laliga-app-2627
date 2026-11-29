@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:26:18Z",
+  "lastUpdated": "2026-11-29T14:27:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74043,7 +74043,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "69'",
+          "clock": "70'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74483,22 +74483,22 @@
                 "text": null
               },
               {
-                "id": "55869963_10",
+                "id": "55869964_10",
                 "type": "SUBSTITUTION",
                 "minute": 68,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "David Otorbi",
                 "teamName": "Valencia",
-                "text": null
+                "text": "Dani Raba"
               },
               {
-                "id": "55869964_11",
+                "id": "55869963_11",
                 "type": "SUBSTITUTION",
                 "minute": 68,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Hugo Duro",
                 "teamName": "Valencia",
-                "text": null
+                "text": "Guido Rodríguez"
               }
             ]
           }
