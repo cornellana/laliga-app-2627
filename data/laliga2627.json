@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T18:58:00Z",
+  "lastUpdated": "2026-11-29T18:59:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75136,8 +75136,8 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "67'",
-          "statusText": "Second Half",
+          "clock": "69'",
+          "statusText": "In Progress",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
           "details": {
@@ -75574,6 +75574,15 @@
                 "playerName": "Pablo Durán",
                 "teamName": "Celta",
                 "text": "Ferran Jutglà"
+              },
+              {
+                "id": "55892600_20",
+                "type": "SUBSTITUTION",
+                "minute": 67,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Celta",
+                "text": null
               }
             ]
           }
