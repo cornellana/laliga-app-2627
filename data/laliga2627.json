@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T15:37:25Z",
+  "lastUpdated": "2026-11-29T15:38:30Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74574,9 +74574,9 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "1-2",
           "state": "in",
-          "clock": "21'",
+          "clock": "22'",
           "statusText": "First Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -74977,6 +74977,15 @@
                 "extraTime": null,
                 "playerName": "Pierre-Emerick Aubameyang",
                 "teamName": "Deportivo",
+                "text": null
+              },
+              {
+                "id": "55878177_4",
+                "type": "GOAL",
+                "minute": 20,
+                "extraTime": null,
+                "playerName": "Dani Olmo",
+                "teamName": "FC Barcelona",
                 "text": null
               }
             ]
@@ -78929,6 +78938,12 @@
       "penalties": null
     },
     {
+      "player": "Dani Olmo",
+      "team": "FC Barcelona",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Dani Requena",
       "team": "Levante",
       "goals": 2,
@@ -79183,12 +79198,6 @@
     {
       "player": "Cristian Romero",
       "team": "Atlético",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Dani Olmo",
-      "team": "FC Barcelona",
       "goals": 1,
       "penalties": null
     },
