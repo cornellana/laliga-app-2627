@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T13:05:00Z",
+  "lastUpdated": "2026-11-29T13:06:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74043,7 +74043,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "4'",
+          "clock": "5'",
           "statusText": "First Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74238,7 +74238,7 @@
               ]
             },
             "awayLineup": {
-              "formation": "4-3-3",
+              "formation": "4-2-3-1",
               "players": [
                 {
                   "id": "191360",
@@ -74281,10 +74281,10 @@
                   "events": null
                 },
                 {
-                  "id": "286176",
-                  "jersey": 7,
-                  "name": "Jon Moncayola",
-                  "position": "CM",
+                  "id": "288760",
+                  "jersey": 10,
+                  "name": "Aimar Oroz",
+                  "position": "AM",
                   "isStarter": true,
                   "events": null
                 },
@@ -74297,9 +74297,9 @@
                   "events": null
                 },
                 {
-                  "id": "288760",
-                  "jersey": 10,
-                  "name": "Aimar Oroz",
+                  "id": "286176",
+                  "jersey": 7,
+                  "name": "Jon Moncayola",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
@@ -74316,7 +74316,7 @@
                   "id": "303906",
                   "jersey": 18,
                   "name": "Raúl Moro",
-                  "position": "LF",
+                  "position": "AM-L",
                   "isStarter": true,
                   "events": null
                 },
@@ -74324,7 +74324,7 @@
                   "id": "311969",
                   "jersey": 21,
                   "name": "Jonathan Dubasin",
-                  "position": "RF",
+                  "position": "AM-R",
                   "isStarter": true,
                   "events": null
                 },
