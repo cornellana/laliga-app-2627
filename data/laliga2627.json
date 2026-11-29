@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:43:47Z",
+  "lastUpdated": "2026-11-29T14:44:53Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74043,7 +74043,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74532,9 +74532,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 86,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Aimar Blázquez",
                 "teamName": "Valencia",
-                "text": null
+                "text": "Umar Sadiq"
               }
             ]
           }
