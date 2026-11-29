@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:06:54Z",
+  "lastUpdated": "2026-11-29T21:07:59Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75705,8 +75705,8 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "45'+2'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
           "details": {
@@ -75754,10 +75754,18 @@
                   "events": null
                 },
                 {
+                  "id": "306263",
+                  "jersey": 24,
+                  "name": "Luka Sucic",
+                  "position": "AM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
                   "id": "235072",
                   "jersey": 18,
                   "name": "Carlos Soler",
-                  "position": "CM-L",
+                  "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
@@ -75765,22 +75773,6 @@
                   "id": "388601",
                   "jersey": 4,
                   "name": "Jon Gorrotxategi",
-                  "position": "CM-R",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "213141",
-                  "jersey": 11,
-                  "name": "Gonçalo Guedes",
-                  "position": "LM",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "256587",
-                  "jersey": 14,
-                  "name": "Takefusa Kubo",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
@@ -75789,15 +75781,23 @@
                   "id": "341367",
                   "jersey": 9,
                   "name": "Orri Óskarsson",
-                  "position": "CF-L",
+                  "position": "F",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "306263",
-                  "jersey": 24,
-                  "name": "Luka Sucic",
-                  "position": "CF-R",
+                  "id": "213141",
+                  "jersey": 11,
+                  "name": "Gonçalo Guedes",
+                  "position": "AM-L",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "256587",
+                  "jersey": 14,
+                  "name": "Takefusa Kubo",
+                  "position": "AM-R",
                   "isStarter": true,
                   "events": null
                 },
@@ -76115,6 +76115,15 @@
                 "playerName": "Kike Salas",
                 "teamName": "Sevilla",
                 "text": null
+              },
+              {
+                "id": "55903442_5",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Mikel Oyarzabal",
+                "teamName": "R. Sociedad",
+                "text": "Orri Óskarsson"
               }
             ]
           }
