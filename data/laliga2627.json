@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T19:25:16Z",
+  "lastUpdated": "2026-11-29T19:26:22Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75136,7 +75136,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "90'+5'",
+          "clock": "90'+6'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -75681,6 +75681,15 @@
                 "extraTime": 1,
                 "playerName": "Ayoze Pérez",
                 "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "55894657_32",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 5,
+                "playerName": "Marcos Alonso",
+                "teamName": "Celta",
                 "text": null
               }
             ]
