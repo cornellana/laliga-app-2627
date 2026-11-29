@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T20:48:53Z",
+  "lastUpdated": "2026-11-29T20:49:58Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75705,7 +75705,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "45'",
+          "clock": "45'+1'",
           "statusText": "First Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -75951,17 +75951,17 @@
                   "events": null
                 },
                 {
-                  "id": "277307",
-                  "jersey": 24,
-                  "name": "Youssouf Fofana",
+                  "id": "282289",
+                  "jersey": 6,
+                  "name": "Lucien Agoumé",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "282289",
-                  "jersey": 6,
-                  "name": "Lucien Agoumé",
+                  "id": "277307",
+                  "jersey": 24,
+                  "name": "Youssouf Fofana",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
@@ -76112,7 +76112,7 @@
                 "type": "YELLOW_CARD",
                 "minute": 44,
                 "extraTime": null,
-                "playerName": "Enrique Salas",
+                "playerName": "Kike Salas",
                 "teamName": "Sevilla",
                 "text": null
               }
