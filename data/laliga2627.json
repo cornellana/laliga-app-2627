@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:41:45Z",
+  "lastUpdated": "2026-11-29T21:42:50Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75705,7 +75705,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -76196,6 +76196,24 @@
                 "playerName": "Dani Díaz",
                 "teamName": "R. Sociedad",
                 "text": "Takefusa Kubo"
+              },
+              {
+                "id": "55906946_17",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Peque Fernández",
+                "teamName": "Sevilla",
+                "text": "Félix Correia"
+              },
+              {
+                "id": "55906947_18",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Chidera Ejuke",
+                "teamName": "Sevilla",
+                "text": "Rubén Vargas"
               }
             ]
           }
