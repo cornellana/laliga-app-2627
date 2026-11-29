@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:25:12Z",
+  "lastUpdated": "2026-11-29T14:26:18Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74043,7 +74043,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74480,6 +74480,24 @@
                 "extraTime": null,
                 "playerName": "Rubén García",
                 "teamName": "Osasuna",
+                "text": null
+              },
+              {
+                "id": "55869963_10",
+                "type": "SUBSTITUTION",
+                "minute": 68,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "55869964_11",
+                "type": "SUBSTITUTION",
+                "minute": 68,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Valencia",
                 "text": null
               }
             ]
