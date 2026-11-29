@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T22:00:15Z",
+  "lastUpdated": "2026-11-29T22:01:21Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75702,11 +75702,11 @@
           "away": "Sevilla",
           "jornada": 14,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "2-4",
-          "state": "in",
-          "clock": "90'+8'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
           "details": {
