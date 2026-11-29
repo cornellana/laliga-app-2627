@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:29:34Z",
+  "lastUpdated": "2026-11-29T14:30:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74043,7 +74043,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "72'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74499,6 +74499,15 @@
                 "playerName": "Hugo Duro",
                 "teamName": "Valencia",
                 "text": "Guido Rodríguez"
+              },
+              {
+                "id": "55870502_12",
+                "type": "SUBSTITUTION",
+                "minute": 71,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Osasuna",
+                "text": null
               }
             ]
           }
