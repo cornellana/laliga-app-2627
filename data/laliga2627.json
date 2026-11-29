@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T16:45:27Z",
+  "lastUpdated": "2026-11-29T16:46:31Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74576,7 +74576,7 @@
           "done": false,
           "result": "1-3",
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -75047,18 +75047,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 65,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Andreas Christensen",
                 "teamName": "FC Barcelona",
-                "text": null
+                "text": "Frenkie de Jong because of an injury"
               },
               {
                 "id": "55883506_14",
                 "type": "SUBSTITUTION",
                 "minute": 65,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Jules Koundé",
                 "teamName": "FC Barcelona",
-                "text": null
+                "text": "Eric García"
               }
             ]
           }
