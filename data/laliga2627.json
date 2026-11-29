@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T18:44:54Z",
+  "lastUpdated": "2026-11-29T18:46:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75134,9 +75134,9 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "1-2",
           "state": "in",
-          "clock": "54'",
+          "clock": "56'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -75562,7 +75562,7 @@
                 "type": "GOAL",
                 "minute": 54,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Georges Mikautadze",
                 "teamName": "Villarreal",
                 "text": null
               }
@@ -79278,6 +79278,12 @@
       "penalties": 2
     },
     {
+      "player": "Georges Mikautadze",
+      "team": "Villarreal",
+      "goals": 5,
+      "penalties": 2
+    },
+    {
       "player": "Jude Bellingham",
       "team": "Real Madrid",
       "goals": 5,
@@ -79288,12 +79294,6 @@
       "team": "Levante",
       "goals": 5,
       "penalties": null
-    },
-    {
-      "player": "Georges Mikautadze",
-      "team": "Villarreal",
-      "goals": 4,
-      "penalties": 2
     },
     {
       "player": "Giuliano Simeone",
