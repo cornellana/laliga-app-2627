@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T18:02:00Z",
+  "lastUpdated": "2026-11-29T18:03:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75134,9 +75134,9 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "1-1",
           "state": "in",
-          "clock": "30'",
+          "clock": "31'",
           "statusText": "First Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -75528,6 +75528,15 @@
                 "extraTime": null,
                 "playerName": "Santi Comesaña",
                 "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "55889028_5",
+                "type": "GOAL",
+                "minute": 30,
+                "extraTime": null,
+                "playerName": "Ferran Jutglà",
+                "teamName": "Celta",
                 "text": null
               }
             ]
@@ -79314,6 +79323,12 @@
       "penalties": null
     },
     {
+      "player": "Ferran Jutglà",
+      "team": "Celta",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Gabriel Jesus",
       "team": "FC Barcelona",
       "goals": 3,
@@ -79478,12 +79493,6 @@
     {
       "player": "Enes Ünal",
       "team": "Getafe",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Ferran Jutglà",
-      "team": "Celta",
       "goals": 2,
       "penalties": null
     },
