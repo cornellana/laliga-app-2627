@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T19:01:17Z",
+  "lastUpdated": "2026-11-29T19:02:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75136,7 +75136,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "71'",
+          "clock": "72'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -75583,6 +75583,15 @@
                 "playerName": "Hugo Burcio",
                 "teamName": "Celta",
                 "text": "Javi Rueda"
+              },
+              {
+                "id": "55892725_21",
+                "type": "SUBSTITUTION",
+                "minute": 71,
+                "extraTime": null,
+                "playerName": "Iago Aspas",
+                "teamName": "Celta",
+                "text": "Andrés Antañón"
               }
             ]
           }
