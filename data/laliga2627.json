@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T19:12:13Z",
+  "lastUpdated": "2026-11-29T19:13:18Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75136,8 +75136,8 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "82'",
-          "statusText": "In Progress",
+          "clock": "83'",
+          "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
           "details": {
@@ -75627,6 +75627,24 @@
                 "extraTime": null,
                 "playerName": "Santiago Mouriño",
                 "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "55893546_26",
+                "type": "SUBSTITUTION",
+                "minute": 82,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Celta",
+                "text": null
+              },
+              {
+                "id": "55893547_27",
+                "type": "SUBSTITUTION",
+                "minute": 82,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Celta",
                 "text": null
               }
             ]
