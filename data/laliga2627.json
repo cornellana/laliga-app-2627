@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T16:24:45Z",
+  "lastUpdated": "2026-11-29T16:25:50Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74576,7 +74576,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "47'",
+          "clock": "48'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -74822,17 +74822,17 @@
                   "events": null
                 },
                 {
-                  "id": "227765",
-                  "jersey": 20,
-                  "name": "Dani Olmo",
+                  "id": "250465",
+                  "jersey": 8,
+                  "name": "Pedri",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "250465",
-                  "jersey": 8,
-                  "name": "Pedri",
+                  "id": "227765",
+                  "jersey": 20,
+                  "name": "Dani Olmo",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
