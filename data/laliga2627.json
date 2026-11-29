@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:17:34Z",
+  "lastUpdated": "2026-11-29T14:18:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74043,7 +74043,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "60'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74463,6 +74463,15 @@
                 "playerName": "Arnaut Danjuma",
                 "teamName": "Valencia",
                 "text": "Luis Rioja"
+              },
+              {
+                "id": "55868861_8",
+                "type": "YELLOW_CARD",
+                "minute": 59,
+                "extraTime": null,
+                "playerName": "Aimar Oroz",
+                "teamName": "Osasuna",
+                "text": null
               }
             ]
           }
