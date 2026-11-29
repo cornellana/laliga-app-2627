@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:16:28Z",
+  "lastUpdated": "2026-11-29T14:17:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74043,7 +74043,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74445,6 +74445,24 @@
                 "playerName": "Luis Rioja",
                 "teamName": "Valencia",
                 "text": null
+              },
+              {
+                "id": "55868657_6",
+                "type": "SUBSTITUTION",
+                "minute": 58,
+                "extraTime": null,
+                "playerName": "Rubén García",
+                "teamName": "Osasuna",
+                "text": "Jonathan Dubasin"
+              },
+              {
+                "id": "55868658_7",
+                "type": "SUBSTITUTION",
+                "minute": 58,
+                "extraTime": null,
+                "playerName": "Arnaut Danjuma",
+                "teamName": "Valencia",
+                "text": "Luis Rioja"
               }
             ]
           }
