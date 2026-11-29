@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T13:43:06Z",
+  "lastUpdated": "2026-11-29T13:44:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74043,7 +74043,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "42'",
+          "clock": "43'",
           "statusText": "First Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74435,6 +74435,15 @@
                 "extraTime": null,
                 "playerName": "Moi Gómez",
                 "teamName": "Osasuna",
+                "text": null
+              },
+              {
+                "id": "55865897_3",
+                "type": "YELLOW_CARD",
+                "minute": 42,
+                "extraTime": null,
+                "playerName": "Luis Rioja",
+                "teamName": "Valencia",
                 "text": null
               }
             ]
