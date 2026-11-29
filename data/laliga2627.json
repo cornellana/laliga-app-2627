@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:21:56Z",
+  "lastUpdated": "2026-11-29T14:23:02Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74043,7 +74043,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "65'",
+          "clock": "66'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74478,7 +74478,7 @@
                 "type": "GOAL",
                 "minute": 63,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Rubén García",
                 "teamName": "Osasuna",
                 "text": null
               }
@@ -79086,6 +79086,12 @@
     {
       "player": "Roy Revivo",
       "team": "Elche",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Rubén García",
+      "team": "Osasuna",
       "goals": 1,
       "penalties": null
     },
