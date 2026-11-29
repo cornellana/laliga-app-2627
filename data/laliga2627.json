@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T16:59:34Z",
+  "lastUpdated": "2026-11-29T17:00:40Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74576,7 +74576,7 @@
           "done": false,
           "result": "1-3",
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -75077,6 +75077,15 @@
                 "playerName": "Diego Villares",
                 "teamName": "Deportivo",
                 "text": "Lorenzo Amatucci"
+              },
+              {
+                "id": "55884649_21",
+                "type": "SUBSTITUTION",
+                "minute": 81,
+                "extraTime": null,
+                "playerName": "Zakaria Eddahchouri",
+                "teamName": "Deportivo",
+                "text": "Bil Nsongo"
               }
             ]
           }
