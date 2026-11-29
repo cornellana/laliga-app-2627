@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:11:15Z",
+  "lastUpdated": "2026-11-29T21:12:20Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75703,9 +75703,9 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "0-2",
+          "result": "1-2",
           "state": "in",
-          "clock": "49'",
+          "clock": "50'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -76131,6 +76131,15 @@
                 "minute": 46,
                 "extraTime": null,
                 "playerName": "Jon Aramburu",
+                "teamName": "R. Sociedad",
+                "text": null
+              },
+              {
+                "id": "55903895_8",
+                "type": "GOAL",
+                "minute": 49,
+                "extraTime": null,
+                "playerName": "Luka Sucic",
                 "teamName": "R. Sociedad",
                 "text": null
               }
@@ -79842,6 +79851,12 @@
       "penalties": null
     },
     {
+      "player": "Luka Sucic",
+      "team": "R. Sociedad",
+      "goals": 5,
+      "penalties": null
+    },
+    {
       "player": "Roger Brugué",
       "team": "Levante",
       "goals": 5,
@@ -79856,12 +79871,6 @@
     {
       "player": "Iván Romero",
       "team": "Levante",
-      "goals": 4,
-      "penalties": null
-    },
-    {
-      "player": "Luka Sucic",
-      "team": "R. Sociedad",
       "goals": 4,
       "penalties": null
     },
