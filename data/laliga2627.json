@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T17:38:03Z",
+  "lastUpdated": "2026-11-29T17:39:08Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75136,7 +75136,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "6'",
+          "clock": "7'",
           "statusText": "First Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -75374,17 +75374,17 @@
                   "events": null
                 },
                 {
-                  "id": "255889",
-                  "jersey": 18,
-                  "name": "Pape Gueye",
+                  "id": "415438",
+                  "jersey": 16,
+                  "name": "Carlos Macià",
                   "position": "CM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "415438",
-                  "jersey": 16,
-                  "name": "Carlos Macià",
+                  "id": "255889",
+                  "jersey": 18,
+                  "name": "Pape Gueye",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
