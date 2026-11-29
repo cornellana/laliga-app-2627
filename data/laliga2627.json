@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T17:42:24Z",
+  "lastUpdated": "2026-11-29T17:43:29Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75136,7 +75136,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "10'",
+          "clock": "11'",
           "statusText": "First Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -75518,6 +75518,15 @@
                 "minute": 3,
                 "extraTime": null,
                 "playerName": "Georges Mikautadze",
+                "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "55887581_4",
+                "type": "YELLOW_CARD",
+                "minute": 10,
+                "extraTime": null,
+                "playerName": "Santi Comesaña",
                 "teamName": "Villarreal",
                 "text": null
               }
