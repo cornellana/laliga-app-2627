@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:20:50Z",
+  "lastUpdated": "2026-11-29T14:21:56Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74041,9 +74041,9 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "state": "in",
-          "clock": "64'",
+          "clock": "65'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74470,6 +74470,15 @@
                 "minute": 59,
                 "extraTime": null,
                 "playerName": "Aimar Oroz",
+                "teamName": "Osasuna",
+                "text": null
+              },
+              {
+                "id": "55869371_9",
+                "type": "GOAL",
+                "minute": 63,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Osasuna",
                 "text": null
               }
