@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T15:40:40Z",
+  "lastUpdated": "2026-11-29T15:41:45Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74576,7 +74576,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "24'",
+          "clock": "25'",
           "statusText": "First Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -74986,6 +74986,15 @@
                 "extraTime": null,
                 "playerName": "Dani Olmo",
                 "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "55878670_5",
+                "type": "YELLOW_CARD",
+                "minute": 23,
+                "extraTime": null,
+                "playerName": "Giacomo Quagliata",
+                "teamName": "Deportivo",
                 "text": null
               }
             ]
