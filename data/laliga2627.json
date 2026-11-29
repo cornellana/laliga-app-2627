@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:31:45Z",
+  "lastUpdated": "2026-11-29T14:32:51Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74041,9 +74041,9 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "1-1",
           "state": "in",
-          "clock": "74'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74508,6 +74508,15 @@
                 "playerName": "Lucas Torró",
                 "teamName": "Osasuna",
                 "text": "Aimar Oroz"
+              },
+              {
+                "id": "55870631_13",
+                "type": "GOAL",
+                "minute": 74,
+                "extraTime": null,
+                "playerName": "Hugo Duro",
+                "teamName": "Valencia",
+                "text": null
               }
             ]
           }
@@ -78801,6 +78810,12 @@
     {
       "player": "Gerard Martín",
       "team": "FC Barcelona",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Hugo Duro",
+      "team": "Valencia",
       "goals": 1,
       "penalties": null
     },
