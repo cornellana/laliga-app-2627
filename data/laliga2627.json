@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:45:58Z",
+  "lastUpdated": "2026-11-29T14:47:04Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74041,9 +74041,9 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "1-2",
           "state": "in",
-          "clock": "88'",
+          "clock": "89'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74537,31 +74537,40 @@
                 "text": "Umar Sadiq"
               },
               {
-                "id": "55872431_16",
+                "id": "55872432_16",
                 "type": "SUBSTITUTION",
-                "minute": 87,
-                "extraTime": null,
-                "playerName": "Raúl García",
-                "teamName": "Osasuna",
-                "text": "Ante Budimir"
-              },
-              {
-                "id": "55872432_17",
-                "type": "SUBSTITUTION",
-                "minute": 87,
+                "minute": 86,
                 "extraTime": null,
                 "playerName": "Asier Osambela",
                 "teamName": "Osasuna",
                 "text": "Jon Moncayola"
               },
               {
-                "id": "55872433_18",
+                "id": "55872433_17",
                 "type": "SUBSTITUTION",
-                "minute": 87,
+                "minute": 86,
                 "extraTime": null,
                 "playerName": "Iker Muñoz",
                 "teamName": "Osasuna",
                 "text": "Moi Gómez"
+              },
+              {
+                "id": "55872431_18",
+                "type": "SUBSTITUTION",
+                "minute": 86,
+                "extraTime": null,
+                "playerName": "Raúl García",
+                "teamName": "Osasuna",
+                "text": "Ante Budimir"
+              },
+              {
+                "id": "55872528_19",
+                "type": "GOAL",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Asier Osambela",
+                "teamName": "Osasuna",
+                "text": null
               }
             ]
           }
@@ -78505,6 +78514,12 @@
       "penalties": null
     },
     {
+      "player": "Asier Osambela",
+      "team": "Osasuna",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Bil Nsongo",
       "team": "Deportivo",
       "goals": 2,
@@ -78711,12 +78726,6 @@
     {
       "player": "Arsen Zakharyan",
       "team": "R. Sociedad",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Asier Osambela",
-      "team": "Osasuna",
       "goals": 1,
       "penalties": null
     },
