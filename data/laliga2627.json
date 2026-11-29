@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T14:44:53Z",
+  "lastUpdated": "2026-11-29T14:45:58Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74043,7 +74043,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "87'",
+          "clock": "88'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74535,6 +74535,33 @@
                 "playerName": "Aimar Blázquez",
                 "teamName": "Valencia",
                 "text": "Umar Sadiq"
+              },
+              {
+                "id": "55872431_16",
+                "type": "SUBSTITUTION",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": "Raúl García",
+                "teamName": "Osasuna",
+                "text": "Ante Budimir"
+              },
+              {
+                "id": "55872432_17",
+                "type": "SUBSTITUTION",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": "Asier Osambela",
+                "teamName": "Osasuna",
+                "text": "Jon Moncayola"
+              },
+              {
+                "id": "55872433_18",
+                "type": "SUBSTITUTION",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": "Iker Muñoz",
+                "teamName": "Osasuna",
+                "text": "Moi Gómez"
               }
             ]
           }
