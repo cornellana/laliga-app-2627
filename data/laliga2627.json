@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T13:13:42Z",
+  "lastUpdated": "2026-11-29T13:14:48Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74043,7 +74043,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "12'",
+          "clock": "13'",
           "statusText": "First Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -74418,7 +74418,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "55864106_1",
+                "type": "YELLOW_CARD",
+                "minute": 12,
+                "extraTime": null,
+                "playerName": "Guido Rodríguez",
+                "teamName": "Valencia",
+                "text": null
+              }
+            ]
           }
         },
         {
