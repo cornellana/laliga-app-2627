@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T15:22:13Z",
+  "lastUpdated": "2026-11-29T15:23:19Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74576,7 +74576,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "6'",
+          "clock": "7'",
           "statusText": "First Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -74958,6 +74958,15 @@
                 "minute": 2,
                 "extraTime": null,
                 "playerName": "Lamine Yamal",
+                "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "55876233_2",
+                "type": "YELLOW_CARD",
+                "minute": 5,
+                "extraTime": null,
+                "playerName": "João Cancelo",
                 "teamName": "FC Barcelona",
                 "text": null
               }
