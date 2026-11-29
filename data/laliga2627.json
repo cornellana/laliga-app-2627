@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T16:35:38Z",
+  "lastUpdated": "2026-11-29T16:36:44Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74576,7 +74576,7 @@
           "done": false,
           "result": "1-3",
           "state": "in",
-          "clock": "58'",
+          "clock": "59'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -75032,6 +75032,15 @@
                 "playerName": "Gavi",
                 "teamName": "FC Barcelona",
                 "text": "João Cancelo"
+              },
+              {
+                "id": "55882970_12",
+                "type": "SUBSTITUTION",
+                "minute": 57,
+                "extraTime": null,
+                "playerName": "Rodri",
+                "teamName": "FC Barcelona",
+                "text": "Dani Olmo"
               }
             ]
           }
