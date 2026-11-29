@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T16:34:32Z",
+  "lastUpdated": "2026-11-29T16:35:38Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74576,7 +74576,7 @@
           "done": false,
           "result": "1-3",
           "state": "in",
-          "clock": "57'",
+          "clock": "58'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -75011,9 +75011,27 @@
                 "type": "SUBSTITUTION",
                 "minute": 56,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Adama Traoré",
                 "teamName": "Deportivo",
-                "text": null
+                "text": "Giacomo Quagliata"
+              },
+              {
+                "id": "55882851_10",
+                "type": "SUBSTITUTION",
+                "minute": 56,
+                "extraTime": null,
+                "playerName": "Mario Soriano",
+                "teamName": "Deportivo",
+                "text": "Yeremay Hernández"
+              },
+              {
+                "id": "55882852_11",
+                "type": "SUBSTITUTION",
+                "minute": 57,
+                "extraTime": null,
+                "playerName": "Gavi",
+                "teamName": "FC Barcelona",
+                "text": "João Cancelo"
               }
             ]
           }
