@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T18:42:44Z",
+  "lastUpdated": "2026-11-29T18:43:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75136,7 +75136,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "52'",
+          "clock": "53'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -75547,6 +75547,15 @@
                 "playerName": "Georges Mikautadze",
                 "teamName": "Villarreal",
                 "text": null
+              },
+              {
+                "id": "55891728_15",
+                "type": "SUBSTITUTION",
+                "minute": 51,
+                "extraTime": null,
+                "playerName": "Santiago Mouriño",
+                "teamName": "Villarreal",
+                "text": "Renato Veiga because of an injury"
               }
             ]
           }
