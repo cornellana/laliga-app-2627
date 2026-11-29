@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T17:10:28Z",
+  "lastUpdated": "2026-11-29T17:11:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74576,7 +74576,7 @@
           "done": false,
           "result": "1-5",
           "state": "in",
-          "clock": "90'+3'",
+          "clock": "90'+4'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -75110,7 +75110,7 @@
                 "type": "GOAL",
                 "minute": 90,
                 "extraTime": 1,
-                "playerName": null,
+                "playerName": "Raphinha",
                 "teamName": "FC Barcelona",
                 "text": null
               }
@@ -78754,7 +78754,7 @@
     {
       "player": "Raphinha",
       "team": "FC Barcelona",
-      "goals": 17,
+      "goals": 18,
       "penalties": 3
     },
     {
