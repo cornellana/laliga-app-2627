@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T15:18:57Z",
+  "lastUpdated": "2026-11-29T15:20:02Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74574,9 +74574,9 @@
           "jornada": 14,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "state": "in",
-          "clock": "2'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -74951,7 +74951,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "55875840_1",
+                "type": "GOAL",
+                "minute": 2,
+                "extraTime": null,
+                "playerName": "Lamine Yamal",
+                "teamName": "FC Barcelona",
+                "text": null
+              }
+            ]
           }
         },
         {
@@ -78609,7 +78619,7 @@
     {
       "player": "Lamine Yamal",
       "team": "FC Barcelona",
-      "goals": 10,
+      "goals": 11,
       "penalties": 1
     },
     {
