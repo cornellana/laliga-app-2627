@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:09:06Z",
+  "lastUpdated": "2026-11-29T21:10:10Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75705,7 +75705,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "47'",
+          "clock": "48'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -76124,6 +76124,15 @@
                 "playerName": "Mikel Oyarzabal",
                 "teamName": "R. Sociedad",
                 "text": "Orri Óskarsson"
+              },
+              {
+                "id": "55903607_7",
+                "type": "YELLOW_CARD",
+                "minute": 46,
+                "extraTime": null,
+                "playerName": "Jon Aramburu",
+                "teamName": "R. Sociedad",
+                "text": null
               }
             ]
           }
