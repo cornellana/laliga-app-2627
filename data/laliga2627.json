@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T16:44:22Z",
+  "lastUpdated": "2026-11-29T16:45:27Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -74576,7 +74576,7 @@
           "done": false,
           "result": "1-3",
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -75041,6 +75041,24 @@
                 "playerName": "Rodri",
                 "teamName": "FC Barcelona",
                 "text": "Dani Olmo"
+              },
+              {
+                "id": "55883505_13",
+                "type": "SUBSTITUTION",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "55883506_14",
+                "type": "SUBSTITUTION",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "FC Barcelona",
+                "text": null
               }
             ]
           }
