@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T18:43:49Z",
+  "lastUpdated": "2026-11-29T18:44:54Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -75136,7 +75136,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "53'",
+          "clock": "54'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -75556,6 +75556,15 @@
                 "playerName": "Santiago Mouriño",
                 "teamName": "Villarreal",
                 "text": "Renato Veiga because of an injury"
+              },
+              {
+                "id": "55891838_18",
+                "type": "GOAL",
+                "minute": 54,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Villarreal",
+                "text": null
               }
             ]
           }
