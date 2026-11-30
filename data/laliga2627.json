@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T22:01:21Z",
+  "lastUpdated": "2026-11-30T11:45:35Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76735,14 +76735,14 @@
       ]
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-19",
       "jornada": 17,
       "games": [
         {
-          "id": "401882766",
-          "time": "21:00",
-          "home": "Alavés",
-          "away": "Elche",
+          "id": "401882758",
+          "time": "14:00",
+          "home": "Sevilla",
+          "away": "Racing",
           "jornada": 17,
           "tv": null,
           "done": false,
@@ -76750,15 +76750,15 @@
           "state": "pre",
           "clock": null,
           "statusText": null,
-          "stadium": "Mendizorrotza",
-          "venueCity": "Vitoria-Gasteiz",
+          "stadium": "Ramón Sánchez Pizjuán Stadium",
+          "venueCity": "Sevilla",
           "details": null
         },
         {
-          "id": "401882765",
-          "time": "21:00",
-          "home": "Athletic",
-          "away": "Betis",
+          "id": "401882757",
+          "time": "16:15",
+          "home": "Valencia",
+          "away": "Espanyol",
           "jornada": 17,
           "tv": null,
           "done": false,
@@ -76766,8 +76766,24 @@
           "state": "pre",
           "clock": null,
           "statusText": null,
-          "stadium": "San Mamés",
-          "venueCity": "Bilbao",
+          "stadium": "Mestalla Stadium",
+          "venueCity": "Manises",
+          "details": null
+        },
+        {
+          "id": "401882760",
+          "time": "18:30",
+          "home": "Osasuna",
+          "away": "Villarreal",
+          "jornada": 17,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "El Sadar",
+          "venueCity": "Pamplona",
           "details": null
         },
         {
@@ -76785,10 +76801,32 @@
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "jornada": 17,
+      "games": [
+        {
+          "id": "401882759",
+          "time": "14:00",
+          "home": "Rayo",
+          "away": "Málaga",
+          "jornada": 17,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "Estadio de Vallecas",
+          "venueCity": "Madrid",
+          "details": null
         },
         {
           "id": "401882764",
-          "time": "21:00",
+          "time": "16:15",
           "home": "Celta",
           "away": "Atlético",
           "jornada": 17,
@@ -76800,6 +76838,22 @@
           "statusText": null,
           "stadium": "Balaidos",
           "venueCity": "Vigo",
+          "details": null
+        },
+        {
+          "id": "401882766",
+          "time": "18:30",
+          "home": "Alavés",
+          "away": "Elche",
+          "jornada": 17,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "Mendizorrotza",
+          "venueCity": "Vitoria-Gasteiz",
           "details": null
         },
         {
@@ -76833,12 +76887,18 @@
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
           "details": null
-        },
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "jornada": 17,
+      "games": [
         {
-          "id": "401882760",
+          "id": "401882765",
           "time": "21:00",
-          "home": "Osasuna",
-          "away": "Villarreal",
+          "home": "Athletic",
+          "away": "Betis",
           "jornada": 17,
           "tv": null,
           "done": false,
@@ -76846,56 +76906,8 @@
           "state": "pre",
           "clock": null,
           "statusText": null,
-          "stadium": "El Sadar",
-          "venueCity": "Pamplona",
-          "details": null
-        },
-        {
-          "id": "401882759",
-          "time": "21:00",
-          "home": "Rayo",
-          "away": "Málaga",
-          "jornada": 17,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Estadio de Vallecas",
-          "venueCity": "Madrid",
-          "details": null
-        },
-        {
-          "id": "401882758",
-          "time": "21:00",
-          "home": "Sevilla",
-          "away": "Racing",
-          "jornada": 17,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Ramón Sánchez Pizjuán Stadium",
-          "venueCity": "Sevilla",
-          "details": null
-        },
-        {
-          "id": "401882757",
-          "time": "21:00",
-          "home": "Valencia",
-          "away": "Espanyol",
-          "jornada": 17,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Mestalla Stadium",
-          "venueCity": "Manises",
+          "stadium": "San Mamés",
+          "venueCity": "Bilbao",
           "details": null
         }
       ]
