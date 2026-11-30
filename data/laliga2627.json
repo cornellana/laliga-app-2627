@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T21:25:32Z",
+  "lastUpdated": "2026-11-30T21:26:37Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76297,7 +76297,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "66'",
+          "clock": "67'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -76720,7 +76720,7 @@
               {
                 "id": "55933847_7",
                 "type": "SUBSTITUTION",
-                "minute": 63,
+                "minute": 62,
                 "extraTime": null,
                 "playerName": "Tyrhys Dolan",
                 "teamName": "Espanyol",
