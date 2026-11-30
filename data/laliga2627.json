@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T21:22:15Z",
+  "lastUpdated": "2026-11-30T21:23:20Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76297,7 +76297,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "63'",
+          "clock": "64'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -76707,6 +76707,24 @@
                 "playerName": "Andrés García",
                 "teamName": "Getafe",
                 "text": null
+              },
+              {
+                "id": "55933846_6",
+                "type": "SUBSTITUTION",
+                "minute": 62,
+                "extraTime": null,
+                "playerName": "Javi Hernández",
+                "teamName": "Espanyol",
+                "text": "Javi Puado"
+              },
+              {
+                "id": "55933847_7",
+                "type": "SUBSTITUTION",
+                "minute": 63,
+                "extraTime": null,
+                "playerName": "Tyrhys Dolan",
+                "teamName": "Espanyol",
+                "text": "Alejandro Santiago"
               }
             ]
           }
