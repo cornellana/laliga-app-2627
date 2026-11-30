@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T20:15:10Z",
+  "lastUpdated": "2026-11-30T20:16:16Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76297,7 +76297,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "13'",
+          "clock": "14'",
           "statusText": "First Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -76684,7 +76684,7 @@
               {
                 "id": "55930652_1",
                 "type": "YELLOW_CARD",
-                "minute": 12,
+                "minute": 11,
                 "extraTime": null,
                 "playerName": "Alejandro Santiago",
                 "teamName": "Espanyol",
