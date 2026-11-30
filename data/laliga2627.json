@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T21:34:18Z",
+  "lastUpdated": "2026-11-30T21:35:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76297,7 +76297,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -76743,6 +76743,24 @@
                 "playerName": "Francho Serrano",
                 "teamName": "Getafe",
                 "text": "Mario Martín because of an injury"
+              },
+              {
+                "id": "55934687_14",
+                "type": "SUBSTITUTION",
+                "minute": 74,
+                "extraTime": null,
+                "playerName": "Jofre Carreras",
+                "teamName": "Espanyol",
+                "text": "Bryan Zaragoza"
+              },
+              {
+                "id": "55934688_15",
+                "type": "SUBSTITUTION",
+                "minute": 74,
+                "extraTime": null,
+                "playerName": "Edu Expósito",
+                "teamName": "Espanyol",
+                "text": "Rafel Bauzà"
               }
             ]
           }
