@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T21:29:55Z",
+  "lastUpdated": "2026-11-30T21:31:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76297,7 +76297,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "71'",
+          "clock": "72'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -76725,6 +76725,24 @@
                 "playerName": "Tyrhys Dolan",
                 "teamName": "Espanyol",
                 "text": "Alejandro Santiago"
+              },
+              {
+                "id": "55934334_12",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": "Iván Azón",
+                "teamName": "Getafe",
+                "text": "Enes Ünal"
+              },
+              {
+                "id": "55934335_13",
+                "type": "SUBSTITUTION",
+                "minute": 71,
+                "extraTime": null,
+                "playerName": "Francho Serrano",
+                "teamName": "Getafe",
+                "text": "Mario Martín because of an injury"
               }
             ]
           }
