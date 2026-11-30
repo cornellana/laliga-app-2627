@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T20:26:06Z",
+  "lastUpdated": "2026-11-30T20:27:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76297,8 +76297,8 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "25'",
-          "statusText": "First Half",
+          "clock": "26'",
+          "statusText": "In Progress",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
           "details": {
@@ -76338,9 +76338,9 @@
                   "events": null
                 },
                 {
-                  "id": "311571",
-                  "jersey": 15,
-                  "name": "Bryan Zaragoza",
+                  "id": "401377",
+                  "jersey": 21,
+                  "name": "Roger Hinojo",
                   "position": "LB",
                   "isStarter": true,
                   "events": null
@@ -76362,9 +76362,9 @@
                   "events": null
                 },
                 {
-                  "id": "401377",
-                  "jersey": 21,
-                  "name": "Roger Hinojo",
+                  "id": "311571",
+                  "jersey": 15,
+                  "name": "Bryan Zaragoza",
                   "position": "CM-L",
                   "isStarter": true,
                   "events": null
