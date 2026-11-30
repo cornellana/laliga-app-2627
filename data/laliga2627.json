@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T21:31:00Z",
+  "lastUpdated": "2026-11-30T21:32:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76297,7 +76297,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "72'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -76738,7 +76738,7 @@
               {
                 "id": "55934335_13",
                 "type": "SUBSTITUTION",
-                "minute": 71,
+                "minute": 70,
                 "extraTime": null,
                 "playerName": "Francho Serrano",
                 "teamName": "Getafe",
