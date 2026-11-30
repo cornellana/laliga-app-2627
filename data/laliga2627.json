@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T20:47:56Z",
+  "lastUpdated": "2026-11-30T21:04:44Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76297,8 +76297,8 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "45'+1'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
           "details": {
