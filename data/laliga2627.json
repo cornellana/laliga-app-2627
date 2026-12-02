@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T22:19:22Z",
+  "lastUpdated": "2026-12-02T22:20:27Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77359,7 +77359,7 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "88'",
+          "clock": "89'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -77860,6 +77860,15 @@
                 "playerName": "João Cancelo",
                 "teamName": "FC Barcelona",
                 "text": "Jules Koundé because of an injury"
+              },
+              {
+                "id": "55994748_25",
+                "type": "GOAL",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Jonathan David",
+                "teamName": "Atlético",
+                "text": null
               }
             ]
           }
@@ -81557,6 +81566,12 @@
       "penalties": null
     },
     {
+      "player": "Jonathan David",
+      "team": "Atlético",
+      "goals": 4,
+      "penalties": null
+    },
+    {
       "player": "Mariano Díaz",
       "team": "Alavés",
       "goals": 4,
@@ -81613,12 +81628,6 @@
     {
       "player": "Iñaki Williams",
       "team": "Athletic",
-      "goals": 3,
-      "penalties": null
-    },
-    {
-      "player": "Jonathan David",
-      "team": "Atlético",
       "goals": 3,
       "penalties": null
     },
