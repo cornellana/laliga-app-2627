@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T22:27:05Z",
+  "lastUpdated": "2026-12-02T22:28:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77356,11 +77356,11 @@
           "away": "Atlético",
           "jornada": 23,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "2-1",
-          "state": "in",
-          "clock": "90'+6'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
