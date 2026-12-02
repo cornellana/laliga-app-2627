@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:17:56Z",
+  "lastUpdated": "2026-12-02T19:19:03Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76808,7 +76808,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -77201,6 +77201,15 @@
                 "playerName": "Eduardo Camavinga",
                 "teamName": "Real Madrid",
                 "text": null
+              },
+              {
+                "id": "55974221_5",
+                "type": "SUBSTITUTION",
+                "minute": 59,
+                "extraTime": null,
+                "playerName": "Gonçalo Guedes",
+                "teamName": "R. Sociedad",
+                "text": "Pablo Marín"
               }
             ]
           }
