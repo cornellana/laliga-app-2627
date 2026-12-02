@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:20:09Z",
+  "lastUpdated": "2026-12-02T19:21:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76808,7 +76808,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -77216,18 +77216,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 59,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Igor Zubeldia",
                 "teamName": "R. Sociedad",
-                "text": null
+                "text": "Héctor Fort"
               },
               {
                 "id": "55974284_7",
                 "type": "SUBSTITUTION",
                 "minute": 59,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Sergio Gómez",
                 "teamName": "R. Sociedad",
-                "text": null
+                "text": "Aihen Muñoz"
               },
               {
                 "id": "55974267_8",
