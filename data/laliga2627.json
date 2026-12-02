@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:43:20Z",
+  "lastUpdated": "2026-12-02T19:44:25Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76808,7 +76808,7 @@
           "done": false,
           "result": "0-4",
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -77318,6 +77318,24 @@
                 "playerName": "Éder Militão",
                 "teamName": "Real Madrid",
                 "text": "Dean Huijsen"
+              },
+              {
+                "id": "55976147_18",
+                "type": "SUBSTITUTION",
+                "minute": 82,
+                "extraTime": null,
+                "playerName": "Álvaro Carreras",
+                "teamName": "Real Madrid",
+                "text": "Marc Cucurella"
+              },
+              {
+                "id": "55976148_19",
+                "type": "SUBSTITUTION",
+                "minute": 83,
+                "extraTime": null,
+                "playerName": "Carlos Espí",
+                "teamName": "Real Madrid",
+                "text": "Kylian Mbappé"
               }
             ]
           }
