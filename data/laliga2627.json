@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T21:42:01Z",
+  "lastUpdated": "2026-12-02T21:43:07Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77357,9 +77357,9 @@
           "jornada": 23,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "2-0",
           "state": "in",
-          "clock": "51'",
+          "clock": "52'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -77759,6 +77759,15 @@
                 "minute": 48,
                 "extraTime": null,
                 "playerName": "Gerard Martín",
+                "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "55991598_6",
+                "type": "GOAL",
+                "minute": 50,
+                "extraTime": null,
+                "playerName": "Lamine Yamal",
                 "teamName": "FC Barcelona",
                 "text": null
               }
@@ -81332,16 +81341,16 @@
       "penalties": 3
     },
     {
+      "player": "Lamine Yamal",
+      "team": "FC Barcelona",
+      "goals": 12,
+      "penalties": 1
+    },
+    {
       "player": "Yassir Zabiri",
       "team": "Racing",
       "goals": 12,
       "penalties": null
-    },
-    {
-      "player": "Lamine Yamal",
-      "team": "FC Barcelona",
-      "goals": 11,
-      "penalties": 1
     },
     {
       "player": "Ante Budimir",
