@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T22:20:27Z",
+  "lastUpdated": "2026-12-02T22:21:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77359,8 +77359,8 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "89'",
-          "statusText": "Second Half",
+          "clock": "90'+1'",
+          "statusText": "In Progress",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
