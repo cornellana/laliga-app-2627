@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T22:06:12Z",
+  "lastUpdated": "2026-12-02T22:07:19Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77359,7 +77359,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -77806,6 +77806,15 @@
                 "playerName": "Arnau Ortiz",
                 "teamName": "Atlético",
                 "text": "Álex Baena"
+              },
+              {
+                "id": "55994231_15",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Rodrigo Mendoza",
+                "teamName": "Atlético",
+                "text": "Koke"
               }
             ]
           }
