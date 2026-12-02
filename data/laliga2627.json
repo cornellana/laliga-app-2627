@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:10:16Z",
+  "lastUpdated": "2026-12-02T19:11:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76806,9 +76806,9 @@
           "jornada": 23,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "state": "in",
-          "clock": "51'",
+          "clock": "52'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -77191,6 +77191,15 @@
                 "extraTime": null,
                 "playerName": "Héctor Fort",
                 "teamName": "R. Sociedad",
+                "text": null
+              },
+              {
+                "id": "55973743_4",
+                "type": "GOAL",
+                "minute": 51,
+                "extraTime": null,
+                "playerName": "Eduardo Camavinga",
+                "teamName": "Real Madrid",
                 "text": null
               }
             ]
@@ -81381,6 +81390,12 @@
     {
       "player": "Edu Expósito",
       "team": "Espanyol",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Eduardo Camavinga",
+      "team": "Real Madrid",
       "goals": 1,
       "penalties": null
     },
