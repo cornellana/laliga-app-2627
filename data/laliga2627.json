@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T21:38:43Z",
+  "lastUpdated": "2026-12-02T21:39:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77359,7 +77359,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "48'",
+          "clock": "49'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -77750,6 +77750,15 @@
                 "minute": 32,
                 "extraTime": null,
                 "playerName": "Lamine Yamal",
+                "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "55991139_5",
+                "type": "YELLOW_CARD",
+                "minute": 48,
+                "extraTime": null,
+                "playerName": "Gerard Martín",
                 "teamName": "FC Barcelona",
                 "text": null
               }
