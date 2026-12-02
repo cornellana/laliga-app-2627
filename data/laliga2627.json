@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T20:59:54Z",
+  "lastUpdated": "2026-12-02T21:01:01Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77357,9 +77357,9 @@
           "jornada": 23,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "27'",
+          "clock": "29'",
           "statusText": "First Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -77740,7 +77740,7 @@
                 "type": "PENALTY",
                 "minute": 27,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Raphinha",
                 "teamName": "FC Barcelona",
                 "text": null
               }
@@ -81304,8 +81304,8 @@
     {
       "player": "Raphinha",
       "team": "FC Barcelona",
-      "goals": 18,
-      "penalties": 3
+      "goals": 19,
+      "penalties": 4
     },
     {
       "player": "Kylian Mbappé",
