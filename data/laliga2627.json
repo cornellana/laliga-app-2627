@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:35:37Z",
+  "lastUpdated": "2026-12-02T19:36:43Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76806,9 +76806,9 @@
           "jornada": 23,
           "tv": null,
           "done": false,
-          "result": "0-3",
+          "result": "0-4",
           "state": "in",
-          "clock": "77'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -77262,6 +77262,15 @@
                 "minute": 71,
                 "extraTime": null,
                 "playerName": "Arda Güler",
+                "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "55975300_12",
+                "type": "GOAL",
+                "minute": 76,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Real Madrid",
                 "text": null
               }
