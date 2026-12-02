@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T22:11:42Z",
+  "lastUpdated": "2026-12-02T22:12:48Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77359,7 +77359,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "81'",
+          "clock": "82'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -77824,6 +77824,24 @@
                 "playerName": "Dani Martinez",
                 "teamName": "Atlético",
                 "text": "Alejandro Grimaldo"
+              },
+              {
+                "id": "55994492_17",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "55994493_18",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "FC Barcelona",
+                "text": null
               }
             ]
           }
