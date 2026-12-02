@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:52:08Z",
+  "lastUpdated": "2026-12-02T19:53:14Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76805,11 +76805,11 @@
           "away": "Real Madrid",
           "jornada": 23,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "0-4",
-          "state": "in",
-          "clock": "90'+3'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
           "details": {
@@ -77336,6 +77336,15 @@
                 "playerName": "Carlos Espí",
                 "teamName": "Real Madrid",
                 "text": "Kylian Mbappé"
+              },
+              {
+                "id": "55977225_20",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 3,
+                "playerName": "Aurélien Tchouaméni",
+                "teamName": "Real Madrid",
+                "text": null
               }
             ]
           }
