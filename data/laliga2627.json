@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T22:07:19Z",
+  "lastUpdated": "2026-12-02T22:08:24Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77359,7 +77359,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "76'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -77815,6 +77815,15 @@
                 "playerName": "Rodrigo Mendoza",
                 "teamName": "Atlético",
                 "text": "Koke"
+              },
+              {
+                "id": "55994357_16",
+                "type": "SUBSTITUTION",
+                "minute": 77,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Atlético",
+                "text": null
               }
             ]
           }
