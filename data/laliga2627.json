@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:38:56Z",
+  "lastUpdated": "2026-12-02T19:40:01Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76808,7 +76808,7 @@
           "done": false,
           "result": "0-4",
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -77273,6 +77273,33 @@
                 "playerName": "Vinícius Júnior",
                 "teamName": "Real Madrid",
                 "text": null
+              },
+              {
+                "id": "55975651_13",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Arsen Zakharyan",
+                "teamName": "R. Sociedad",
+                "text": "Mikel Oyarzabal"
+              },
+              {
+                "id": "55975652_14",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Denzel Dumfries",
+                "teamName": "Real Madrid",
+                "text": "Yan Diomande"
+              },
+              {
+                "id": "55975653_15",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Bernardo Silva",
+                "teamName": "Real Madrid",
+                "text": "Arda Güler"
               }
             ]
           }
