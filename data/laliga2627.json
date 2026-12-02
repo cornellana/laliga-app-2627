@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:19:03Z",
+  "lastUpdated": "2026-12-02T19:20:09Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76808,7 +76808,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "60'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -77210,6 +77210,33 @@
                 "playerName": "Gonçalo Guedes",
                 "teamName": "R. Sociedad",
                 "text": "Pablo Marín"
+              },
+              {
+                "id": "55974283_6",
+                "type": "SUBSTITUTION",
+                "minute": 59,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "R. Sociedad",
+                "text": null
+              },
+              {
+                "id": "55974284_7",
+                "type": "SUBSTITUTION",
+                "minute": 59,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "R. Sociedad",
+                "text": null
+              },
+              {
+                "id": "55974267_8",
+                "type": "YELLOW_CARD",
+                "minute": 59,
+                "extraTime": null,
+                "playerName": "Igor Zubeldia",
+                "teamName": "R. Sociedad",
+                "text": null
               }
             ]
           }
