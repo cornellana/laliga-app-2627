@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T20:58:46Z",
+  "lastUpdated": "2026-12-02T20:59:54Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77359,7 +77359,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "26'",
+          "clock": "27'",
           "statusText": "First Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -77734,7 +77734,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "55985960_1",
+                "type": "PENALTY",
+                "minute": 27,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "FC Barcelona",
+                "text": null
+              }
+            ]
           }
         }
       ]
