@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T22:12:48Z",
+  "lastUpdated": "2026-12-02T22:13:55Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77359,7 +77359,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -77830,18 +77830,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 80,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Gavi",
                 "teamName": "FC Barcelona",
-                "text": null
+                "text": "Dani Olmo"
               },
               {
                 "id": "55994493_18",
                 "type": "SUBSTITUTION",
                 "minute": 80,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Andreas Christensen",
                 "teamName": "FC Barcelona",
-                "text": null
+                "text": "Rodri"
               }
             ]
           }
