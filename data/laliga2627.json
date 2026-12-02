@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T21:54:05Z",
+  "lastUpdated": "2026-12-02T21:55:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77359,7 +77359,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "63'",
+          "clock": "64'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -77788,6 +77788,15 @@
                 "playerName": "Johnny Cardoso",
                 "teamName": "Atlético",
                 "text": "Pablo Barrios"
+              },
+              {
+                "id": "55993128_11",
+                "type": "SUBSTITUTION",
+                "minute": 62,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "FC Barcelona",
+                "text": null
               }
             ]
           }
