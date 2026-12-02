@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T22:21:33Z",
+  "lastUpdated": "2026-12-02T22:22:40Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77359,8 +77359,8 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "90'+1'",
-          "statusText": "In Progress",
+          "clock": "90'+2'",
+          "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
@@ -77844,7 +77844,7 @@
                 "text": "Rodri"
               },
               {
-                "id": "55994740_22",
+                "id": "55994740_23",
                 "type": "SUBSTITUTION",
                 "minute": 86,
                 "extraTime": null,
@@ -77853,7 +77853,7 @@
                 "text": "Anthony Gordon"
               },
               {
-                "id": "55994741_23",
+                "id": "55994741_24",
                 "type": "SUBSTITUTION",
                 "minute": 86,
                 "extraTime": null,
@@ -77868,6 +77868,24 @@
                 "extraTime": null,
                 "playerName": "Jonathan David",
                 "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "55994808_26",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": null,
+                "playerName": "Arnau Ortiz",
+                "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "55994809_27",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": null,
+                "playerName": "Pau Cubarsí",
+                "teamName": "FC Barcelona",
                 "text": null
               }
             ]
