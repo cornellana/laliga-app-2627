@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:26:45Z",
+  "lastUpdated": "2026-12-02T19:27:52Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76808,7 +76808,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -77245,6 +77245,15 @@
                 "extraTime": null,
                 "playerName": "Antonio Rüdiger",
                 "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "55974589_10",
+                "type": "YELLOW_CARD",
+                "minute": 68,
+                "extraTime": null,
+                "playerName": "Jon Martín",
+                "teamName": "R. Sociedad",
                 "text": null
               }
             ]
