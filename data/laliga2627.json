@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T18:04:06Z",
+  "lastUpdated": "2026-12-02T18:05:13Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76808,7 +76808,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "2'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -76889,17 +76889,17 @@
                   "events": null
                 },
                 {
-                  "id": "406379",
-                  "jersey": 12,
-                  "name": "Job Ochieng",
+                  "id": "326900",
+                  "jersey": 15,
+                  "name": "Pablo Marín",
                   "position": "AM-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "326900",
-                  "jersey": 15,
-                  "name": "Pablo Marín",
+                  "id": "406379",
+                  "jersey": 12,
+                  "name": "Job Ochieng",
                   "position": "AM-R",
                   "isStarter": true,
                   "events": null
