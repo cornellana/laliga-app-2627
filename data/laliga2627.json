@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:36:43Z",
+  "lastUpdated": "2026-12-02T19:37:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76808,7 +76808,7 @@
           "done": false,
           "result": "0-4",
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -77270,7 +77270,7 @@
                 "type": "GOAL",
                 "minute": 76,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Vinícius Júnior",
                 "teamName": "Real Madrid",
                 "text": null
               }
@@ -81280,6 +81280,12 @@
       "penalties": null
     },
     {
+      "player": "Vinícius Júnior",
+      "team": "Real Madrid",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Youssouf Fofana",
       "team": "Sevilla",
       "goals": 2,
@@ -81894,12 +81900,6 @@
     {
       "player": "Ville Koski",
       "team": "Alavés",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Vinícius Júnior",
-      "team": "Real Madrid",
       "goals": 1,
       "penalties": null
     },
