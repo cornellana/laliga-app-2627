@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:30:05Z",
+  "lastUpdated": "2026-12-02T19:31:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76808,7 +76808,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "71'",
+          "clock": "72'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -77261,7 +77261,7 @@
                 "type": "GOAL",
                 "minute": 71,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Arda Güler",
                 "teamName": "Real Madrid",
                 "text": null
               }
@@ -80953,6 +80953,12 @@
       "penalties": null
     },
     {
+      "player": "Arda Güler",
+      "team": "Real Madrid",
+      "goals": 4,
+      "penalties": null
+    },
+    {
       "player": "Giuliano Simeone",
       "team": "Atlético",
       "goals": 4,
@@ -80991,12 +80997,6 @@
     {
       "player": "Abde Ezzalzouli",
       "team": "Betis",
-      "goals": 3,
-      "penalties": null
-    },
-    {
-      "player": "Arda Güler",
-      "team": "Real Madrid",
       "goals": 3,
       "penalties": null
     },
