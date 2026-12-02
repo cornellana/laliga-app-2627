@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T21:04:20Z",
+  "lastUpdated": "2026-12-02T21:05:25Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77359,7 +77359,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "32'",
+          "clock": "33'",
           "statusText": "First Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -77741,6 +77741,15 @@
                 "minute": 27,
                 "extraTime": null,
                 "playerName": "Raphinha",
+                "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "55986615_2",
+                "type": "YELLOW_CARD",
+                "minute": 32,
+                "extraTime": null,
+                "playerName": "Lamine Yamal",
                 "teamName": "FC Barcelona",
                 "text": null
               }
