@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T22:18:16Z",
+  "lastUpdated": "2026-12-02T22:19:22Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77357,9 +77357,9 @@
           "jornada": 23,
           "tv": null,
           "done": false,
-          "result": "2-0",
+          "result": "2-1",
           "state": "in",
-          "clock": "87'",
+          "clock": "88'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -77842,6 +77842,24 @@
                 "playerName": "Andreas Christensen",
                 "teamName": "FC Barcelona",
                 "text": "Rodri"
+              },
+              {
+                "id": "55994740_22",
+                "type": "SUBSTITUTION",
+                "minute": 86,
+                "extraTime": null,
+                "playerName": "Gabriel Jesus",
+                "teamName": "FC Barcelona",
+                "text": "Anthony Gordon"
+              },
+              {
+                "id": "55994741_23",
+                "type": "SUBSTITUTION",
+                "minute": 86,
+                "extraTime": null,
+                "playerName": "João Cancelo",
+                "teamName": "FC Barcelona",
+                "text": "Jules Koundé because of an injury"
               }
             ]
           }
