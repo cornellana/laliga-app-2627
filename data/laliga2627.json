@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:23:26Z",
+  "lastUpdated": "2026-12-02T19:24:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76806,9 +76806,9 @@
           "jornada": 23,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "0-2",
           "state": "in",
-          "clock": "65'",
+          "clock": "66'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -77236,6 +77236,15 @@
                 "extraTime": null,
                 "playerName": "Igor Zubeldia",
                 "teamName": "R. Sociedad",
+                "text": null
+              },
+              {
+                "id": "55974481_9",
+                "type": "GOAL",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": "Antonio Rüdiger",
+                "teamName": "Real Madrid",
                 "text": null
               }
             ]
@@ -81112,6 +81121,12 @@
       "penalties": null
     },
     {
+      "player": "Antonio Rüdiger",
+      "team": "Real Madrid",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Bil Nsongo",
       "team": "Deportivo",
       "goals": 2,
@@ -81302,12 +81317,6 @@
       "team": "Racing",
       "goals": 1,
       "penalties": 1
-    },
-    {
-      "player": "Antonio Rüdiger",
-      "team": "Real Madrid",
-      "goals": 1,
-      "penalties": null
     },
     {
       "player": "Antony",
