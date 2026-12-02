@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T18:46:49Z",
+  "lastUpdated": "2026-12-02T18:47:54Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76808,8 +76808,8 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "45'",
-          "statusText": "First Half",
+          "clock": "45'+1'",
+          "statusText": "Halftime",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
           "details": {
