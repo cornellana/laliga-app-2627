@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:41:07Z",
+  "lastUpdated": "2026-12-02T19:42:14Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76808,7 +76808,7 @@
           "done": false,
           "result": "0-4",
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -77284,22 +77284,22 @@
                 "text": "Yan Diomande"
               },
               {
-                "id": "55975651_14",
-                "type": "SUBSTITUTION",
-                "minute": 80,
-                "extraTime": null,
-                "playerName": "Arsen Zakharyan",
-                "teamName": "R. Sociedad",
-                "text": "Mikel Oyarzabal"
-              },
-              {
-                "id": "55975653_15",
+                "id": "55975653_14",
                 "type": "SUBSTITUTION",
                 "minute": 80,
                 "extraTime": null,
                 "playerName": "Bernardo Silva",
                 "teamName": "Real Madrid",
                 "text": "Arda Güler"
+              },
+              {
+                "id": "55975651_15",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Arsen Zakharyan",
+                "teamName": "R. Sociedad",
+                "text": "Mikel Oyarzabal"
               },
               {
                 "id": "55975750_16",
@@ -77309,6 +77309,15 @@
                 "playerName": "Alex Lebarbier",
                 "teamName": "R. Sociedad",
                 "text": "Beñat Turrientes"
+              },
+              {
+                "id": "55975886_17",
+                "type": "SUBSTITUTION",
+                "minute": 82,
+                "extraTime": null,
+                "playerName": "Éder Militão",
+                "teamName": "Real Madrid",
+                "text": "Dean Huijsen"
               }
             ]
           }
