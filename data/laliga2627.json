@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T18:39:10Z",
+  "lastUpdated": "2026-12-02T18:40:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -76808,7 +76808,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "38'",
+          "clock": "39'",
           "statusText": "First Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -77183,7 +77183,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "55973076_1",
+                "type": "YELLOW_CARD",
+                "minute": 36,
+                "extraTime": null,
+                "playerName": "Héctor Fort",
+                "teamName": "R. Sociedad",
+                "text": null
+              }
+            ]
           }
         },
         {
