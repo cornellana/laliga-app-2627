@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T20:53:43Z",
+  "lastUpdated": "2026-12-04T21:10:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77907,8 +77907,8 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "45'+7'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
           "details": {
