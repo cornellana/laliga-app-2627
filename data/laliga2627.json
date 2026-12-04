@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:51:42Z",
+  "lastUpdated": "2026-12-04T21:52:48Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77907,7 +77907,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "87'",
+          "clock": "89'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78407,6 +78407,15 @@
                 "playerName": "Quilindschy Hartman",
                 "teamName": "Espanyol",
                 "text": "Roberto Fernández because of an injury"
+              },
+              {
+                "id": "56045611_32",
+                "type": "SUBSTITUTION",
+                "minute": 86,
+                "extraTime": null,
+                "playerName": "Miguel Rodríguez",
+                "teamName": "Alavés",
+                "text": "Antonio Blanco"
               }
             ]
           }
