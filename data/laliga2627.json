@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:46:14Z",
+  "lastUpdated": "2026-12-04T21:47:20Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77907,7 +77907,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78379,6 +78379,15 @@
                 "extraTime": null,
                 "playerName": "Roberto Fernández",
                 "teamName": "Espanyol",
+                "text": null
+              },
+              {
+                "id": "56045263_29",
+                "type": "YELLOW_CARD",
+                "minute": 81,
+                "extraTime": null,
+                "playerName": "Ander Guevara",
+                "teamName": "Alavés",
                 "text": null
               }
             ]
