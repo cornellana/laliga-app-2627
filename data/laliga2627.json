@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T20:03:22Z",
+  "lastUpdated": "2026-12-04T20:04:27Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77907,7 +77907,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "3'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78113,18 +78113,10 @@
                   "events": null
                 },
                 {
-                  "id": "323737",
-                  "jersey": 5,
-                  "name": "Clemens Riedel",
-                  "position": "CD",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
                   "id": "277314",
                   "jersey": 16,
                   "name": "Vanja Drkusic",
-                  "position": "CD-L",
+                  "position": "CD",
                   "isStarter": true,
                   "events": null
                 },
@@ -78132,6 +78124,14 @@
                   "id": "310682",
                   "jersey": 23,
                   "name": "Omar El Hilali",
+                  "position": "CD-L",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "323737",
+                  "jersey": 5,
+                  "name": "Clemens Riedel",
                   "position": "CD-R",
                   "isStarter": true,
                   "events": null
