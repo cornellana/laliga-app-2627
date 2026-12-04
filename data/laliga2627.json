@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:49:31Z",
+  "lastUpdated": "2026-12-04T21:50:36Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77907,7 +77907,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "85'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78395,18 +78395,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 83,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Rafel Bauzà",
                 "teamName": "Espanyol",
-                "text": null
+                "text": "Alejandro Santiago"
               },
               {
                 "id": "56045401_31",
                 "type": "SUBSTITUTION",
                 "minute": 83,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Quilindschy Hartman",
                 "teamName": "Espanyol",
-                "text": null
+                "text": "Roberto Fernández because of an injury"
               }
             ]
           }
