@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T20:47:08Z",
+  "lastUpdated": "2026-12-04T20:48:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77908,7 +77908,7 @@
           "result": "1-2",
           "state": "in",
           "clock": "45'+2'",
-          "statusText": "In Progress",
+          "statusText": "First Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
           "details": {
@@ -78332,7 +78332,7 @@
                 "type": "GOAL",
                 "minute": 45,
                 "extraTime": null,
-                "playerName": "Roberto Fernández",
+                "playerName": null,
                 "teamName": "Espanyol",
                 "text": null
               }
@@ -81908,12 +81908,6 @@
       "penalties": null
     },
     {
-      "player": "Roberto Fernández",
-      "team": "Espanyol",
-      "goals": 8,
-      "penalties": null
-    },
-    {
       "player": "Adrián Niño",
       "team": "Málaga",
       "goals": 7,
@@ -81924,6 +81918,12 @@
       "team": "Alavés",
       "goals": 7,
       "penalties": 2
+    },
+    {
+      "player": "Roberto Fernández",
+      "team": "Espanyol",
+      "goals": 7,
+      "penalties": null
     },
     {
       "player": "Sergio Camello",
