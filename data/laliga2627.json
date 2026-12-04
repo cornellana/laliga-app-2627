@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T22:00:31Z",
+  "lastUpdated": "2026-12-04T22:01:38Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77905,9 +77905,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "2-2",
+          "result": "3-2",
           "state": "in",
-          "clock": "90'+6'",
+          "clock": "90'+7'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78440,6 +78440,33 @@
                 "type": "PENALTY",
                 "minute": 90,
                 "extraTime": 4,
+                "playerName": "Toni Martínez",
+                "teamName": "Alavés",
+                "text": null
+              },
+              {
+                "id": "56045925_36",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 3,
+                "playerName": "Edu Expósito",
+                "teamName": "Espanyol",
+                "text": null
+              },
+              {
+                "id": "56045926_37",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 5,
+                "playerName": "Miguel Rodríguez",
+                "teamName": "Alavés",
+                "text": null
+              },
+              {
+                "id": "56045940_38",
+                "type": "GOAL",
+                "minute": 90,
+                "extraTime": 7,
                 "playerName": "Toni Martínez",
                 "teamName": "Alavés",
                 "text": null
@@ -82238,6 +82265,12 @@
       "penalties": null
     },
     {
+      "player": "Toni Martínez",
+      "team": "Alavés",
+      "goals": 3,
+      "penalties": 1
+    },
+    {
       "player": "Yan Diomande",
       "team": "Real Madrid",
       "goals": 3,
@@ -82404,12 +82437,6 @@
       "team": "Villarreal",
       "goals": 2,
       "penalties": null
-    },
-    {
-      "player": "Toni Martínez",
-      "team": "Alavés",
-      "goals": 2,
-      "penalties": 1
     },
     {
       "player": "Umar Sadiq",
