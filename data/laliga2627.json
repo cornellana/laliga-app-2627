@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:48:25Z",
+  "lastUpdated": "2026-12-04T21:49:31Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77907,7 +77907,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78388,6 +78388,24 @@
                 "extraTime": null,
                 "playerName": "Ander Guevara",
                 "teamName": "Alavés",
+                "text": null
+              },
+              {
+                "id": "56045400_30",
+                "type": "SUBSTITUTION",
+                "minute": 83,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Espanyol",
+                "text": null
+              },
+              {
+                "id": "56045401_31",
+                "type": "SUBSTITUTION",
+                "minute": 83,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Espanyol",
                 "text": null
               }
             ]
