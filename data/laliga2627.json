@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:58:21Z",
+  "lastUpdated": "2026-12-04T21:59:25Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77905,9 +77905,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "1-2",
+          "result": "2-2",
           "state": "in",
-          "clock": "90'+4'",
+          "clock": "90'+5'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78424,6 +78424,24 @@
                 "extraTime": 1,
                 "playerName": "Quilindschy Hartman",
                 "teamName": "Espanyol",
+                "text": null
+              },
+              {
+                "id": "56045881_34",
+                "type": "RED_CARD",
+                "minute": 90,
+                "extraTime": 3,
+                "playerName": "Omar El Hilali",
+                "teamName": "Espanyol",
+                "text": null
+              },
+              {
+                "id": "56045882_35",
+                "type": "PENALTY",
+                "minute": 90,
+                "extraTime": 4,
+                "playerName": "Toni Martínez",
+                "teamName": "Alavés",
                 "text": null
               }
             ]
@@ -82388,6 +82406,12 @@
       "penalties": null
     },
     {
+      "player": "Toni Martínez",
+      "team": "Alavés",
+      "goals": 2,
+      "penalties": 1
+    },
+    {
       "player": "Umar Sadiq",
       "team": "Valencia",
       "goals": 2,
@@ -82984,12 +83008,6 @@
     {
       "player": "Thomas Lemar",
       "team": "Elche",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Toni Martínez",
-      "team": "Alavés",
       "goals": 1,
       "penalties": null
     },
