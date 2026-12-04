@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:40:48Z",
+  "lastUpdated": "2026-12-04T21:41:53Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77905,9 +77905,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "1-2",
           "state": "in",
-          "clock": "77'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78371,6 +78371,15 @@
                 "playerName": "Jofre Carreras",
                 "teamName": "Espanyol",
                 "text": "Pere Milla"
+              },
+              {
+                "id": "56044896_24",
+                "type": "GOAL",
+                "minute": 76,
+                "extraTime": null,
+                "playerName": "Roberto Fernández",
+                "teamName": "Espanyol",
+                "text": null
               }
             ]
           }
@@ -81944,6 +81953,12 @@
       "penalties": null
     },
     {
+      "player": "Roberto Fernández",
+      "team": "Espanyol",
+      "goals": 8,
+      "penalties": null
+    },
+    {
       "player": "Adrián Niño",
       "team": "Málaga",
       "goals": 7,
@@ -81954,12 +81969,6 @@
       "team": "Alavés",
       "goals": 7,
       "penalties": 2
-    },
-    {
-      "player": "Roberto Fernández",
-      "team": "Espanyol",
-      "goals": 7,
-      "penalties": null
     },
     {
       "player": "Sergio Camello",
