@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:35:15Z",
+  "lastUpdated": "2026-12-04T21:36:27Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77907,7 +77907,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "71'",
+          "clock": "72'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78344,6 +78344,33 @@
                 "playerName": "Ander Guevara",
                 "teamName": "Alavés",
                 "text": "Pablo Ibáñez"
+              },
+              {
+                "id": "56044384_17",
+                "type": "YELLOW_CARD",
+                "minute": 69,
+                "extraTime": null,
+                "playerName": "Ángel Pérez",
+                "teamName": "Alavés",
+                "text": null
+              },
+              {
+                "id": "56044417_18",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": "Marcos Fernández",
+                "teamName": "Espanyol",
+                "text": "Tyrhys Dolan"
+              },
+              {
+                "id": "56044418_19",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": "Jofre Carreras",
+                "teamName": "Espanyol",
+                "text": "Pere Milla"
               }
             ]
           }
