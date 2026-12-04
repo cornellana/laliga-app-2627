@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T20:44:56Z",
+  "lastUpdated": "2026-12-04T20:46:02Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77905,9 +77905,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "1-1",
           "state": "in",
-          "clock": "44'",
+          "clock": "45'",
           "statusText": "First Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78317,6 +78317,15 @@
                 "playerName": "Pol Lozano",
                 "teamName": "Espanyol",
                 "text": "Gabriel Moscardo because of an injury"
+              },
+              {
+                "id": "56039507_10",
+                "type": "GOAL",
+                "minute": 43,
+                "extraTime": null,
+                "playerName": "Clemens Riedel",
+                "teamName": "Espanyol",
+                "text": null
               }
             ]
           }
@@ -82428,6 +82437,12 @@
       "team": "Málaga",
       "goals": 1,
       "penalties": 1
+    },
+    {
+      "player": "Clemens Riedel",
+      "team": "Espanyol",
+      "goals": 1,
+      "penalties": null
     },
     {
       "player": "Copete",
