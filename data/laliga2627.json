@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T22:03:49Z",
+  "lastUpdated": "2026-12-04T22:04:56Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77907,7 +77907,7 @@
           "done": false,
           "result": "2-2",
           "state": "in",
-          "clock": "90'+10'",
+          "clock": "90'+11'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78459,6 +78459,15 @@
                 "minute": 90,
                 "extraTime": 4,
                 "playerName": "Toni Martínez",
+                "teamName": "Alavés",
+                "text": null
+              },
+              {
+                "id": "56046066_40",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 9,
+                "playerName": "Mariano Díaz",
                 "teamName": "Alavés",
                 "text": null
               }
