@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T22:28:11Z",
+  "lastUpdated": "2026-12-04T09:28:57Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78407,6 +78407,22 @@
           "details": null
         },
         {
+          "id": "401882761",
+          "time": "18:30",
+          "home": "Getafe",
+          "away": "Levante",
+          "jornada": 17,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "Estadio Coliseum",
+          "venueCity": "Getafe",
+          "details": null
+        },
+        {
           "id": "401882763",
           "time": "21:00",
           "home": "Deportivo",
@@ -78420,22 +78436,6 @@
           "statusText": null,
           "stadium": "Riazor",
           "venueCity": "La Coruña",
-          "details": null
-        },
-        {
-          "id": "401882761",
-          "time": "21:00",
-          "home": "Getafe",
-          "away": "Levante",
-          "jornada": 17,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Estadio Coliseum",
-          "venueCity": "Getafe",
           "details": null
         }
       ]
