@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T20:20:50Z",
+  "lastUpdated": "2026-12-04T20:21:56Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77907,7 +77907,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "20'",
+          "clock": "21'",
           "statusText": "First Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78297,6 +78297,15 @@
                 "minute": 11,
                 "extraTime": null,
                 "playerName": "Lucas Boyé",
+                "teamName": "Alavés",
+                "text": null
+              },
+              {
+                "id": "56036907_4",
+                "type": "SUBSTITUTION",
+                "minute": 20,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Alavés",
                 "text": null
               }
