@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T20:35:06Z",
+  "lastUpdated": "2026-12-04T20:36:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77907,7 +77907,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "34'",
+          "clock": "35'",
           "statusText": "First Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78308,6 +78308,15 @@
                 "playerName": "Mariano Díaz",
                 "teamName": "Alavés",
                 "text": "Lucas Boyé because of an injury"
+              },
+              {
+                "id": "56038369_9",
+                "type": "SUBSTITUTION",
+                "minute": 33,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Espanyol",
+                "text": null
               }
             ]
           }
