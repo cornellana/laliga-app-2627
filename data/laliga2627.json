@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:56:09Z",
+  "lastUpdated": "2026-12-04T21:57:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77907,7 +77907,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78416,6 +78416,15 @@
                 "playerName": "Miguel Rodríguez",
                 "teamName": "Alavés",
                 "text": "Antonio Blanco"
+              },
+              {
+                "id": "56045834_33",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 1,
+                "playerName": "Quilindschy Hartman",
+                "teamName": "Espanyol",
+                "text": null
               }
             ]
           }
