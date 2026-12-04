@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:33:03Z",
+  "lastUpdated": "2026-12-04T21:34:09Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77907,7 +77907,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "69'",
+          "clock": "70'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78326,6 +78326,24 @@
                 "playerName": "Clemens Riedel",
                 "teamName": "Espanyol",
                 "text": null
+              },
+              {
+                "id": "56044240_15",
+                "type": "SUBSTITUTION",
+                "minute": 67,
+                "extraTime": null,
+                "playerName": "Youssef Enriquez",
+                "teamName": "Alavés",
+                "text": "Abde Rebbach"
+              },
+              {
+                "id": "56044241_16",
+                "type": "SUBSTITUTION",
+                "minute": 67,
+                "extraTime": null,
+                "playerName": "Ander Guevara",
+                "teamName": "Alavés",
+                "text": "Pablo Ibáñez"
               }
             ]
           }
