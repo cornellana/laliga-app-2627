@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T20:46:02Z",
+  "lastUpdated": "2026-12-04T20:47:08Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77905,10 +77905,10 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "1-2",
           "state": "in",
-          "clock": "45'",
-          "statusText": "First Half",
+          "clock": "45'+2'",
+          "statusText": "In Progress",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
           "details": {
@@ -78324,6 +78324,15 @@
                 "minute": 43,
                 "extraTime": null,
                 "playerName": "Clemens Riedel",
+                "teamName": "Espanyol",
+                "text": null
+              },
+              {
+                "id": "56039701_11",
+                "type": "GOAL",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Roberto Fernández",
                 "teamName": "Espanyol",
                 "text": null
               }
@@ -81899,6 +81908,12 @@
       "penalties": null
     },
     {
+      "player": "Roberto Fernández",
+      "team": "Espanyol",
+      "goals": 8,
+      "penalties": null
+    },
+    {
       "player": "Adrián Niño",
       "team": "Málaga",
       "goals": 7,
@@ -81909,12 +81924,6 @@
       "team": "Alavés",
       "goals": 7,
       "penalties": 2
-    },
-    {
-      "player": "Roberto Fernández",
-      "team": "Espanyol",
-      "goals": 7,
-      "penalties": null
     },
     {
       "player": "Sergio Camello",
