@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T22:06:01Z",
+  "lastUpdated": "2026-12-04T22:07:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77904,11 +77904,11 @@
           "away": "Espanyol",
           "jornada": 15,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "2-2",
-          "state": "in",
-          "clock": "90'+12'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
           "details": {
