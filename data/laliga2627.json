@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T22:02:43Z",
+  "lastUpdated": "2026-12-04T22:03:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77905,9 +77905,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "3-2",
+          "result": "2-2",
           "state": "in",
-          "clock": "90'+9'",
+          "clock": "90'+10'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78436,16 +78436,7 @@
                 "text": null
               },
               {
-                "id": "56045882_35",
-                "type": "PENALTY",
-                "minute": 90,
-                "extraTime": 4,
-                "playerName": "Toni Martínez",
-                "teamName": "Alavés",
-                "text": null
-              },
-              {
-                "id": "56045925_36",
+                "id": "56045925_35",
                 "type": "YELLOW_CARD",
                 "minute": 90,
                 "extraTime": 3,
@@ -78454,19 +78445,19 @@
                 "text": null
               },
               {
-                "id": "56045926_37",
+                "id": "56045926_36",
                 "type": "YELLOW_CARD",
                 "minute": 90,
-                "extraTime": 5,
+                "extraTime": 3,
                 "playerName": "Miguel Rodríguez",
                 "teamName": "Alavés",
                 "text": null
               },
               {
-                "id": "56045940_38",
-                "type": "GOAL",
+                "id": "56045882_37",
+                "type": "PENALTY",
                 "minute": 90,
-                "extraTime": 7,
+                "extraTime": 4,
                 "playerName": "Toni Martínez",
                 "teamName": "Alavés",
                 "text": null
@@ -82265,12 +82256,6 @@
       "penalties": null
     },
     {
-      "player": "Toni Martínez",
-      "team": "Alavés",
-      "goals": 3,
-      "penalties": 1
-    },
-    {
       "player": "Yan Diomande",
       "team": "Real Madrid",
       "goals": 3,
@@ -82437,6 +82422,12 @@
       "team": "Villarreal",
       "goals": 2,
       "penalties": null
+    },
+    {
+      "player": "Toni Martínez",
+      "team": "Alavés",
+      "goals": 2,
+      "penalties": 1
     },
     {
       "player": "Umar Sadiq",
