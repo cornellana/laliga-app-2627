@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T20:12:07Z",
+  "lastUpdated": "2026-12-04T20:13:13Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -77905,9 +77905,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "11'",
+          "clock": "13'",
           "statusText": "First Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -78290,7 +78290,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56035746_3",
+                "type": "PENALTY",
+                "minute": 11,
+                "extraTime": null,
+                "playerName": "Lucas Boyé",
+                "teamName": "Alavés",
+                "text": null
+              }
+            ]
           }
         }
       ]
@@ -81868,6 +81878,12 @@
       "penalties": null
     },
     {
+      "player": "Lucas Boyé",
+      "team": "Alavés",
+      "goals": 7,
+      "penalties": 2
+    },
+    {
       "player": "Roberto Fernández",
       "team": "Espanyol",
       "goals": 7,
@@ -81888,12 +81904,6 @@
     {
       "player": "Fer Niño",
       "team": "Elche",
-      "goals": 6,
-      "penalties": 1
-    },
-    {
-      "player": "Lucas Boyé",
-      "team": "Alavés",
       "goals": 6,
       "penalties": 1
     },
