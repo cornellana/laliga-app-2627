@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T22:00:00Z",
+  "lastUpdated": "2026-12-05T22:01:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80051,11 +80051,11 @@
           "away": "Celta",
           "jornada": 15,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "4-1",
-          "state": "in",
-          "clock": "90'+3'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
