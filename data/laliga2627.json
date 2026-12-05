@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T18:43:53Z",
+  "lastUpdated": "2026-12-05T18:44:58Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79527,9 +79527,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "57'",
+          "clock": "58'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -79913,6 +79913,15 @@
                 "extraTime": null,
                 "playerName": "Igor Zubeldia",
                 "teamName": "R. Sociedad",
+                "text": null
+              },
+              {
+                "id": "56098476_9",
+                "type": "GOAL",
+                "minute": 57,
+                "extraTime": null,
+                "playerName": "Carlos Romero",
+                "teamName": "Villarreal",
                 "text": null
               }
             ]
@@ -83739,6 +83748,12 @@
       "penalties": null
     },
     {
+      "player": "Carlos Romero",
+      "team": "Villarreal",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Cucho Hernández",
       "team": "Betis",
       "goals": 2,
@@ -83969,12 +83984,6 @@
     {
       "player": "Carl Starfelt",
       "team": "Celta",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Carlos Romero",
-      "team": "Villarreal",
       "goals": 1,
       "penalties": null
     },
