@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T20:09:15Z",
+  "lastUpdated": "2026-12-05T20:10:21Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80054,7 +80054,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "5'",
+          "clock": "6'",
           "statusText": "First Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80429,7 +80429,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56106005_2",
+                "type": "YELLOW_CARD",
+                "minute": 4,
+                "extraTime": null,
+                "playerName": "Marcos Alonso",
+                "teamName": "Celta",
+                "text": null
+              }
+            ]
           }
         }
       ]
