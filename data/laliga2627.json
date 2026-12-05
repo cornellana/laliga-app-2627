@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:35:43Z",
+  "lastUpdated": "2026-12-05T16:36:48Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79022,7 +79022,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -79407,6 +79407,24 @@
                 "playerName": "Álvaro García",
                 "teamName": "Rayo",
                 "text": null
+              },
+              {
+                "id": "56084598_5",
+                "type": "SUBSTITUTION",
+                "minute": 62,
+                "extraTime": null,
+                "playerName": "Giorgi Tsitaishvili",
+                "teamName": "Rayo",
+                "text": "Álvaro García"
+              },
+              {
+                "id": "56084599_6",
+                "type": "SUBSTITUTION",
+                "minute": 62,
+                "extraTime": null,
+                "playerName": "Randy Nteka",
+                "teamName": "Rayo",
+                "text": "Pedro Díaz"
               }
             ]
           }
