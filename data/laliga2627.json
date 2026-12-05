@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:59:39Z",
+  "lastUpdated": "2026-12-05T17:00:44Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79022,8 +79022,8 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "86'",
-          "statusText": "In Progress",
+          "clock": "87'",
+          "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
           "details": {
@@ -79494,18 +79494,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 85,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Alemão",
                 "teamName": "Rayo",
-                "text": null
+                "text": "Isi Palazón"
               },
               {
                 "id": "56088871_19",
                 "type": "SUBSTITUTION",
                 "minute": 85,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Óscar Valentín",
                 "teamName": "Rayo",
-                "text": null
+                "text": "Gnangoro"
               }
             ]
           }
