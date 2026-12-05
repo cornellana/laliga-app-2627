@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:38:59Z",
+  "lastUpdated": "2026-12-05T16:40:04Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79022,8 +79022,8 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "65'",
-          "statusText": "Second Half",
+          "clock": "66'",
+          "statusText": "In Progress",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
           "details": {
@@ -79425,6 +79425,24 @@
                 "playerName": "Randy Nteka",
                 "teamName": "Rayo",
                 "text": "Pedro Díaz"
+              },
+              {
+                "id": "56085180_7",
+                "type": "SUBSTITUTION",
+                "minute": 64,
+                "extraTime": null,
+                "playerName": "Petar Ratkov",
+                "teamName": "Levante",
+                "text": "Iván Romero"
+              },
+              {
+                "id": "56085181_8",
+                "type": "SUBSTITUTION",
+                "minute": 64,
+                "extraTime": null,
+                "playerName": "Karl Etta Eyong",
+                "teamName": "Levante",
+                "text": "Víctor García"
               }
             ]
           }
