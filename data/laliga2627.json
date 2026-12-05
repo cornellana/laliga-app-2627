@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:40:16Z",
+  "lastUpdated": "2026-12-05T14:41:22Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78490,7 +78490,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "El Sardineros",
           "venueCity": "Santander",
@@ -78951,9 +78951,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 81,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Yeremay Hernández",
                 "teamName": "Deportivo",
-                "text": null
+                "text": "Bil Nsongo"
+              },
+              {
+                "id": "56062377_26",
+                "type": "SUBSTITUTION",
+                "minute": 81,
+                "extraTime": null,
+                "playerName": "Aarón Martín",
+                "teamName": "Racing",
+                "text": "Jeanuël Belocian"
               }
             ]
           }
