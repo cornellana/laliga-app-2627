@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T18:40:36Z",
+  "lastUpdated": "2026-12-05T18:41:42Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79529,7 +79529,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "54'",
+          "clock": "55'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -79904,6 +79904,15 @@
                 "extraTime": null,
                 "playerName": "Logan Costa",
                 "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "56098251_4",
+                "type": "YELLOW_CARD",
+                "minute": 53,
+                "extraTime": null,
+                "playerName": "Igor Zubeldia",
+                "teamName": "R. Sociedad",
                 "text": null
               }
             ]
