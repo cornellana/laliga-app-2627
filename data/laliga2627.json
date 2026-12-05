@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T19:13:20Z",
+  "lastUpdated": "2026-12-05T19:14:25Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79529,8 +79529,8 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "86'",
-          "statusText": "Second Half",
+          "clock": "88'",
+          "statusText": "In Progress",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
           "details": {
@@ -79995,6 +79995,24 @@
                 "playerName": "Luka Sucic",
                 "teamName": "R. Sociedad",
                 "text": null
+              },
+              {
+                "id": "56101243_18",
+                "type": "SUBSTITUTION",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": "Ayoze Pérez",
+                "teamName": "Villarreal",
+                "text": "Tani Oluwaseyi"
+              },
+              {
+                "id": "56101244_19",
+                "type": "SUBSTITUTION",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": "Sergi Cardona",
+                "teamName": "Villarreal",
+                "text": "Georges Mikautadze"
               }
             ]
           }
