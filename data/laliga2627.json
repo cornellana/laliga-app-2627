@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:52:22Z",
+  "lastUpdated": "2026-12-05T14:53:27Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78490,7 +78490,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "90'+4'",
+          "clock": "90'+6'",
           "statusText": "Second Half",
           "stadium": "El Sardineros",
           "venueCity": "Santander",
@@ -78999,6 +78999,15 @@
                 "playerName": "Juan Carlos Arana",
                 "teamName": "Racing",
                 "text": "Iván Martín"
+              },
+              {
+                "id": "56064088_31",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 5,
+                "playerName": "Yeremay Hernández",
+                "teamName": "Deportivo",
+                "text": null
               }
             ]
           }
