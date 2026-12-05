@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T19:02:27Z",
+  "lastUpdated": "2026-12-05T19:03:32Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79529,7 +79529,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "76'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -79977,6 +79977,15 @@
                 "playerName": "Gerard Moreno",
                 "teamName": "Villarreal",
                 "text": "Alberto Moleiro"
+              },
+              {
+                "id": "56100332_16",
+                "type": "SUBSTITUTION",
+                "minute": 75,
+                "extraTime": null,
+                "playerName": "Orri Óskarsson",
+                "teamName": "R. Sociedad",
+                "text": "Beñat Turrientes"
               }
             ]
           }
