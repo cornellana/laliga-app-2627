@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:46:51Z",
+  "lastUpdated": "2026-12-05T14:47:58Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78490,7 +78490,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "El Sardineros",
           "venueCity": "Santander",
@@ -78981,6 +78981,24 @@
                 "playerName": "Riki Rodríguez",
                 "teamName": "Deportivo",
                 "text": "Lorenzo Amatucci"
+              },
+              {
+                "id": "56063299_29",
+                "type": "SUBSTITUTION",
+                "minute": 89,
+                "extraTime": null,
+                "playerName": "Ximo Navarro",
+                "teamName": "Deportivo",
+                "text": "Mario Soriano"
+              },
+              {
+                "id": "56063300_30",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": null,
+                "playerName": "Juan Carlos Arana",
+                "teamName": "Racing",
+                "text": "Iván Martín"
               }
             ]
           }
