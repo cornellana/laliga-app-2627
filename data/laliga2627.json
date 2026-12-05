@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T18:17:12Z",
+  "lastUpdated": "2026-12-05T18:33:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79529,8 +79529,8 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "45'+1'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
           "details": {
