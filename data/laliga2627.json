@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T20:46:25Z",
+  "lastUpdated": "2026-12-05T20:47:31Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80052,10 +80052,10 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "42'",
-          "statusText": "First Half",
+          "clock": "43'",
+          "statusText": "In Progress",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
@@ -80431,12 +80431,12 @@
             },
             "events": [
               {
-                "id": "56106005_2",
-                "type": "YELLOW_CARD",
-                "minute": 4,
+                "id": "56111727_3",
+                "type": "GOAL",
+                "minute": 42,
                 "extraTime": null,
-                "playerName": "Marcos Alonso",
-                "teamName": "Celta",
+                "playerName": "Gavi",
+                "teamName": "FC Barcelona",
                 "text": null
               }
             ]
@@ -84591,6 +84591,12 @@
     {
       "player": "Federico Valverde",
       "team": "Real Madrid",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Gavi",
+      "team": "FC Barcelona",
       "goals": 1,
       "penalties": null
     },
