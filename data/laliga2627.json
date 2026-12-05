@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:47:59Z",
+  "lastUpdated": "2026-12-05T21:49:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80052,9 +80052,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "3-0",
+          "result": "4-0",
           "state": "in",
-          "clock": "81'",
+          "clock": "82'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80572,6 +80572,15 @@
                 "extraTime": null,
                 "playerName": "Javi Rueda",
                 "teamName": "Celta",
+                "text": null
+              },
+              {
+                "id": "56122323_21",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "FC Barcelona",
                 "text": null
               }
             ]
