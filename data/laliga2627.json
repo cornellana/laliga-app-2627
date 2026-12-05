@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T20:52:59Z",
+  "lastUpdated": "2026-12-05T20:54:04Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80055,7 +80055,7 @@
           "result": "1-0",
           "state": "in",
           "clock": "45'+4'",
-          "statusText": "First Half",
+          "statusText": "Halftime",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
@@ -80437,6 +80437,15 @@
                 "extraTime": null,
                 "playerName": "Gavi",
                 "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "56112448_4",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": 4,
+                "playerName": "Marcos Alonso",
+                "teamName": "Celta",
                 "text": null
               }
             ]
