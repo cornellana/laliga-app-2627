@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T19:04:37Z",
+  "lastUpdated": "2026-12-05T19:05:42Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79527,9 +79527,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "2-0",
+          "result": "2-1",
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -79986,6 +79986,15 @@
                 "playerName": "Orri Óskarsson",
                 "teamName": "R. Sociedad",
                 "text": "Beñat Turrientes"
+              },
+              {
+                "id": "56100559_17",
+                "type": "GOAL",
+                "minute": 78,
+                "extraTime": null,
+                "playerName": "Luka Sucic",
+                "teamName": "R. Sociedad",
+                "text": null
               }
             ]
           }
@@ -83565,6 +83574,12 @@
       "penalties": 2
     },
     {
+      "player": "Luka Sucic",
+      "team": "R. Sociedad",
+      "goals": 6,
+      "penalties": null
+    },
+    {
       "player": "Álex Baena",
       "team": "Atlético",
       "goals": 6,
@@ -83579,12 +83594,6 @@
     {
       "player": "Jude Bellingham",
       "team": "Real Madrid",
-      "goals": 5,
-      "penalties": null
-    },
-    {
-      "player": "Luka Sucic",
-      "team": "R. Sociedad",
       "goals": 5,
       "penalties": null
     },
