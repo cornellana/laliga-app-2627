@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T19:15:30Z",
+  "lastUpdated": "2026-12-05T19:16:35Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79527,10 +79527,10 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "2-1",
+          "result": "3-1",
           "state": "in",
-          "clock": "89'",
-          "statusText": "Second Half",
+          "clock": "90'",
+          "statusText": "In Progress",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
           "details": {
@@ -80013,6 +80013,15 @@
                 "playerName": "Sergi Cardona",
                 "teamName": "Villarreal",
                 "text": "Georges Mikautadze"
+              },
+              {
+                "id": "56101451_20",
+                "type": "GOAL",
+                "minute": 89,
+                "extraTime": null,
+                "playerName": "Ayoze Pérez",
+                "teamName": "Villarreal",
+                "text": null
               }
             ]
           }
@@ -83820,6 +83829,12 @@
       "penalties": null
     },
     {
+      "player": "Ayoze Pérez",
+      "team": "Villarreal",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Bil Nsongo",
       "team": "Deportivo",
       "goals": 2,
@@ -84044,12 +84059,6 @@
     {
       "player": "Asier Osambela",
       "team": "Osasuna",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Ayoze Pérez",
-      "team": "Villarreal",
       "goals": 1,
       "penalties": null
     },
