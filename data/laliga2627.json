@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:05:10Z",
+  "lastUpdated": "2026-12-05T14:06:16Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78488,9 +78488,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "1-2",
           "state": "in",
-          "clock": "47'",
+          "clock": "49'",
           "statusText": "Second Half",
           "stadium": "El Sardineros",
           "venueCity": "Santander",
@@ -78897,7 +78897,7 @@
                 "type": "GOAL",
                 "minute": 47,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Pierre-Emerick Aubameyang",
                 "teamName": "Deportivo",
                 "text": null
               }
@@ -82481,6 +82481,12 @@
       "penalties": 2
     },
     {
+      "player": "Pierre-Emerick Aubameyang",
+      "team": "Deportivo",
+      "goals": 7,
+      "penalties": null
+    },
+    {
       "player": "Sergio Camello",
       "team": "Rayo",
       "goals": 7,
@@ -82497,12 +82503,6 @@
       "team": "Elche",
       "goals": 6,
       "penalties": 1
-    },
-    {
-      "player": "Pierre-Emerick Aubameyang",
-      "team": "Deportivo",
-      "goals": 6,
-      "penalties": null
     },
     {
       "player": "Álex Baena",
