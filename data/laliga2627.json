@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T15:32:14Z",
+  "lastUpdated": "2026-12-05T15:33:19Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79022,13 +79022,13 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "17'",
+          "clock": "18'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
           "details": {
             "homeLineup": {
-              "formation": "4-3-3",
+              "formation": "4-2-3-1",
               "players": [
                 {
                   "id": "207834",
@@ -79071,10 +79071,10 @@
                   "events": null
                 },
                 {
-                  "id": "3115984",
-                  "jersey": 36,
-                  "name": "Gnangoro Bouare Samake",
-                  "position": "CM",
+                  "id": "264078",
+                  "jersey": 4,
+                  "name": "Pedro Díaz",
+                  "position": "AM",
                   "isStarter": true,
                   "events": null
                 },
@@ -79087,9 +79087,9 @@
                   "events": null
                 },
                 {
-                  "id": "264078",
-                  "jersey": 4,
-                  "name": "Pedro Díaz",
+                  "id": "3115984",
+                  "jersey": 36,
+                  "name": "Gnangoro Bouare Samake",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
@@ -79106,7 +79106,7 @@
                   "id": "125200",
                   "jersey": 18,
                   "name": "Álvaro García",
-                  "position": "LF",
+                  "position": "AM-L",
                   "isStarter": true,
                   "events": null
                 },
@@ -79114,7 +79114,7 @@
                   "id": "260740",
                   "jersey": 19,
                   "name": "Jorge de Frutos",
-                  "position": "RF",
+                  "position": "AM-R",
                   "isStarter": true,
                   "events": null
                 },
