@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:30:17Z",
+  "lastUpdated": "2026-12-05T16:31:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79020,9 +79020,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "2-0",
           "state": "in",
-          "clock": "56'",
+          "clock": "57'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -79396,6 +79396,15 @@
                 "minute": 24,
                 "extraTime": null,
                 "playerName": "Jorge de Frutos",
+                "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56083637_4",
+                "type": "GOAL",
+                "minute": 57,
+                "extraTime": null,
+                "playerName": "Álvaro García",
                 "teamName": "Rayo",
                 "text": null
               }
@@ -83077,6 +83086,12 @@
       "penalties": null
     },
     {
+      "player": "Álvaro García",
+      "team": "Rayo",
+      "goals": 4,
+      "penalties": null
+    },
+    {
       "player": "Abde Ezzalzouli",
       "team": "Betis",
       "goals": 3,
@@ -83175,12 +83190,6 @@
     {
       "player": "Yan Diomande",
       "team": "Real Madrid",
-      "goals": 3,
-      "penalties": null
-    },
-    {
-      "player": "Álvaro García",
-      "team": "Rayo",
       "goals": 3,
       "penalties": null
     },
