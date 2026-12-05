@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T22:07:06Z",
+  "lastUpdated": "2026-12-05T10:20:53Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79024,14 +79024,14 @@
       ]
     },
     {
-      "date": "2027-01-03",
+      "date": "2027-01-02",
       "jornada": 18,
       "games": [
         {
-          "id": "401882755",
-          "time": "21:00",
-          "home": "Celta",
-          "away": "Deportivo",
+          "id": "401882750",
+          "time": "14:00",
+          "home": "Rayo",
+          "away": "Atlético",
           "jornada": 18,
           "tv": null,
           "done": false,
@@ -79039,8 +79039,40 @@
           "state": "pre",
           "clock": null,
           "statusText": null,
-          "stadium": "Balaidos",
-          "venueCity": "Vigo",
+          "stadium": "Estadio de Vallecas",
+          "venueCity": "Madrid",
+          "details": null
+        },
+        {
+          "id": "401882753",
+          "time": "16:15",
+          "home": "Levante",
+          "away": "Valencia",
+          "jornada": 18,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "Estadi Ciutat de València",
+          "venueCity": "Manises",
+          "details": null
+        },
+        {
+          "id": "401882748",
+          "time": "18:30",
+          "home": "R. Sociedad",
+          "away": "Osasuna",
+          "jornada": 18,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "Reale Arena",
+          "venueCity": "San Sebastian",
           "details": null
         },
         {
@@ -79058,12 +79090,18 @@
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
           "details": null
-        },
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "jornada": 18,
+      "games": [
         {
-          "id": "401882753",
-          "time": "21:00",
-          "home": "Levante",
-          "away": "Valencia",
+          "id": "401882747",
+          "time": "14:00",
+          "home": "Villarreal",
+          "away": "Sevilla",
           "jornada": 18,
           "tv": null,
           "done": false,
@@ -79071,13 +79109,29 @@
           "state": "pre",
           "clock": null,
           "statusText": null,
-          "stadium": "Estadi Ciutat de València",
-          "venueCity": "Manises",
+          "stadium": "Estadio de la Cerámica",
+          "venueCity": "Villarreal",
+          "details": null
+        },
+        {
+          "id": "401882749",
+          "time": "16:15",
+          "home": "Real Madrid",
+          "away": "Getafe",
+          "jornada": 18,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "Santiago Bernabéu",
+          "venueCity": "Madrid",
           "details": null
         },
         {
           "id": "401882752",
-          "time": "21:00",
+          "time": "18:30",
           "home": "Málaga",
           "away": "Elche",
           "jornada": 18,
@@ -79093,7 +79147,7 @@
         },
         {
           "id": "401882751",
-          "time": "21:00",
+          "time": "18:30",
           "home": "Racing",
           "away": "Athletic",
           "jornada": 18,
@@ -79108,10 +79162,10 @@
           "details": null
         },
         {
-          "id": "401882750",
+          "id": "401882755",
           "time": "21:00",
-          "home": "Rayo",
-          "away": "Atlético",
+          "home": "Celta",
+          "away": "Deportivo",
           "jornada": 18,
           "tv": null,
           "done": false,
@@ -79119,10 +79173,16 @@
           "state": "pre",
           "clock": null,
           "statusText": null,
-          "stadium": "Estadio de Vallecas",
-          "venueCity": "Madrid",
+          "stadium": "Balaidos",
+          "venueCity": "Vigo",
           "details": null
-        },
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "jornada": 18,
+      "games": [
         {
           "id": "401882756",
           "time": "21:00",
@@ -79137,54 +79197,6 @@
           "statusText": null,
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
-          "details": null
-        },
-        {
-          "id": "401882749",
-          "time": "21:00",
-          "home": "Real Madrid",
-          "away": "Getafe",
-          "jornada": 18,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Santiago Bernabéu",
-          "venueCity": "Madrid",
-          "details": null
-        },
-        {
-          "id": "401882748",
-          "time": "21:00",
-          "home": "R. Sociedad",
-          "away": "Osasuna",
-          "jornada": 18,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Reale Arena",
-          "venueCity": "San Sebastian",
-          "details": null
-        },
-        {
-          "id": "401882747",
-          "time": "21:00",
-          "home": "Villarreal",
-          "away": "Sevilla",
-          "jornada": 18,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Estadio de la Cerámica",
-          "venueCity": "Villarreal",
           "details": null
         }
       ]
