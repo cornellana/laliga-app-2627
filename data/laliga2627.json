@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:47:40Z",
+  "lastUpdated": "2026-12-05T16:48:45Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79022,7 +79022,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "74'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -79449,18 +79449,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 73,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Fran Pérez",
                 "teamName": "Rayo",
-                "text": null
+                "text": "Jorge de Frutos"
               },
               {
                 "id": "56086840_14",
                 "type": "SUBSTITUTION",
                 "minute": 73,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Paco Cortés",
                 "teamName": "Levante",
-                "text": null
+                "text": "Thiago Fernández"
               }
             ]
           }
