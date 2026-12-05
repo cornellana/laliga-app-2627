@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:53:27Z",
+  "lastUpdated": "2026-12-05T14:54:32Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78487,11 +78487,11 @@
           "away": "Deportivo",
           "jornada": 15,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "1-2",
-          "state": "in",
-          "clock": "90'+6'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "El Sardineros",
           "venueCity": "Santander",
           "details": {
