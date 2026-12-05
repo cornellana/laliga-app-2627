@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:58:34Z",
+  "lastUpdated": "2026-12-05T16:59:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79022,8 +79022,8 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "84'",
-          "statusText": "Second Half",
+          "clock": "86'",
+          "statusText": "In Progress",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
           "details": {
@@ -79479,6 +79479,33 @@
                 "playerName": "Enzo Bardeli",
                 "teamName": "Levante",
                 "text": "Dani Requena"
+              },
+              {
+                "id": "56088869_17",
+                "type": "YELLOW_CARD",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": "Randy Nteka",
+                "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56088870_18",
+                "type": "SUBSTITUTION",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56088871_19",
+                "type": "SUBSTITUTION",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Rayo",
+                "text": null
               }
             ]
           }
