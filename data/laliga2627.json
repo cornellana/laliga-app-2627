@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T19:22:02Z",
+  "lastUpdated": "2026-12-05T19:23:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79526,11 +79526,11 @@
           "away": "R. Sociedad",
           "jornada": 15,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "3-1",
-          "state": "in",
-          "clock": "90'+5'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
           "details": {
