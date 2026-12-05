@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:49:05Z",
+  "lastUpdated": "2026-12-05T21:50:10Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80054,7 +80054,7 @@
           "done": false,
           "result": "4-0",
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80579,7 +80579,16 @@
                 "type": "SUBSTITUTION",
                 "minute": 80,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Brian Fariñas",
+                "teamName": "FC Barcelona",
+                "text": "Eric García"
+              },
+              {
+                "id": "56122288_22",
+                "type": "GOAL",
+                "minute": 81,
+                "extraTime": null,
+                "playerName": "Raphinha",
                 "teamName": "FC Barcelona",
                 "text": null
               }
@@ -84063,7 +84072,7 @@
     {
       "player": "Raphinha",
       "team": "FC Barcelona",
-      "goals": 20,
+      "goals": 21,
       "penalties": 4
     },
     {
