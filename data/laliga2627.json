@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T18:50:25Z",
+  "lastUpdated": "2026-12-05T18:51:30Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79529,7 +79529,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "64'",
+          "clock": "65'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -79925,16 +79925,7 @@
                 "text": null
               },
               {
-                "id": "56099120_10",
-                "type": "SUBSTITUTION",
-                "minute": 61,
-                "extraTime": null,
-                "playerName": "Héctor Fort",
-                "teamName": "R. Sociedad",
-                "text": "Jon Aramburu"
-              },
-              {
-                "id": "56099121_11",
+                "id": "56099121_10",
                 "type": "SUBSTITUTION",
                 "minute": 62,
                 "extraTime": null,
@@ -79943,13 +79934,22 @@
                 "text": "Pablo Marín"
               },
               {
-                "id": "56099122_12",
+                "id": "56099122_11",
                 "type": "SUBSTITUTION",
-                "minute": 63,
+                "minute": 62,
                 "extraTime": null,
                 "playerName": "Mamadou Sarr",
                 "teamName": "R. Sociedad",
                 "text": "Jon Martín"
+              },
+              {
+                "id": "56099120_12",
+                "type": "SUBSTITUTION",
+                "minute": 62,
+                "extraTime": null,
+                "playerName": "Héctor Fort",
+                "teamName": "R. Sociedad",
+                "text": "Jon Aramburu"
               }
             ]
           }
