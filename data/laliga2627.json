@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T17:33:42Z",
+  "lastUpdated": "2026-12-05T17:34:48Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79529,7 +79529,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "3'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -79735,9 +79735,9 @@
                   "events": null
                 },
                 {
-                  "id": "297371",
-                  "jersey": 8,
-                  "name": "Beñat Turrientes",
+                  "id": "388601",
+                  "jersey": 4,
+                  "name": "Jon Gorrotxategi",
                   "position": "DM",
                   "isStarter": true,
                   "events": null
@@ -79759,17 +79759,17 @@
                   "events": null
                 },
                 {
-                  "id": "229018",
-                  "jersey": 10,
-                  "name": "Mikel Oyarzabal",
+                  "id": "297371",
+                  "jersey": 8,
+                  "name": "Beñat Turrientes",
                   "position": "CM-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "388601",
-                  "jersey": 4,
-                  "name": "Jon Gorrotxategi",
+                  "id": "306263",
+                  "jersey": 24,
+                  "name": "Luka Sucic",
                   "position": "CM-R",
                   "isStarter": true,
                   "events": null
@@ -79791,9 +79791,9 @@
                   "events": null
                 },
                 {
-                  "id": "306263",
-                  "jersey": 24,
-                  "name": "Luka Sucic",
+                  "id": "229018",
+                  "jersey": 10,
+                  "name": "Mikel Oyarzabal",
                   "position": "F",
                   "isStarter": true,
                   "events": null
