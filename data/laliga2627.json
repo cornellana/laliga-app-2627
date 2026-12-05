@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T13:38:24Z",
+  "lastUpdated": "2026-12-05T13:39:29Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78490,7 +78490,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "38'",
+          "clock": "39'",
           "statusText": "First Half",
           "stadium": "El Sardineros",
           "venueCity": "Santander",
@@ -78881,6 +78881,15 @@
                 "extraTime": null,
                 "playerName": "Sergio Canales",
                 "teamName": "Racing",
+                "text": null
+              },
+              {
+                "id": "56056285_10",
+                "type": "GOAL",
+                "minute": 38,
+                "extraTime": null,
+                "playerName": "Giacomo Quagliata",
+                "teamName": "Deportivo",
                 "text": null
               }
             ]
@@ -83083,6 +83092,12 @@
     {
       "player": "Gerard Martín",
       "team": "FC Barcelona",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Giacomo Quagliata",
+      "team": "Deportivo",
       "goals": 1,
       "penalties": null
     },
