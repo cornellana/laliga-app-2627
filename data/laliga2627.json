@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:36:59Z",
+  "lastUpdated": "2026-12-05T14:38:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78490,7 +78490,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "79'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "El Sardineros",
           "venueCity": "Santander",
@@ -78940,7 +78940,7 @@
               {
                 "id": "56061709_24",
                 "type": "SUBSTITUTION",
-                "minute": 77,
+                "minute": 76,
                 "extraTime": null,
                 "playerName": "Luismi Cruz",
                 "teamName": "Deportivo",
