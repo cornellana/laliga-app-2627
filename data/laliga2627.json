@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:41:27Z",
+  "lastUpdated": "2026-12-05T21:42:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80054,7 +80054,7 @@
           "done": false,
           "result": "3-0",
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80537,6 +80537,33 @@
                 "playerName": "Raphinha",
                 "teamName": "FC Barcelona",
                 "text": null
+              },
+              {
+                "id": "56121338_17",
+                "type": "SUBSTITUTION",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": "Gerard Martín",
+                "teamName": "FC Barcelona",
+                "text": "Rodri"
+              },
+              {
+                "id": "56121340_18",
+                "type": "SUBSTITUTION",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": "Dani Olmo",
+                "teamName": "FC Barcelona",
+                "text": "Anthony Gordon"
+              },
+              {
+                "id": "56121341_19",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Iago Aspas",
+                "teamName": "Celta",
+                "text": "Pablo Durán"
               }
             ]
           }
