@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T18:54:46Z",
+  "lastUpdated": "2026-12-05T18:55:52Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79529,7 +79529,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -79925,16 +79925,7 @@
                 "text": null
               },
               {
-                "id": "56099121_10",
-                "type": "SUBSTITUTION",
-                "minute": 62,
-                "extraTime": null,
-                "playerName": "Arsen Zakharyan",
-                "teamName": "R. Sociedad",
-                "text": "Pablo Marín"
-              },
-              {
-                "id": "56099122_11",
+                "id": "56099122_10",
                 "type": "SUBSTITUTION",
                 "minute": 62,
                 "extraTime": null,
@@ -79943,13 +79934,22 @@
                 "text": "Jon Martín"
               },
               {
-                "id": "56099120_12",
+                "id": "56099120_11",
                 "type": "SUBSTITUTION",
                 "minute": 62,
                 "extraTime": null,
                 "playerName": "Héctor Fort",
                 "teamName": "R. Sociedad",
                 "text": "Jon Aramburu"
+              },
+              {
+                "id": "56099121_12",
+                "type": "SUBSTITUTION",
+                "minute": 62,
+                "extraTime": null,
+                "playerName": "Arsen Zakharyan",
+                "teamName": "R. Sociedad",
+                "text": "Pablo Marín"
               },
               {
                 "id": "56099554_13",
@@ -79959,6 +79959,24 @@
                 "playerName": "Georges Mikautadze",
                 "teamName": "Villarreal",
                 "text": null
+              },
+              {
+                "id": "56099672_14",
+                "type": "SUBSTITUTION",
+                "minute": 68,
+                "extraTime": null,
+                "playerName": "Santi Comesaña",
+                "teamName": "Villarreal",
+                "text": "Carlos Maciá"
+              },
+              {
+                "id": "56099673_15",
+                "type": "SUBSTITUTION",
+                "minute": 68,
+                "extraTime": null,
+                "playerName": "Gerard Moreno",
+                "teamName": "Villarreal",
+                "text": "Alberto Moleiro"
               }
             ]
           }
