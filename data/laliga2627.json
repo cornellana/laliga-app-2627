@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T13:47:10Z",
+  "lastUpdated": "2026-12-05T13:48:16Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78490,8 +78490,8 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "45'+2'",
-          "statusText": "First Half",
+          "clock": "45'+3'",
+          "statusText": "Halftime",
           "stadium": "El Sardineros",
           "venueCity": "Santander",
           "details": {
