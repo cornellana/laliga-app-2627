@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T20:07:05Z",
+  "lastUpdated": "2026-12-05T20:08:10Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80054,7 +80054,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "3'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80111,17 +80111,17 @@
                   "events": null
                 },
                 {
-                  "id": "354334",
-                  "jersey": 7,
-                  "name": "Fermín López",
+                  "id": "323702",
+                  "jersey": 6,
+                  "name": "Gavi",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "323702",
-                  "jersey": 6,
-                  "name": "Gavi",
+                  "id": "354334",
+                  "jersey": 7,
+                  "name": "Fermín López",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
