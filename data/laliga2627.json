@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:25:05Z",
+  "lastUpdated": "2026-12-05T21:26:10Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80054,7 +80054,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "58'",
+          "clock": "59'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80501,6 +80501,15 @@
                 "playerName": "Anthony Gordon",
                 "teamName": "FC Barcelona",
                 "text": null
+              },
+              {
+                "id": "56118195_13",
+                "type": "SUBSTITUTION",
+                "minute": 59,
+                "extraTime": null,
+                "playerName": "Hugo Burcio",
+                "teamName": "Celta",
+                "text": "Andrés Antañón"
               }
             ]
           }
