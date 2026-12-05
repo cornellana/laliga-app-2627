@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:35:53Z",
+  "lastUpdated": "2026-12-05T14:36:59Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78490,7 +78490,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "El Sardineros",
           "venueCity": "Santander",
@@ -78927,6 +78927,24 @@
                 "playerName": "Asier Villalibre",
                 "teamName": "Racing",
                 "text": "Matteo Prati"
+              },
+              {
+                "id": "56061708_23",
+                "type": "SUBSTITUTION",
+                "minute": 76,
+                "extraTime": null,
+                "playerName": "Diego Villares",
+                "teamName": "Deportivo",
+                "text": "Marc Casadó"
+              },
+              {
+                "id": "56061709_24",
+                "type": "SUBSTITUTION",
+                "minute": 77,
+                "extraTime": null,
+                "playerName": "Luismi Cruz",
+                "teamName": "Deportivo",
+                "text": "David Mella"
               }
             ]
           }
