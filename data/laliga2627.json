@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T20:54:04Z",
+  "lastUpdated": "2026-12-05T21:13:02Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80054,8 +80054,8 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "45'+4'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
@@ -80447,6 +80447,15 @@
                 "playerName": "Marcos Alonso",
                 "teamName": "Celta",
                 "text": null
+              },
+              {
+                "id": "56115558_6",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Javi Galán",
+                "teamName": "Celta",
+                "text": "Marcos Alonso"
               }
             ]
           }
