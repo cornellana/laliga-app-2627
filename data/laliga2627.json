@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:55:38Z",
+  "lastUpdated": "2026-12-05T21:56:44Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80052,9 +80052,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "4-0",
+          "result": "4-1",
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80607,6 +80607,15 @@
                 "minute": 84,
                 "extraTime": null,
                 "playerName": "Ilaix Moriba",
+                "teamName": "Celta",
+                "text": null
+              },
+              {
+                "id": "56123079_25",
+                "type": "GOAL",
+                "minute": 89,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Celta",
                 "text": null
               }
