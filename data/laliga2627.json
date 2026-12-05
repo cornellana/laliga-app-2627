@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T13:03:29Z",
+  "lastUpdated": "2026-12-05T13:04:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78490,7 +78490,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "3'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "El Sardineros",
           "venueCity": "Santander",
@@ -78699,7 +78699,7 @@
                   "id": "259915",
                   "jersey": 15,
                   "name": "Miguel Loureiro",
-                  "position": "CD",
+                  "position": "CD-L",
                   "isStarter": true,
                   "events": null
                 },
@@ -78707,14 +78707,6 @@
                   "id": "188398",
                   "jersey": 20,
                   "name": "José María Giménez",
-                  "position": "CD-L",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "308006",
-                  "jersey": 2,
-                  "name": "Adrià Altimira",
                   "position": "CD-R",
                   "isStarter": true,
                   "events": null
@@ -78728,9 +78720,9 @@
                   "events": null
                 },
                 {
-                  "id": "375390",
-                  "jersey": 11,
-                  "name": "David Mella",
+                  "id": "308006",
+                  "jersey": 2,
+                  "name": "Adrià Altimira",
                   "position": "RB",
                   "isStarter": true,
                   "events": null
@@ -78739,7 +78731,7 @@
                   "id": "345489",
                   "jersey": 6,
                   "name": "Marc Casadó",
-                  "position": "CM",
+                  "position": "CM-L",
                   "isStarter": true,
                   "events": null
                 },
@@ -78747,7 +78739,7 @@
                   "id": "356639",
                   "jersey": 16,
                   "name": "Lorenzo Amatucci",
-                  "position": "CM-L",
+                  "position": "CM-R",
                   "isStarter": true,
                   "events": null
                 },
@@ -78755,7 +78747,15 @@
                   "id": "297353",
                   "jersey": 21,
                   "name": "Mario Soriano Carreno",
-                  "position": "CM-R",
+                  "position": "LM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "375390",
+                  "jersey": 11,
+                  "name": "David Mella",
+                  "position": "RM",
                   "isStarter": true,
                   "events": null
                 },
