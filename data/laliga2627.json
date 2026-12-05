@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T17:32:37Z",
+  "lastUpdated": "2026-12-05T17:33:42Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79529,7 +79529,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "2'",
+          "clock": "3'",
           "statusText": "First Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -79708,7 +79708,7 @@
               ]
             },
             "awayLineup": {
-              "formation": "4-4-2",
+              "formation": "4-1-4-1",
               "players": [
                 {
                   "id": "217319",
@@ -79735,6 +79735,14 @@
                   "events": null
                 },
                 {
+                  "id": "297371",
+                  "jersey": 8,
+                  "name": "Beñat Turrientes",
+                  "position": "DM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
                   "id": "265993",
                   "jersey": 17,
                   "name": "Sergio Gómez",
@@ -79751,17 +79759,17 @@
                   "events": null
                 },
                 {
-                  "id": "388601",
-                  "jersey": 4,
-                  "name": "Jon Gorrotxategi",
+                  "id": "229018",
+                  "jersey": 10,
+                  "name": "Mikel Oyarzabal",
                   "position": "CM-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "297371",
-                  "jersey": 8,
-                  "name": "Beñat Turrientes",
+                  "id": "388601",
+                  "jersey": 4,
+                  "name": "Jon Gorrotxategi",
                   "position": "CM-R",
                   "isStarter": true,
                   "events": null
@@ -79786,15 +79794,7 @@
                   "id": "306263",
                   "jersey": 24,
                   "name": "Luka Sucic",
-                  "position": "CF-L",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "229018",
-                  "jersey": 10,
-                  "name": "Mikel Oyarzabal",
-                  "position": "CF-R",
+                  "position": "F",
                   "isStarter": true,
                   "events": null
                 },
