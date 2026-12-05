@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:46:35Z",
+  "lastUpdated": "2026-12-05T16:47:40Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79022,7 +79022,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "73'",
+          "clock": "74'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -79443,6 +79443,24 @@
                 "playerName": "Karl Etta Eyong",
                 "teamName": "Levante",
                 "text": "Víctor García"
+              },
+              {
+                "id": "56086839_13",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56086840_14",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Levante",
+                "text": null
               }
             ]
           }
