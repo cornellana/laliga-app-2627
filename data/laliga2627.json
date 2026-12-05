@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:44:43Z",
+  "lastUpdated": "2026-12-05T21:45:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80054,7 +80054,7 @@
           "done": false,
           "result": "3-0",
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80564,6 +80564,15 @@
                 "playerName": "Iago Aspas",
                 "teamName": "Celta",
                 "text": "Pablo Durán"
+              },
+              {
+                "id": "56121788_20",
+                "type": "YELLOW_CARD",
+                "minute": 76,
+                "extraTime": null,
+                "playerName": "Javi Rueda",
+                "teamName": "Celta",
+                "text": null
               }
             ]
           }
