@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T13:25:18Z",
+  "lastUpdated": "2026-12-05T13:26:24Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78490,7 +78490,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "25'",
+          "clock": "26'",
           "statusText": "First Half",
           "stadium": "El Sardineros",
           "venueCity": "Santander",
@@ -78873,7 +78873,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56055672_9",
+                "type": "GOAL",
+                "minute": 26,
+                "extraTime": null,
+                "playerName": "Sergio Canales",
+                "teamName": "Racing",
+                "text": null
+              }
+            ]
           }
         },
         {
@@ -82657,6 +82667,12 @@
       "penalties": null
     },
     {
+      "player": "Sergio Canales",
+      "team": "Racing",
+      "goals": 3,
+      "penalties": 1
+    },
+    {
       "player": "Yan Diomande",
       "team": "Real Madrid",
       "goals": 3,
@@ -82811,12 +82827,6 @@
       "team": "Athletic",
       "goals": 2,
       "penalties": null
-    },
-    {
-      "player": "Sergio Canales",
-      "team": "Racing",
-      "goals": 2,
-      "penalties": 1
     },
     {
       "player": "Tajon Buchanan",
