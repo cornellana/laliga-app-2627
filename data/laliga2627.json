@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:24:00Z",
+  "lastUpdated": "2026-12-05T21:25:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80052,9 +80052,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "2-0",
           "state": "in",
-          "clock": "57'",
+          "clock": "58'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80483,6 +80483,24 @@
                 "playerName": "Raphinha",
                 "teamName": "FC Barcelona",
                 "text": "Gabriel Jesus"
+              },
+              {
+                "id": "56117927_11",
+                "type": "SUBSTITUTION",
+                "minute": 56,
+                "extraTime": null,
+                "playerName": "Pedri",
+                "teamName": "FC Barcelona",
+                "text": "Gavi"
+              },
+              {
+                "id": "56118029_12",
+                "type": "GOAL",
+                "minute": 57,
+                "extraTime": null,
+                "playerName": "Anthony Gordon",
+                "teamName": "FC Barcelona",
+                "text": null
               }
             ]
           }
@@ -84142,6 +84160,12 @@
       "penalties": null
     },
     {
+      "player": "Anthony Gordon",
+      "team": "FC Barcelona",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Carlos Espí",
       "team": "Real Madrid",
       "goals": 3,
@@ -84258,12 +84282,6 @@
     {
       "player": "Ander Barrenetxea",
       "team": "R. Sociedad",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Anthony Gordon",
-      "team": "FC Barcelona",
       "goals": 2,
       "penalties": null
     },
