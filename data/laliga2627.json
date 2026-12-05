@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:52:22Z",
+  "lastUpdated": "2026-12-05T21:53:28Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80054,7 +80054,7 @@
           "done": false,
           "result": "4-0",
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80599,6 +80599,15 @@
                 "extraTime": null,
                 "playerName": "Fermín López",
                 "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "56122818_24",
+                "type": "YELLOW_CARD",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": "Ilaix Moriba",
+                "teamName": "Celta",
                 "text": null
               }
             ]
