@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T15:28:53Z",
+  "lastUpdated": "2026-12-05T15:30:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79022,7 +79022,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "13'",
+          "clock": "15'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -79095,9 +79095,9 @@
                   "events": null
                 },
                 {
-                  "id": "260740",
-                  "jersey": 19,
-                  "name": "Jorge de Frutos",
+                  "id": "264197",
+                  "jersey": 7,
+                  "name": "Isi Palazón",
                   "position": "F",
                   "isStarter": true,
                   "events": null
@@ -79111,9 +79111,9 @@
                   "events": null
                 },
                 {
-                  "id": "264197",
-                  "jersey": 7,
-                  "name": "Isi Palazón",
+                  "id": "260740",
+                  "jersey": 19,
+                  "name": "Jorge de Frutos",
                   "position": "RF",
                   "isStarter": true,
                   "events": null
