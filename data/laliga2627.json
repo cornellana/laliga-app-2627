@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T15:16:45Z",
+  "lastUpdated": "2026-12-05T15:17:51Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79022,7 +79022,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "1'",
+          "clock": "2'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -79284,17 +79284,17 @@
                   "events": null
                 },
                 {
-                  "id": "267591",
-                  "jersey": 7,
-                  "name": "Roger Brugué",
+                  "id": "311054",
+                  "jersey": 9,
+                  "name": "Iván Romero",
                   "position": "CF-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "311054",
-                  "jersey": 9,
-                  "name": "Iván Romero",
+                  "id": "267591",
+                  "jersey": 7,
+                  "name": "Roger Brugué",
                   "position": "CF-R",
                   "isStarter": true,
                   "events": null
