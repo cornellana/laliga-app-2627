@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:34:54Z",
+  "lastUpdated": "2026-12-05T21:36:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80052,9 +80052,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "2-0",
+          "result": "3-0",
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80518,6 +80518,24 @@
                 "extraTime": null,
                 "playerName": "Javi Galán",
                 "teamName": "Celta",
+                "text": null
+              },
+              {
+                "id": "56120271_15",
+                "type": "YELLOW_CARD",
+                "minute": 67,
+                "extraTime": null,
+                "playerName": "Hugo Burcio",
+                "teamName": "Celta",
+                "text": null
+              },
+              {
+                "id": "56120288_16",
+                "type": "GOAL",
+                "minute": 68,
+                "extraTime": null,
+                "playerName": "Raphinha",
+                "teamName": "FC Barcelona",
                 "text": null
               }
             ]
@@ -84000,7 +84018,7 @@
     {
       "player": "Raphinha",
       "team": "FC Barcelona",
-      "goals": 19,
+      "goals": 20,
       "penalties": 4
     },
     {
