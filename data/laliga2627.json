@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:22:54Z",
+  "lastUpdated": "2026-12-05T21:24:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80054,7 +80054,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "56'",
+          "clock": "57'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80474,6 +80474,15 @@
                 "playerName": "Williot Swedberg",
                 "teamName": "Celta",
                 "text": "Álvaro Núñez"
+              },
+              {
+                "id": "56117729_10",
+                "type": "SUBSTITUTION",
+                "minute": 56,
+                "extraTime": null,
+                "playerName": "Raphinha",
+                "teamName": "FC Barcelona",
+                "text": "Gabriel Jesus"
               }
             ]
           }
