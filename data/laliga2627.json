@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T15:39:51Z",
+  "lastUpdated": "2026-12-05T15:40:56Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79020,9 +79020,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "24'",
+          "clock": "25'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -79389,7 +79389,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56073084_1",
+                "type": "GOAL",
+                "minute": 24,
+                "extraTime": null,
+                "playerName": "Jorge de Frutos",
+                "teamName": "Rayo",
+                "text": null
+              }
+            ]
           }
         },
         {
@@ -83043,6 +83053,12 @@
       "penalties": null
     },
     {
+      "player": "Jorge de Frutos",
+      "team": "Rayo",
+      "goals": 4,
+      "penalties": null
+    },
+    {
       "player": "Mariano Díaz",
       "team": "Alavés",
       "goals": 4,
@@ -83099,12 +83115,6 @@
     {
       "player": "Iñaki Williams",
       "team": "Athletic",
-      "goals": 3,
-      "penalties": null
-    },
-    {
-      "player": "Jorge de Frutos",
-      "team": "Rayo",
       "goals": 3,
       "penalties": null
     },
