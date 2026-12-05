@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:57:28Z",
+  "lastUpdated": "2026-12-05T16:58:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79022,7 +79022,7 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "83'",
+          "clock": "84'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -79476,9 +79476,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 81,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Enzo Bardeli",
                 "teamName": "Levante",
-                "text": null
+                "text": "Dani Requena"
               }
             ]
           }
