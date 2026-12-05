@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T19:18:46Z",
+  "lastUpdated": "2026-12-05T19:19:52Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79529,7 +79529,7 @@
           "done": false,
           "result": "3-1",
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -80028,9 +80028,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 90,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Dani Díaz",
                 "teamName": "R. Sociedad",
-                "text": null
+                "text": "Gonçalo Guedes"
               },
               {
                 "id": "56101553_22",
