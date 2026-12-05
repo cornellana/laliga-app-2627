@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T18:49:19Z",
+  "lastUpdated": "2026-12-05T18:50:25Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79529,7 +79529,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "63'",
+          "clock": "64'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -79923,6 +79923,33 @@
                 "playerName": "Carlos Romero",
                 "teamName": "Villarreal",
                 "text": null
+              },
+              {
+                "id": "56099120_10",
+                "type": "SUBSTITUTION",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "Héctor Fort",
+                "teamName": "R. Sociedad",
+                "text": "Jon Aramburu"
+              },
+              {
+                "id": "56099121_11",
+                "type": "SUBSTITUTION",
+                "minute": 62,
+                "extraTime": null,
+                "playerName": "Arsen Zakharyan",
+                "teamName": "R. Sociedad",
+                "text": "Pablo Marín"
+              },
+              {
+                "id": "56099122_12",
+                "type": "SUBSTITUTION",
+                "minute": 63,
+                "extraTime": null,
+                "playerName": "Mamadou Sarr",
+                "teamName": "R. Sociedad",
+                "text": "Jon Martín"
               }
             ]
           }
