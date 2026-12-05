@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:53:07Z",
+  "lastUpdated": "2026-12-05T16:54:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79020,9 +79020,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "2-0",
+          "result": "2-1",
           "state": "in",
-          "clock": "79'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -79461,6 +79461,15 @@
                 "playerName": "Paco Cortés",
                 "teamName": "Levante",
                 "text": "Thiago Fernández"
+              },
+              {
+                "id": "56087977_15",
+                "type": "GOAL",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": "Karl Etta Eyong",
+                "teamName": "Levante",
+                "text": null
               }
             ]
           }
@@ -83356,6 +83365,12 @@
       "penalties": null
     },
     {
+      "player": "Karl Etta Eyong",
+      "team": "Levante",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Kike Salas",
       "team": "Sevilla",
       "goals": 2,
@@ -83784,12 +83799,6 @@
     {
       "player": "Jules Koundé",
       "team": "FC Barcelona",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Karl Etta Eyong",
-      "team": "Levante",
       "goals": 1,
       "penalties": null
     },
