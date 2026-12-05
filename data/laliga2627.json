@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:24:55Z",
+  "lastUpdated": "2026-12-05T14:26:01Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78490,7 +78490,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "El Sardineros",
           "venueCity": "Santander",
@@ -78902,7 +78902,7 @@
                 "text": null
               },
               {
-                "id": "56059890_19",
+                "id": "56059890_20",
                 "type": "SUBSTITUTION",
                 "minute": 59,
                 "extraTime": null,
@@ -78911,7 +78911,7 @@
                 "text": "Pablo Ramón because of an injury"
               },
               {
-                "id": "56059987_20",
+                "id": "56059987_21",
                 "type": "SUBSTITUTION",
                 "minute": 59,
                 "extraTime": null,
@@ -78920,7 +78920,7 @@
                 "text": "Iker Luque"
               },
               {
-                "id": "56059988_21",
+                "id": "56059988_22",
                 "type": "SUBSTITUTION",
                 "minute": 59,
                 "extraTime": null,
