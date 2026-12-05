@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:26:10Z",
+  "lastUpdated": "2026-12-05T21:27:16Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80054,7 +80054,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80505,7 +80505,7 @@
               {
                 "id": "56118195_13",
                 "type": "SUBSTITUTION",
-                "minute": 59,
+                "minute": 58,
                 "extraTime": null,
                 "playerName": "Hugo Burcio",
                 "teamName": "Celta",
