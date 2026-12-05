@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T18:53:41Z",
+  "lastUpdated": "2026-12-05T18:54:46Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79529,7 +79529,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -79950,6 +79950,15 @@
                 "playerName": "Héctor Fort",
                 "teamName": "R. Sociedad",
                 "text": "Jon Aramburu"
+              },
+              {
+                "id": "56099554_13",
+                "type": "GOAL",
+                "minute": 67,
+                "extraTime": null,
+                "playerName": "Georges Mikautadze",
+                "teamName": "Villarreal",
+                "text": null
               }
             ]
           }
@@ -83523,6 +83532,12 @@
       "penalties": 1
     },
     {
+      "player": "Georges Mikautadze",
+      "team": "Villarreal",
+      "goals": 6,
+      "penalties": 2
+    },
+    {
       "player": "Álex Baena",
       "team": "Atlético",
       "goals": 6,
@@ -83531,12 +83546,6 @@
     {
       "player": "Alex Berenguer",
       "team": "Athletic",
-      "goals": 5,
-      "penalties": 2
-    },
-    {
-      "player": "Georges Mikautadze",
-      "team": "Villarreal",
       "goals": 5,
       "penalties": 2
     },
