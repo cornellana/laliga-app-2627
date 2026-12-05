@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:32:42Z",
+  "lastUpdated": "2026-12-05T21:33:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80054,7 +80054,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "65'",
+          "clock": "67'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80510,6 +80510,15 @@
                 "playerName": "Hugo Burcio",
                 "teamName": "Celta",
                 "text": "Andrés Antañón"
+              },
+              {
+                "id": "56119785_14",
+                "type": "YELLOW_CARD",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": "Javi Galán",
+                "teamName": "Celta",
+                "text": null
               }
             ]
           }
