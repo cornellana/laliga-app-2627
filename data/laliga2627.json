@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T21:56:44Z",
+  "lastUpdated": "2026-12-05T21:57:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80054,7 +80054,7 @@
           "done": false,
           "result": "4-1",
           "state": "in",
-          "clock": "90'",
+          "clock": "90'+1'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -80615,7 +80615,7 @@
                 "type": "GOAL",
                 "minute": 89,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Williot Swedberg",
                 "teamName": "Celta",
                 "text": null
               }
@@ -85167,6 +85167,12 @@
     {
       "player": "Ville Koski",
       "team": "Alavés",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Williot Swedberg",
+      "team": "Celta",
       "goals": 1,
       "penalties": null
     },
