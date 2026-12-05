@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:44:39Z",
+  "lastUpdated": "2026-12-05T14:45:45Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -78490,7 +78490,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "87'",
+          "clock": "88'",
           "statusText": "Second Half",
           "stadium": "El Sardineros",
           "venueCity": "Santander",
@@ -78963,6 +78963,15 @@
                 "playerName": "Aarón Martín",
                 "teamName": "Racing",
                 "text": "Jeanuël Belocian"
+              },
+              {
+                "id": "56062904_27",
+                "type": "YELLOW_CARD",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": "José María Giménez",
+                "teamName": "Deportivo",
+                "text": null
               }
             ]
           }
