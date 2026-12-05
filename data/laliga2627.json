@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:56:22Z",
+  "lastUpdated": "2026-12-05T16:57:28Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -79022,7 +79022,7 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -79468,6 +79468,15 @@
                 "minute": 79,
                 "extraTime": null,
                 "playerName": "Karl Etta Eyong",
+                "teamName": "Levante",
+                "text": null
+              },
+              {
+                "id": "56088604_16",
+                "type": "SUBSTITUTION",
+                "minute": 81,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Levante",
                 "text": null
               }
