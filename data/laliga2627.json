@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T18:45:20Z",
+  "lastUpdated": "2026-12-06T18:46:55Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81712,7 +81712,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "56'",
+          "clock": "57'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -82070,6 +82070,24 @@
                 "minute": 54,
                 "extraTime": null,
                 "playerName": "Enes Ünal",
+                "teamName": "Getafe",
+                "text": null
+              },
+              {
+                "id": "56172318_10",
+                "type": "YELLOW_CARD",
+                "minute": 55,
+                "extraTime": null,
+                "playerName": "Pepelu",
+                "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56172319_11",
+                "type": "YELLOW_CARD",
+                "minute": 56,
+                "extraTime": null,
+                "playerName": "Ramón Terrats",
                 "teamName": "Getafe",
                 "text": null
               }
