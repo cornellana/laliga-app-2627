@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:36:36Z",
+  "lastUpdated": "2026-12-06T21:37:44Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82212,8 +82212,8 @@
           "done": false,
           "result": "4-4",
           "state": "in",
-          "clock": "74'",
-          "statusText": "Second Half",
+          "clock": "75'",
+          "statusText": "In Progress",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
           "details": {
@@ -82721,6 +82721,15 @@
                 "playerName": "Troy Parrott",
                 "teamName": "Betis",
                 "text": "Cucho Hernández"
+              },
+              {
+                "id": "56182491_17",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Atlético",
+                "text": null
               }
             ]
           }
