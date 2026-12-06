@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:41:00Z",
+  "lastUpdated": "2026-12-06T21:42:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82212,7 +82212,7 @@
           "done": false,
           "result": "4-4",
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82730,6 +82730,24 @@
                 "playerName": "Alejandro Grimaldo",
                 "teamName": "Atlético",
                 "text": "Dani Martinez"
+              },
+              {
+                "id": "56182851_18",
+                "type": "SUBSTITUTION",
+                "minute": 77,
+                "extraTime": null,
+                "playerName": "Ángel Ortiz",
+                "teamName": "Betis",
+                "text": "Héctor Bellerín"
+              },
+              {
+                "id": "56182864_19",
+                "type": "YELLOW_CARD",
+                "minute": 78,
+                "extraTime": null,
+                "playerName": "Marc Bartra",
+                "teamName": "Betis",
+                "text": null
               }
             ]
           }
