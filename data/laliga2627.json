@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:34:41Z",
+  "lastUpdated": "2026-12-06T16:35:46Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81153,7 +81153,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "57'",
+          "clock": "58'",
           "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -81598,6 +81598,15 @@
                 "extraTime": null,
                 "playerName": "Aymeric Laporte",
                 "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56160089_20",
+                "type": "GOAL",
+                "minute": 56,
+                "extraTime": null,
+                "playerName": "Dean Huijsen",
+                "teamName": "Real Madrid",
                 "text": null
               }
             ]
@@ -85672,6 +85681,12 @@
     {
       "player": "David Otorbi",
       "team": "Valencia",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Dean Huijsen",
+      "team": "Real Madrid",
       "goals": 1,
       "penalties": null
     },
