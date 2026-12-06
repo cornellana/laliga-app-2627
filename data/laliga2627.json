@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T18:46:55Z",
+  "lastUpdated": "2026-12-06T18:48:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81712,7 +81712,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "57'",
+          "clock": "58'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -82088,6 +82088,15 @@
                 "minute": 56,
                 "extraTime": null,
                 "playerName": "Ramón Terrats",
+                "teamName": "Getafe",
+                "text": null
+              },
+              {
+                "id": "56172377_12",
+                "type": "YELLOW_CARD",
+                "minute": 58,
+                "extraTime": null,
+                "playerName": "Sebastián Boselli",
                 "teamName": "Getafe",
                 "text": null
               }
