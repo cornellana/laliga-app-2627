@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T19:21:39Z",
+  "lastUpdated": "2026-12-06T19:22:44Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81712,7 +81712,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -82189,6 +82189,15 @@
                 "playerName": "Hugo Duro",
                 "teamName": "Valencia",
                 "text": "Arnaut Danjuma"
+              },
+              {
+                "id": "56173930_25",
+                "type": "RED_CARD",
+                "minute": 90,
+                "extraTime": 2,
+                "playerName": "Second yellow card to Sebastián Boselli",
+                "teamName": "Getafe",
+                "text": null
               }
             ]
           }
