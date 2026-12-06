@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:50:12Z",
+  "lastUpdated": "2026-12-06T21:51:18Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82212,7 +82212,7 @@
           "done": false,
           "result": "5-5",
           "state": "in",
-          "clock": "87'",
+          "clock": "88'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82772,9 +82772,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 87,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Arnau Ortiz",
                 "teamName": "Atlético",
-                "text": null
+                "text": "Giuliano Simeone because of an injury"
               }
             ]
           }
