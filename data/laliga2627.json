@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T14:40:56Z",
+  "lastUpdated": "2026-12-06T14:42:02Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80638,7 +80638,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "83'",
+          "clock": "84'",
           "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -81112,6 +81112,15 @@
                 "playerName": "Kike Barja",
                 "teamName": "Osasuna",
                 "text": "Raúl Moro"
+              },
+              {
+                "id": "56147591_26",
+                "type": "SUBSTITUTION",
+                "minute": 83,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Elche",
+                "text": null
               }
             ]
           }
