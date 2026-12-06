@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T13:08:52Z",
+  "lastUpdated": "2026-12-06T13:09:58Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80638,7 +80638,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "7'",
+          "clock": "8'",
           "statusText": "First Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -80655,17 +80655,17 @@
                   "events": null
                 },
                 {
-                  "id": "307905",
-                  "jersey": 22,
-                  "name": "Enzo Boyomo",
+                  "id": "264175",
+                  "jersey": 24,
+                  "name": "Alejandro Catena",
                   "position": "CD-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "264175",
-                  "jersey": 24,
-                  "name": "Alejandro Catena",
+                  "id": "307905",
+                  "jersey": 22,
+                  "name": "Enzo Boyomo",
                   "position": "CD-R",
                   "isStarter": true,
                   "events": null
