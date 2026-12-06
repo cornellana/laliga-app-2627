@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T17:06:11Z",
+  "lastUpdated": "2026-12-06T17:07:16Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81153,8 +81153,8 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "88'",
-          "statusText": "Second Half",
+          "clock": "90'",
+          "statusText": "In Progress",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
           "details": {
@@ -81671,6 +81671,15 @@
                 "playerName": "Txus Vizcay",
                 "teamName": "Athletic",
                 "text": "Alex Berenguer"
+              },
+              {
+                "id": "56163690_28",
+                "type": "SUBSTITUTION",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Carlos Espí",
+                "teamName": "Real Madrid",
+                "text": "Yan Diomande"
               }
             ]
           }
