@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:48:48Z",
+  "lastUpdated": "2026-12-06T16:49:53Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81153,7 +81153,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "71'",
+          "clock": "72'",
           "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -81616,6 +81616,33 @@
                 "extraTime": null,
                 "playerName": "Beñat Prados",
                 "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56161706_22",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56161708_23",
+                "type": "SUBSTITUTION",
+                "minute": 71,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "56161709_24",
+                "type": "SUBSTITUTION",
+                "minute": 71,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Real Madrid",
                 "text": null
               }
             ]
