@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:17:45Z",
+  "lastUpdated": "2026-12-06T21:18:50Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82210,9 +82210,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "2-3",
+          "result": "2-4",
           "state": "in",
-          "clock": "55'",
+          "clock": "56'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82638,6 +82638,15 @@
                 "minute": 51,
                 "extraTime": null,
                 "playerName": "Cucho Hernández",
+                "teamName": "Betis",
+                "text": null
+              },
+              {
+                "id": "56180386_8",
+                "type": "GOAL",
+                "minute": 55,
+                "extraTime": null,
+                "playerName": "Nelson Deossa",
                 "teamName": "Betis",
                 "text": null
               }
@@ -86998,6 +87007,12 @@
     },
     {
       "player": "Natan",
+      "team": "Betis",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Nelson Deossa",
       "team": "Betis",
       "goals": 1,
       "penalties": null
