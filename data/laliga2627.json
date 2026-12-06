@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T13:36:03Z",
+  "lastUpdated": "2026-12-06T13:37:09Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80638,7 +80638,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "34'",
+          "clock": "35'",
           "statusText": "First Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -81030,6 +81030,15 @@
                 "extraTime": null,
                 "playerName": "Javi Morcillo",
                 "teamName": "Elche",
+                "text": null
+              },
+              {
+                "id": "56141352_5",
+                "type": "YELLOW_CARD",
+                "minute": 33,
+                "extraTime": null,
+                "playerName": "Lucas Torró",
+                "teamName": "Osasuna",
                 "text": null
               }
             ]
