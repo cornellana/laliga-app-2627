@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T20:51:58Z",
+  "lastUpdated": "2026-12-06T21:08:38Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82212,8 +82212,8 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "45'+4'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
           "details": {
