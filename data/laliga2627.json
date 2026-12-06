@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T18:56:50Z",
+  "lastUpdated": "2026-12-06T18:58:55Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81710,9 +81710,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "0-2",
           "state": "in",
-          "clock": "67'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -82106,6 +82106,15 @@
                 "minute": 65,
                 "extraTime": null,
                 "playerName": "Pepelu",
+                "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56172833_16",
+                "type": "GOAL",
+                "minute": 68,
+                "extraTime": null,
+                "playerName": "Arnaut Danjuma",
                 "teamName": "Valencia",
                 "text": null
               }
@@ -86075,6 +86084,12 @@
     {
       "player": "Antony",
       "team": "Betis",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Arnaut Danjuma",
+      "team": "Valencia",
       "goals": 1,
       "penalties": null
     },
