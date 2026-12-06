@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:08:38Z",
+  "lastUpdated": "2026-12-06T21:09:43Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82210,9 +82210,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "2-1",
+          "result": "2-2",
           "state": "in",
-          "clock": "46'",
+          "clock": "47'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82620,6 +82620,15 @@
                 "minute": 39,
                 "extraTime": null,
                 "playerName": "Isco",
+                "teamName": "Betis",
+                "text": null
+              },
+              {
+                "id": "56179373_6",
+                "type": "GOAL",
+                "minute": 46,
+                "extraTime": null,
+                "playerName": "Abde Ezzalzouli",
                 "teamName": "Betis",
                 "text": null
               }
@@ -86151,6 +86160,12 @@
       "penalties": null
     },
     {
+      "player": "Abde Ezzalzouli",
+      "team": "Betis",
+      "goals": 4,
+      "penalties": null
+    },
+    {
       "player": "Arda Güler",
       "team": "Real Madrid",
       "goals": 4,
@@ -86202,12 +86217,6 @@
       "player": "Álvaro García",
       "team": "Rayo",
       "goals": 4,
-      "penalties": null
-    },
-    {
-      "player": "Abde Ezzalzouli",
-      "team": "Betis",
-      "goals": 3,
       "penalties": null
     },
     {
