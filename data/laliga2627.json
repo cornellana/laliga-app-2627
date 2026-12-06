@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T19:07:41Z",
+  "lastUpdated": "2026-12-06T19:08:46Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81710,9 +81710,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "0-2",
+          "result": "0-3",
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -82126,6 +82126,15 @@
                 "playerName": "Aaron Mayol",
                 "teamName": "Valencia",
                 "text": "Filip Ugrinic"
+              },
+              {
+                "id": "56173270_18",
+                "type": "GOAL",
+                "minute": 78,
+                "extraTime": null,
+                "playerName": "Arnaut Danjuma",
+                "teamName": "Valencia",
+                "text": null
               }
             ]
           }
@@ -85863,6 +85872,12 @@
       "penalties": null
     },
     {
+      "player": "Arnaut Danjuma",
+      "team": "Valencia",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Ayoze Pérez",
       "team": "Villarreal",
       "goals": 2,
@@ -86093,12 +86108,6 @@
     {
       "player": "Antony",
       "team": "Betis",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Arnaut Danjuma",
-      "team": "Valencia",
       "goals": 1,
       "penalties": null
     },
