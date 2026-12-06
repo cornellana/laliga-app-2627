@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:44:10Z",
+  "lastUpdated": "2026-12-06T15:45:16Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81153,7 +81153,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "27'",
+          "clock": "28'",
           "statusText": "First Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -81544,6 +81544,15 @@
                 "extraTime": null,
                 "playerName": "Eduardo Camavinga",
                 "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "56155369_6",
+                "type": "YELLOW_CARD",
+                "minute": 27,
+                "extraTime": null,
+                "playerName": "Nico Williams",
+                "teamName": "Athletic",
                 "text": null
               }
             ]
