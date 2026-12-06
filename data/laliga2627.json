@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T14:09:16Z",
+  "lastUpdated": "2026-12-06T14:10:22Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80638,7 +80638,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "51'",
+          "clock": "52'",
           "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -81055,7 +81055,7 @@
                 "type": "PENALTY",
                 "minute": 50,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Ante Budimir",
                 "teamName": "Osasuna",
                 "text": null
               }
@@ -84541,8 +84541,8 @@
     {
       "player": "Ante Budimir",
       "team": "Osasuna",
-      "goals": 9,
-      "penalties": 4
+      "goals": 10,
+      "penalties": 5
     },
     {
       "player": "Fermín López",
