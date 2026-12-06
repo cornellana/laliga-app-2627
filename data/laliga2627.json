@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T19:04:46Z",
+  "lastUpdated": "2026-12-06T19:06:36Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81712,7 +81712,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "75'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -82115,6 +82115,15 @@
                 "minute": 68,
                 "extraTime": null,
                 "playerName": "Arnaut Danjuma",
+                "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56173173_17",
+                "type": "SUBSTITUTION",
+                "minute": 76,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Valencia",
                 "text": null
               }
