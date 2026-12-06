@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:27:00Z",
+  "lastUpdated": "2026-12-06T21:28:04Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82210,9 +82210,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "2-4",
+          "result": "3-4",
           "state": "in",
-          "clock": "64'",
+          "clock": "65'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82685,6 +82685,15 @@
                 "playerName": "Dani Ceballos",
                 "teamName": "Betis",
                 "text": "Isco"
+              },
+              {
+                "id": "56181396_13",
+                "type": "GOAL",
+                "minute": 64,
+                "extraTime": null,
+                "playerName": "Álex Baena",
+                "teamName": "Atlético",
+                "text": null
               }
             ]
           }
@@ -86160,6 +86169,12 @@
       "penalties": null
     },
     {
+      "player": "Álex Baena",
+      "team": "Atlético",
+      "goals": 7,
+      "penalties": null
+    },
+    {
       "player": "Alejandro Grimaldo",
       "team": "Atlético",
       "goals": 6,
@@ -86180,12 +86195,6 @@
     {
       "player": "Luka Sucic",
       "team": "R. Sociedad",
-      "goals": 6,
-      "penalties": null
-    },
-    {
-      "player": "Álex Baena",
-      "team": "Atlético",
       "goals": 6,
       "penalties": null
     },
