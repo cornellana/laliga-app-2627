@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T20:07:11Z",
+  "lastUpdated": "2026-12-06T20:08:47Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82210,9 +82210,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "5'",
+          "clock": "6'",
           "statusText": "First Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82595,7 +82595,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56175827_1",
+                "type": "GOAL",
+                "minute": 6,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Atlético",
+                "text": null
+              }
+            ]
           }
         }
       ]
