@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T20:08:47Z",
+  "lastUpdated": "2026-12-06T20:10:22Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82212,7 +82212,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "6'",
+          "clock": "8'",
           "statusText": "First Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82601,7 +82601,7 @@
                 "type": "GOAL",
                 "minute": 6,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Marc Pubill",
                 "teamName": "Atlético",
                 "text": null
               }
@@ -86427,6 +86427,12 @@
       "penalties": null
     },
     {
+      "player": "Marc Pubill",
+      "team": "Atlético",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Mario Soriano",
       "team": "Deportivo",
       "goals": 2,
@@ -86915,12 +86921,6 @@
     {
       "player": "Marc Aguado",
       "team": "Elche",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Marc Pubill",
-      "team": "Atlético",
       "goals": 1,
       "penalties": null
     },
