@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:44:15Z",
+  "lastUpdated": "2026-12-06T21:45:20Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82210,9 +82210,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "4-4",
+          "result": "5-4",
           "state": "in",
-          "clock": "81'",
+          "clock": "82'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82750,11 +82750,11 @@
                 "text": null
               },
               {
-                "id": "56183061_20",
-                "type": "MISSED_PENALTY",
-                "minute": 79,
+                "id": "56183102_22",
+                "type": "PENALTY",
+                "minute": 81,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Alejandro Grimaldo",
                 "teamName": "Atlético",
                 "text": null
               }
@@ -86214,6 +86214,12 @@
       "penalties": null
     },
     {
+      "player": "Alejandro Grimaldo",
+      "team": "Atlético",
+      "goals": 7,
+      "penalties": 5
+    },
+    {
       "player": "Lucas Boyé",
       "team": "Alavés",
       "goals": 7,
@@ -86236,12 +86242,6 @@
       "team": "Atlético",
       "goals": 7,
       "penalties": null
-    },
-    {
-      "player": "Alejandro Grimaldo",
-      "team": "Atlético",
-      "goals": 6,
-      "penalties": 4
     },
     {
       "player": "Fer Niño",
