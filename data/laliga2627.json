@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T19:14:03Z",
+  "lastUpdated": "2026-12-06T19:15:08Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81712,7 +81712,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -82150,8 +82150,44 @@
                 "type": "SUBSTITUTION",
                 "minute": 83,
                 "extraTime": null,
+                "playerName": "Davinchi",
+                "teamName": "Getafe",
+                "text": "Johan Mojica"
+              },
+              {
+                "id": "56173581_21",
+                "type": "SUBSTITUTION",
+                "minute": 84,
+                "extraTime": null,
                 "playerName": null,
                 "teamName": "Getafe",
+                "text": null
+              },
+              {
+                "id": "56173582_22",
+                "type": "SUBSTITUTION",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Getafe",
+                "text": null
+              },
+              {
+                "id": "56173583_23",
+                "type": "SUBSTITUTION",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56173584_24",
+                "type": "SUBSTITUTION",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Valencia",
                 "text": null
               }
             ]
