@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:57:15Z",
+  "lastUpdated": "2026-12-06T15:58:21Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81153,8 +81153,8 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "40'",
-          "statusText": "First Half",
+          "clock": "42'",
+          "statusText": "In Progress",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
           "details": {
@@ -81562,6 +81562,15 @@
                 "extraTime": null,
                 "playerName": "Aurélien Tchouaméni",
                 "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "56157179_14",
+                "type": "YELLOW_CARD",
+                "minute": 39,
+                "extraTime": null,
+                "playerName": "Oihan Sancet",
+                "teamName": "Athletic",
                 "text": null
               }
             ]
