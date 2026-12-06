@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:29:15Z",
+  "lastUpdated": "2026-12-06T16:30:20Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81153,7 +81153,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "52'",
+          "clock": "53'",
           "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -81596,7 +81596,7 @@
                 "type": "GOAL",
                 "minute": 51,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Aymeric Laporte",
                 "teamName": "Athletic",
                 "text": null
               }
@@ -85588,6 +85588,12 @@
     {
       "player": "Asier Osambela",
       "team": "Osasuna",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Aymeric Laporte",
+      "team": "Athletic",
       "goals": 1,
       "penalties": null
     },
