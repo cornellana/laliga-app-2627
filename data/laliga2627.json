@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T13:49:07Z",
+  "lastUpdated": "2026-12-06T14:03:50Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80638,8 +80638,8 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "45'+1'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
           "details": {
@@ -81040,6 +81040,15 @@
                 "playerName": "Lucas Torró",
                 "teamName": "Osasuna",
                 "text": null
+              },
+              {
+                "id": "56143404_7",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Iker Muñoz",
+                "teamName": "Osasuna",
+                "text": "Lucas Torró"
               }
             ]
           }
