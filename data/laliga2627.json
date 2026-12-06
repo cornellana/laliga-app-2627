@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T20:41:39Z",
+  "lastUpdated": "2026-12-06T20:42:45Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82210,9 +82210,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "2-0",
+          "result": "2-1",
           "state": "in",
-          "clock": "39'",
+          "clock": "40'",
           "statusText": "First Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82612,6 +82612,15 @@
                 "extraTime": null,
                 "playerName": "Giuliano Simeone",
                 "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "56177354_3",
+                "type": "GOAL",
+                "minute": 39,
+                "extraTime": null,
+                "playerName": "Isco",
+                "teamName": "Betis",
                 "text": null
               }
             ]
@@ -86238,6 +86247,12 @@
       "penalties": null
     },
     {
+      "player": "Isco",
+      "team": "Betis",
+      "goals": 3,
+      "penalties": 1
+    },
+    {
       "player": "Iñaki Williams",
       "team": "Athletic",
       "goals": 3,
@@ -86404,12 +86419,6 @@
       "team": "Elche",
       "goals": 2,
       "penalties": null
-    },
-    {
-      "player": "Isco",
-      "team": "Betis",
-      "goals": 2,
-      "penalties": 1
     },
     {
       "player": "Julián Alvarez",
