@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T13:23:00Z",
+  "lastUpdated": "2026-12-06T13:24:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80638,7 +80638,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "21'",
+          "clock": "23'",
           "statusText": "First Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -81021,6 +81021,15 @@
                 "extraTime": null,
                 "playerName": "Aimar Oroz",
                 "teamName": "Osasuna",
+                "text": null
+              },
+              {
+                "id": "56140509_4",
+                "type": "YELLOW_CARD",
+                "minute": 20,
+                "extraTime": null,
+                "playerName": "Javi Morcillo",
+                "teamName": "Elche",
                 "text": null
               }
             ]
