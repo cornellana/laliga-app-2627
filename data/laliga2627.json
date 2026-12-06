@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:21:31Z",
+  "lastUpdated": "2026-12-06T21:22:36Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82212,7 +82212,7 @@
           "done": false,
           "result": "2-4",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82682,9 +82682,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 58,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Dani Ceballos",
                 "teamName": "Betis",
-                "text": null
+                "text": "Isco"
               }
             ]
           }
