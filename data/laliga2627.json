@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T17:43:29Z",
+  "lastUpdated": "2026-12-06T17:44:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81712,7 +81712,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "11'",
+          "clock": "12'",
           "statusText": "First Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -81934,9 +81934,9 @@
                   "events": null
                 },
                 {
-                  "id": "231618",
-                  "jersey": 7,
-                  "name": "Arnaut Danjuma",
+                  "id": "16340",
+                  "jersey": 8,
+                  "name": "Javier Guerra",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
@@ -81950,17 +81950,17 @@
                   "events": null
                 },
                 {
-                  "id": "211770",
-                  "jersey": 6,
-                  "name": "Umar Sadiq",
+                  "id": "231618",
+                  "jersey": 7,
+                  "name": "Arnaut Danjuma",
                   "position": "CF-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "16340",
-                  "jersey": 8,
-                  "name": "Javier Guerra",
+                  "id": "211770",
+                  "jersey": 6,
+                  "name": "Umar Sadiq",
                   "position": "CF-R",
                   "isStarter": true,
                   "events": null
