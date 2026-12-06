@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T18:43:44Z",
+  "lastUpdated": "2026-12-06T18:45:20Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81712,7 +81712,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "54'",
+          "clock": "56'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -82063,7 +82063,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56172175_9",
+                "type": "YELLOW_CARD",
+                "minute": 54,
+                "extraTime": null,
+                "playerName": "Enes Ünal",
+                "teamName": "Getafe",
+                "text": null
+              }
+            ]
           }
         },
         {
