@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T18:53:06Z",
+  "lastUpdated": "2026-12-06T18:55:14Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81712,7 +81712,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "64'",
+          "clock": "65'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -82098,6 +82098,15 @@
                 "extraTime": null,
                 "playerName": "Sebastián Boselli",
                 "teamName": "Getafe",
+                "text": null
+              },
+              {
+                "id": "56172704_15",
+                "type": "PENALTY",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": "Pepelu",
+                "teamName": "Valencia",
                 "text": null
               }
             ]
@@ -85956,6 +85965,12 @@
       "penalties": null
     },
     {
+      "player": "Pepelu",
+      "team": "Valencia",
+      "goals": 2,
+      "penalties": 2
+    },
+    {
       "player": "Robert Navarro",
       "team": "Athletic",
       "goals": 2,
@@ -86500,12 +86515,6 @@
       "team": "FC Barcelona",
       "goals": 1,
       "penalties": null
-    },
-    {
-      "player": "Pepelu",
-      "team": "Valencia",
-      "goals": 1,
-      "penalties": 1
     },
     {
       "player": "Peque Fernández",
