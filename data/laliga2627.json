@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:37:44Z",
+  "lastUpdated": "2026-12-06T21:38:50Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82212,8 +82212,8 @@
           "done": false,
           "result": "4-4",
           "state": "in",
-          "clock": "75'",
-          "statusText": "In Progress",
+          "clock": "76'",
+          "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
           "details": {
@@ -82727,9 +82727,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 73,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Alejandro Grimaldo",
                 "teamName": "Atlético",
-                "text": null
+                "text": "Dani Martinez"
               }
             ]
           }
