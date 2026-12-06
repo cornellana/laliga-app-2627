@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:29:10Z",
+  "lastUpdated": "2026-12-06T21:30:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82210,10 +82210,10 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "3-4",
+          "result": "4-4",
           "state": "in",
-          "clock": "66'",
-          "statusText": "Second Half",
+          "clock": "68'",
+          "statusText": "In Progress",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
           "details": {
@@ -82692,6 +82692,15 @@
                 "minute": 64,
                 "extraTime": null,
                 "playerName": "Álex Baena",
+                "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "56181632_14",
+                "type": "GOAL",
+                "minute": 67,
+                "extraTime": null,
+                "playerName": "Jonathan David",
                 "teamName": "Atlético",
                 "text": null
               }
@@ -86211,6 +86220,12 @@
       "penalties": null
     },
     {
+      "player": "Jonathan David",
+      "team": "Atlético",
+      "goals": 5,
+      "penalties": null
+    },
+    {
       "player": "Jude Bellingham",
       "team": "Real Madrid",
       "goals": 5,
@@ -86243,12 +86258,6 @@
     {
       "player": "Iván Romero",
       "team": "Levante",
-      "goals": 4,
-      "penalties": null
-    },
-    {
-      "player": "Jonathan David",
-      "team": "Atlético",
       "goals": 4,
       "penalties": null
     },
