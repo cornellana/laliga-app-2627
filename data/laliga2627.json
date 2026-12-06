@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T19:15:08Z",
+  "lastUpdated": "2026-12-06T19:16:14Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81712,7 +81712,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "85'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -82159,36 +82159,36 @@
                 "type": "SUBSTITUTION",
                 "minute": 84,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Iván Azón",
                 "teamName": "Getafe",
-                "text": null
+                "text": "Martín Satriano"
               },
               {
                 "id": "56173582_22",
                 "type": "SUBSTITUTION",
                 "minute": 84,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Francho Serrano",
                 "teamName": "Getafe",
-                "text": null
+                "text": "Ramón Terrats"
               },
               {
                 "id": "56173583_23",
                 "type": "SUBSTITUTION",
                 "minute": 84,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Dimitri Foulquier",
                 "teamName": "Valencia",
-                "text": null
+                "text": "Pablo Maffeo"
               },
               {
                 "id": "56173584_24",
                 "type": "SUBSTITUTION",
                 "minute": 84,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Hugo Duro",
                 "teamName": "Valencia",
-                "text": null
+                "text": "Arnaut Danjuma"
               }
             ]
           }
