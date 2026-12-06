@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T14:18:02Z",
+  "lastUpdated": "2026-12-06T14:19:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80638,7 +80638,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "60'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -81061,6 +81061,15 @@
               },
               {
                 "id": "56145046_16",
+                "type": "SUBSTITUTION",
+                "minute": 59,
+                "extraTime": null,
+                "playerName": "Thomas Lemar",
+                "teamName": "Elche",
+                "text": "Javi Morcillo"
+              },
+              {
+                "id": "56145136_17",
                 "type": "SUBSTITUTION",
                 "minute": 59,
                 "extraTime": null,
