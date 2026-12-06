@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T14:16:55Z",
+  "lastUpdated": "2026-12-06T14:18:02Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80638,7 +80638,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -81057,6 +81057,15 @@
                 "extraTime": null,
                 "playerName": "Ante Budimir",
                 "teamName": "Osasuna",
+                "text": null
+              },
+              {
+                "id": "56145046_16",
+                "type": "SUBSTITUTION",
+                "minute": 59,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Elche",
                 "text": null
               }
             ]
