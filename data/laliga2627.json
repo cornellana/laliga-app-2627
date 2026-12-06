@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:05:58Z",
+  "lastUpdated": "2026-12-06T16:23:47Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81153,8 +81153,8 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "45'+3'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
           "details": {
@@ -81579,6 +81579,15 @@
                 "minute": 45,
                 "extraTime": 1,
                 "playerName": "Beñat Gerenabarrena",
+                "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56159197_17",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Athletic",
                 "text": null
               }
