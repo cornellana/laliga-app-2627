@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T14:33:19Z",
+  "lastUpdated": "2026-12-06T14:34:24Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80638,7 +80638,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -81091,18 +81091,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 73,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Ezequiel Ponce",
                 "teamName": "Elche",
-                "text": null
+                "text": "Martim Neto"
               },
               {
                 "id": "56146352_24",
                 "type": "SUBSTITUTION",
                 "minute": 73,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Raúl García",
                 "teamName": "Osasuna",
-                "text": null
+                "text": "Ante Budimir"
               }
             ]
           }
