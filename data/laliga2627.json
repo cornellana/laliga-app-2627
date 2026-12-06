@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T14:44:12Z",
+  "lastUpdated": "2026-12-06T14:45:18Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80638,7 +80638,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -81130,6 +81130,15 @@
                 "playerName": "Josan",
                 "teamName": "Elche",
                 "text": "Federico Redondo"
+              },
+              {
+                "id": "56147996_28",
+                "type": "SUBSTITUTION",
+                "minute": 86,
+                "extraTime": null,
+                "playerName": "Asier Osambela",
+                "teamName": "Osasuna",
+                "text": "Aimar Oroz"
               }
             ]
           }
