@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:35:46Z",
+  "lastUpdated": "2026-12-06T16:36:51Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81153,7 +81153,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "58'",
+          "clock": "59'",
           "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -81607,6 +81607,15 @@
                 "extraTime": null,
                 "playerName": "Dean Huijsen",
                 "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "56160240_21",
+                "type": "YELLOW_CARD",
+                "minute": 57,
+                "extraTime": null,
+                "playerName": "Beñat Prados",
+                "teamName": "Athletic",
                 "text": null
               }
             ]
