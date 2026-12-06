@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:33:26Z",
+  "lastUpdated": "2026-12-06T21:35:31Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82212,7 +82212,7 @@
           "done": false,
           "result": "4-4",
           "state": "in",
-          "clock": "71'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82702,6 +82702,24 @@
                 "extraTime": null,
                 "playerName": "Jonathan David",
                 "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "56182180_15",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Betis",
+                "text": null
+              },
+              {
+                "id": "56182181_16",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Betis",
                 "text": null
               }
             ]
