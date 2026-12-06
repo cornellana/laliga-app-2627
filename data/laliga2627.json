@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T14:50:45Z",
+  "lastUpdated": "2026-12-06T14:52:54Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80635,11 +80635,11 @@
           "away": "Elche",
           "jornada": 15,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "2-0",
-          "state": "in",
-          "clock": "90'+3'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
           "details": {
