@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:53:09Z",
+  "lastUpdated": "2026-12-06T16:54:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81153,7 +81153,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "76'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -81644,6 +81644,24 @@
                 "playerName": "Denzel Dumfries",
                 "teamName": "Real Madrid",
                 "text": "Arda Güler"
+              },
+              {
+                "id": "56162155_25",
+                "type": "YELLOW_CARD",
+                "minute": 74,
+                "extraTime": null,
+                "playerName": "Hugo Rincón",
+                "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56162212_26",
+                "type": "SUBSTITUTION",
+                "minute": 76,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Athletic",
+                "text": null
               }
             ]
           }
