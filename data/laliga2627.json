@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:49:07Z",
+  "lastUpdated": "2026-12-06T21:50:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82212,7 +82212,7 @@
           "done": false,
           "result": "5-5",
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82755,6 +82755,24 @@
                 "minute": 81,
                 "extraTime": null,
                 "playerName": "Alejandro Grimaldo",
+                "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "56183417_23",
+                "type": "GOAL",
+                "minute": 86,
+                "extraTime": null,
+                "playerName": "Troy Parrott",
+                "teamName": "Betis",
+                "text": null
+              },
+              {
+                "id": "56183435_24",
+                "type": "SUBSTITUTION",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Atlético",
                 "text": null
               }
@@ -86634,6 +86652,12 @@
       "penalties": 1
     },
     {
+      "player": "Troy Parrott",
+      "team": "Betis",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Umar Sadiq",
       "team": "Valencia",
       "goals": 2,
@@ -87236,12 +87260,6 @@
     {
       "player": "Thomas Lemar",
       "team": "Elche",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Troy Parrott",
-      "team": "Betis",
       "goals": 1,
       "penalties": null
     },
