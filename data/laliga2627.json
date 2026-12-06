@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:43:10Z",
+  "lastUpdated": "2026-12-06T21:44:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82212,7 +82212,7 @@
           "done": false,
           "result": "4-4",
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82747,6 +82747,15 @@
                 "extraTime": null,
                 "playerName": "Marc Bartra",
                 "teamName": "Betis",
+                "text": null
+              },
+              {
+                "id": "56183061_20",
+                "type": "MISSED_PENALTY",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Atlético",
                 "text": null
               }
             ]
