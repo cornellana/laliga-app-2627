@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T22:02:53Z",
+  "lastUpdated": "2026-12-06T22:03:58Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82209,11 +82209,11 @@
           "away": "Betis",
           "jornada": 15,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "5-6",
-          "state": "in",
-          "clock": "90'+10'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
           "details": {
@@ -82790,7 +82790,7 @@
                 "type": "GOAL",
                 "minute": 90,
                 "extraTime": 9,
-                "playerName": null,
+                "playerName": "Abde Ezzalzouli",
                 "teamName": "Betis",
                 "text": null
               }
@@ -86298,6 +86298,12 @@
       "penalties": null
     },
     {
+      "player": "Abde Ezzalzouli",
+      "team": "Betis",
+      "goals": 5,
+      "penalties": null
+    },
+    {
       "player": "Alex Berenguer",
       "team": "Athletic",
       "goals": 5,
@@ -86325,12 +86331,6 @@
       "player": "Roger Brugué",
       "team": "Levante",
       "goals": 5,
-      "penalties": null
-    },
-    {
-      "player": "Abde Ezzalzouli",
-      "team": "Betis",
-      "goals": 4,
       "penalties": null
     },
     {
