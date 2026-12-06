@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T17:12:42Z",
+  "lastUpdated": "2026-12-06T17:13:47Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81150,11 +81150,11 @@
           "away": "Real Madrid",
           "jornada": 15,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "1-1",
-          "state": "in",
-          "clock": "90'+5'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
           "details": {
@@ -81688,6 +81688,15 @@
                 "extraTime": 3,
                 "playerName": "Denzel Dumfries",
                 "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "56164376_30",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 4,
+                "playerName": "Aitor Paredes",
+                "teamName": "Athletic",
                 "text": null
               }
             ]
