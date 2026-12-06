@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:50:42Z",
+  "lastUpdated": "2026-12-06T15:51:48Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81153,7 +81153,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "34'",
+          "clock": "35'",
           "statusText": "First Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -81556,9 +81556,9 @@
                 "text": null
               },
               {
-                "id": "56155837_7",
-                "type": "YELLOW_CARD",
-                "minute": 30,
+                "id": "56156223_13",
+                "type": "RED_CARD",
+                "minute": 33,
                 "extraTime": null,
                 "playerName": "Aurélien Tchouaméni",
                 "teamName": "Real Madrid",
