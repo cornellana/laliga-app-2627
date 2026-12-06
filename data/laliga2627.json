@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:36:34Z",
+  "lastUpdated": "2026-12-06T15:37:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81153,7 +81153,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "19'",
+          "clock": "20'",
           "statusText": "First Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -81536,7 +81536,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56154052_1",
+                "type": "YELLOW_CARD",
+                "minute": 20,
+                "extraTime": null,
+                "playerName": "Eduardo Camavinga",
+                "teamName": "Real Madrid",
+                "text": null
+              }
+            ]
           }
         },
         {
