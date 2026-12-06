@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T14:42:02Z",
+  "lastUpdated": "2026-12-06T14:43:07Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80638,7 +80638,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -81115,6 +81115,15 @@
               },
               {
                 "id": "56147591_26",
+                "type": "SUBSTITUTION",
+                "minute": 83,
+                "extraTime": null,
+                "playerName": "Marc Aguado",
+                "teamName": "Elche",
+                "text": "Gonzalo Villar"
+              },
+              {
+                "id": "56147765_27",
                 "type": "SUBSTITUTION",
                 "minute": 83,
                 "extraTime": null,
