@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:18:50Z",
+  "lastUpdated": "2026-12-06T21:19:55Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82212,7 +82212,7 @@
           "done": false,
           "result": "2-4",
           "state": "in",
-          "clock": "56'",
+          "clock": "57'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82649,6 +82649,33 @@
                 "playerName": "Nelson Deossa",
                 "teamName": "Betis",
                 "text": null
+              },
+              {
+                "id": "56180492_9",
+                "type": "SUBSTITUTION",
+                "minute": 56,
+                "extraTime": null,
+                "playerName": "Julián Alvarez",
+                "teamName": "Atlético",
+                "text": "Lee Kang-In"
+              },
+              {
+                "id": "56180493_10",
+                "type": "SUBSTITUTION",
+                "minute": 56,
+                "extraTime": null,
+                "playerName": "Koke",
+                "teamName": "Atlético",
+                "text": "Pablo Barrios"
+              },
+              {
+                "id": "56180494_11",
+                "type": "SUBSTITUTION",
+                "minute": 56,
+                "extraTime": null,
+                "playerName": "Rodrigo Mendoza",
+                "teamName": "Atlético",
+                "text": "Johnny Cardoso"
               }
             ]
           }
