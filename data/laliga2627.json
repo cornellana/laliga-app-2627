@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:14:35Z",
+  "lastUpdated": "2026-12-06T21:16:10Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82212,7 +82212,7 @@
           "done": false,
           "result": "2-3",
           "state": "in",
-          "clock": "52'",
+          "clock": "53'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82629,6 +82629,15 @@
                 "minute": 46,
                 "extraTime": null,
                 "playerName": "Abde Ezzalzouli",
+                "teamName": "Betis",
+                "text": null
+              },
+              {
+                "id": "56180093_7",
+                "type": "GOAL",
+                "minute": 51,
+                "extraTime": null,
+                "playerName": "Cucho Hernández",
                 "teamName": "Betis",
                 "text": null
               }
@@ -86232,6 +86241,12 @@
       "penalties": null
     },
     {
+      "player": "Cucho Hernández",
+      "team": "Betis",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Ferran Jutglà",
       "team": "Celta",
       "goals": 3,
@@ -86390,12 +86405,6 @@
     {
       "player": "Carlos Romero",
       "team": "Villarreal",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Cucho Hernández",
-      "team": "Betis",
       "goals": 2,
       "penalties": null
     },
