@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:49:53Z",
+  "lastUpdated": "2026-12-06T16:50:58Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81153,7 +81153,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "72'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -81623,27 +81623,27 @@
                 "type": "SUBSTITUTION",
                 "minute": 70,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Robert Navarro",
                 "teamName": "Athletic",
-                "text": null
+                "text": "Oihan Sancet"
               },
               {
                 "id": "56161708_23",
                 "type": "SUBSTITUTION",
                 "minute": 71,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Kylian Mbappé",
                 "teamName": "Real Madrid",
-                "text": null
+                "text": "Vinícius Júnior"
               },
               {
                 "id": "56161709_24",
                 "type": "SUBSTITUTION",
                 "minute": 71,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Denzel Dumfries",
                 "teamName": "Real Madrid",
-                "text": null
+                "text": "Arda Güler"
               }
             ]
           }
