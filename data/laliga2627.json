@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T22:00:48Z",
+  "lastUpdated": "2026-12-06T22:02:53Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82210,9 +82210,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "5-5",
+          "result": "5-6",
           "state": "in",
-          "clock": "90'+8'",
+          "clock": "90'+10'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82782,6 +82782,15 @@
                 "minute": 90,
                 "extraTime": 5,
                 "playerName": "Dani Ceballos",
+                "teamName": "Betis",
+                "text": null
+              },
+              {
+                "id": "56183910_30",
+                "type": "GOAL",
+                "minute": 90,
+                "extraTime": 9,
+                "playerName": null,
                 "teamName": "Betis",
                 "text": null
               }
