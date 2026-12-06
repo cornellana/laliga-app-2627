@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T20:34:09Z",
+  "lastUpdated": "2026-12-06T20:35:14Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82210,9 +82210,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "2-0",
           "state": "in",
-          "clock": "32'",
+          "clock": "33'",
           "statusText": "First Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -82602,6 +82602,15 @@
                 "minute": 6,
                 "extraTime": null,
                 "playerName": "Marc Pubill",
+                "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "56177138_2",
+                "type": "GOAL",
+                "minute": 31,
+                "extraTime": null,
+                "playerName": "Giuliano Simeone",
                 "teamName": "Atlético",
                 "text": null
               }
@@ -86115,6 +86124,12 @@
       "penalties": 2
     },
     {
+      "player": "Giuliano Simeone",
+      "team": "Atlético",
+      "goals": 5,
+      "penalties": null
+    },
+    {
       "player": "Jude Bellingham",
       "team": "Real Madrid",
       "goals": 5,
@@ -86129,12 +86144,6 @@
     {
       "player": "Arda Güler",
       "team": "Real Madrid",
-      "goals": 4,
-      "penalties": null
-    },
-    {
-      "player": "Giuliano Simeone",
-      "team": "Atlético",
       "goals": 4,
       "penalties": null
     },
