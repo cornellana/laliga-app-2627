@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T14:32:13Z",
+  "lastUpdated": "2026-12-06T14:33:19Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80638,7 +80638,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "74'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -81085,6 +81085,24 @@
                 "playerName": "Romain Del Castillo",
                 "teamName": "Osasuna",
                 "text": "Rubén García"
+              },
+              {
+                "id": "56146351_23",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Elche",
+                "text": null
+              },
+              {
+                "id": "56146352_24",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Osasuna",
+                "text": null
               }
             ]
           }
