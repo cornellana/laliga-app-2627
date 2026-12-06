@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T14:19:06Z",
+  "lastUpdated": "2026-12-06T14:20:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -80638,7 +80638,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -81073,9 +81073,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 59,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Grady Diangana",
                 "teamName": "Elche",
-                "text": null
+                "text": "Lucas Cepeda"
               }
             ]
           }
