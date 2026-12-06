@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T17:04:00Z",
+  "lastUpdated": "2026-12-06T17:05:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -81153,7 +81153,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -81662,6 +81662,15 @@
                 "playerName": "Jesús Areso",
                 "teamName": "Athletic",
                 "text": "Hugo Rincón"
+              },
+              {
+                "id": "56163367_27",
+                "type": "SUBSTITUTION",
+                "minute": 86,
+                "extraTime": null,
+                "playerName": "Txus Vizcay",
+                "teamName": "Athletic",
+                "text": "Alex Berenguer"
               }
             ]
           }
