@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:42:48Z",
+  "lastUpdated": "2026-12-07T21:43:54Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82811,9 +82811,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "4-1",
+          "result": "5-1",
           "state": "in",
-          "clock": "81'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83358,6 +83358,15 @@
                 "playerName": "Juan Berrocal",
                 "teamName": "Málaga",
                 "text": "Carlos Puga"
+              },
+              {
+                "id": "56210385_21",
+                "type": "GOAL",
+                "minute": 81,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Sevilla",
+                "text": null
               }
             ]
           }
