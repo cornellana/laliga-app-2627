@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:45:00Z",
+  "lastUpdated": "2026-12-07T21:46:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,7 +82813,7 @@
           "done": false,
           "result": "5-1",
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83367,6 +83367,15 @@
                 "playerName": "Peque Fernández",
                 "teamName": "Sevilla",
                 "text": null
+              },
+              {
+                "id": "56210474_22",
+                "type": "SUBSTITUTION",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": "Arouna Sangante",
+                "teamName": "Sevilla",
+                "text": "Juan Iglesias"
               }
             ]
           }
