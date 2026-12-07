@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:37:20Z",
+  "lastUpdated": "2026-12-07T21:38:26Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,7 +82813,7 @@
           "done": false,
           "result": "4-1",
           "state": "in",
-          "clock": "76'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83337,18 +83337,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 74,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Robbie Ure",
                 "teamName": "Sevilla",
-                "text": null
+                "text": "Rubén Vargas"
               },
               {
                 "id": "56210095_19",
                 "type": "SUBSTITUTION",
                 "minute": 74,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Peque Fernández",
                 "teamName": "Sevilla",
-                "text": null
+                "text": "Lucien Agoumé"
               }
             ]
           }
