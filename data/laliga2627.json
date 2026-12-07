@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:43:54Z",
+  "lastUpdated": "2026-12-07T21:45:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,7 +82813,7 @@
           "done": false,
           "result": "5-1",
           "state": "in",
-          "clock": "83'",
+          "clock": "84'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83364,7 +83364,7 @@
                 "type": "GOAL",
                 "minute": 81,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Peque Fernández",
                 "teamName": "Sevilla",
                 "text": null
               }
@@ -87216,6 +87216,12 @@
       "penalties": 2
     },
     {
+      "player": "Peque Fernández",
+      "team": "Sevilla",
+      "goals": 2,
+      "penalties": 1
+    },
+    {
       "player": "Robert Navarro",
       "team": "Athletic",
       "goals": 2,
@@ -87766,12 +87772,6 @@
       "team": "FC Barcelona",
       "goals": 1,
       "penalties": null
-    },
-    {
-      "player": "Peque Fernández",
-      "team": "Sevilla",
-      "goals": 1,
-      "penalties": 1
     },
     {
       "player": "Ramón Terrats",
