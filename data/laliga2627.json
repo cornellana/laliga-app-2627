@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T20:15:58Z",
+  "lastUpdated": "2026-12-07T20:17:04Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82811,9 +82811,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "1-1",
           "state": "in",
-          "clock": "13'",
+          "clock": "14'",
           "statusText": "First Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83204,6 +83204,15 @@
                 "extraTime": null,
                 "playerName": "Rubén Vargas",
                 "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "56206299_2",
+                "type": "OWN_GOAL",
+                "minute": 13,
+                "extraTime": null,
+                "playerName": "Kike Salas",
+                "teamName": "Málaga",
                 "text": null
               }
             ]
