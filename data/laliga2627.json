@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:28:39Z",
+  "lastUpdated": "2026-12-07T21:30:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82811,9 +82811,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "3-1",
+          "result": "4-1",
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83304,6 +83304,15 @@
                 "playerName": "Isaac Romero",
                 "teamName": "Sevilla",
                 "text": "Lucas Stassin"
+              },
+              {
+                "id": "56209774_15",
+                "type": "GOAL",
+                "minute": 68,
+                "extraTime": null,
+                "playerName": "Rubén Vargas",
+                "teamName": "Sevilla",
+                "text": null
               }
             ]
           }
@@ -86973,6 +86982,12 @@
       "penalties": null
     },
     {
+      "player": "Rubén Vargas",
+      "team": "Sevilla",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Sergio Canales",
       "team": "Racing",
       "goals": 3,
@@ -87149,12 +87164,6 @@
     {
       "player": "Robert Navarro",
       "team": "Athletic",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Rubén Vargas",
-      "team": "Sevilla",
       "goals": 2,
       "penalties": null
     },
