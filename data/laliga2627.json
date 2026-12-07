@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:52:43Z",
+  "lastUpdated": "2026-12-07T21:53:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,7 +82813,7 @@
           "done": false,
           "result": "6-1",
           "state": "in",
-          "clock": "90'+1'",
+          "clock": "90'+2'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83383,6 +83383,15 @@
                 "minute": 85,
                 "extraTime": null,
                 "playerName": "Isaac Romero",
+                "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "56210648_24",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": null,
+                "playerName": "Giorgi Kochorashvili",
                 "teamName": "Sevilla",
                 "text": null
               }
