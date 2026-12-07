@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:35:11Z",
+  "lastUpdated": "2026-12-07T21:37:20Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,7 +82813,7 @@
           "done": false,
           "result": "4-1",
           "state": "in",
-          "clock": "74'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83331,6 +83331,24 @@
                 "playerName": "Juan Cruz",
                 "teamName": "Málaga",
                 "text": "Jens Cajuste"
+              },
+              {
+                "id": "56210094_18",
+                "type": "SUBSTITUTION",
+                "minute": 74,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "56210095_19",
+                "type": "SUBSTITUTION",
+                "minute": 74,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Sevilla",
+                "text": null
               }
             ]
           }
