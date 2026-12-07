@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T20:42:15Z",
+  "lastUpdated": "2026-12-07T20:43:21Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,7 +82813,7 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "39'",
+          "clock": "40'",
           "statusText": "First Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83231,6 +83231,15 @@
                 "extraTime": null,
                 "playerName": "Gabriel Suazo",
                 "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "56207555_5",
+                "type": "YELLOW_CARD",
+                "minute": 38,
+                "extraTime": null,
+                "playerName": "Ángel Recio",
+                "teamName": "Málaga",
                 "text": null
               }
             ]
