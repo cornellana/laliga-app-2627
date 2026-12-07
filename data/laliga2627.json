@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T20:10:33Z",
+  "lastUpdated": "2026-12-07T20:11:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82811,9 +82811,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "7'",
+          "clock": "9'",
           "statusText": "First Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83196,7 +83196,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56205933_1",
+                "type": "GOAL",
+                "minute": 8,
+                "extraTime": null,
+                "playerName": "Rubén Vargas",
+                "teamName": "Sevilla",
+                "text": null
+              }
+            ]
           }
         }
       ]
@@ -87038,6 +87048,12 @@
       "penalties": null
     },
     {
+      "player": "Rubén Vargas",
+      "team": "Sevilla",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Tajon Buchanan",
       "team": "Villarreal",
       "goals": 2,
@@ -87628,12 +87644,6 @@
     {
       "player": "Rubén García",
       "team": "Osasuna",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Rubén Vargas",
-      "team": "Sevilla",
       "goals": 1,
       "penalties": null
     },
