@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T20:33:27Z",
+  "lastUpdated": "2026-12-07T20:34:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82811,9 +82811,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "2-1",
           "state": "in",
-          "clock": "30'",
+          "clock": "31'",
           "statusText": "First Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83221,6 +83221,15 @@
                 "minute": 27,
                 "extraTime": null,
                 "playerName": "Rubén Vargas",
+                "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "56207088_4",
+                "type": "GOAL",
+                "minute": 30,
+                "extraTime": null,
+                "playerName": "Gabriel Suazo",
                 "teamName": "Sevilla",
                 "text": null
               }
@@ -87332,6 +87341,12 @@
     {
       "player": "Federico Valverde",
       "team": "Real Madrid",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Gabriel Suazo",
+      "team": "Sevilla",
       "goals": 1,
       "penalties": null
     },
