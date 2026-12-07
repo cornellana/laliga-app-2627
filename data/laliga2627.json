@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:21:01Z",
+  "lastUpdated": "2026-12-07T21:22:07Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,7 +82813,7 @@
           "done": false,
           "result": "3-1",
           "state": "in",
-          "clock": "59'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83272,11 +83272,20 @@
               {
                 "id": "56209246_11",
                 "type": "SUBSTITUTION",
-                "minute": 57,
+                "minute": 56,
                 "extraTime": null,
                 "playerName": "José Salinas",
                 "teamName": "Málaga",
                 "text": "Ángel Recio"
+              },
+              {
+                "id": "56209359_12",
+                "type": "YELLOW_CARD",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": "Carlos Puga",
+                "teamName": "Málaga",
+                "text": null
               }
             ]
           }
