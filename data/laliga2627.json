@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:31:54Z",
+  "lastUpdated": "2026-12-07T21:33:01Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,8 +82813,8 @@
           "done": false,
           "result": "4-1",
           "state": "in",
-          "clock": "71'",
-          "statusText": "Second Half",
+          "clock": "72'",
+          "statusText": "In Progress",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
           "details": {
@@ -83312,6 +83312,24 @@
                 "extraTime": null,
                 "playerName": "Rubén Vargas",
                 "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "56209874_16",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Málaga",
+                "text": null
+              },
+              {
+                "id": "56209875_17",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Málaga",
                 "text": null
               }
             ]
