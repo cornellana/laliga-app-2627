@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:26:28Z",
+  "lastUpdated": "2026-12-07T21:27:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,7 +82813,7 @@
           "done": false,
           "result": "3-1",
           "state": "in",
-          "clock": "65'",
+          "clock": "66'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83286,6 +83286,24 @@
                 "playerName": "Carlos Puga",
                 "teamName": "Málaga",
                 "text": null
+              },
+              {
+                "id": "56209647_13",
+                "type": "SUBSTITUTION",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": "Chidera Ejuke",
+                "teamName": "Sevilla",
+                "text": "Félix Correia"
+              },
+              {
+                "id": "56209648_14",
+                "type": "SUBSTITUTION",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": "Isaac Romero",
+                "teamName": "Sevilla",
+                "text": "Lucas Stassin"
               }
             ]
           }
