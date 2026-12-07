@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T20:31:16Z",
+  "lastUpdated": "2026-12-07T20:32:21Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,7 +82813,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "28'",
+          "clock": "29'",
           "statusText": "First Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83213,6 +83213,15 @@
                 "extraTime": null,
                 "playerName": "Kike Salas",
                 "teamName": "Málaga",
+                "text": null
+              },
+              {
+                "id": "56206989_3",
+                "type": "YELLOW_CARD",
+                "minute": 27,
+                "extraTime": null,
+                "playerName": "Rubén Vargas",
+                "teamName": "Sevilla",
                 "text": null
               }
             ]
