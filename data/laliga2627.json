@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:22:07Z",
+  "lastUpdated": "2026-12-07T21:23:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,7 +82813,7 @@
           "done": false,
           "result": "3-1",
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83281,7 +83281,7 @@
               {
                 "id": "56209359_12",
                 "type": "YELLOW_CARD",
-                "minute": 60,
+                "minute": 59,
                 "extraTime": null,
                 "playerName": "Carlos Puga",
                 "teamName": "Málaga",
