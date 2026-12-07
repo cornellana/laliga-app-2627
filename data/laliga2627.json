@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:11:09Z",
+  "lastUpdated": "2026-12-07T21:12:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82811,10 +82811,10 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "2-1",
+          "result": "3-1",
           "state": "in",
-          "clock": "50'",
-          "statusText": "In Progress",
+          "clock": "51'",
+          "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
           "details": {
@@ -83240,6 +83240,15 @@
                 "extraTime": null,
                 "playerName": "Ángel Recio",
                 "teamName": "Málaga",
+                "text": null
+              },
+              {
+                "id": "56208930_8",
+                "type": "GOAL",
+                "minute": 50,
+                "extraTime": null,
+                "playerName": "Youssouf Fofana",
+                "teamName": "Sevilla",
                 "text": null
               }
             ]
@@ -86922,6 +86931,12 @@
       "penalties": null
     },
     {
+      "player": "Youssouf Fofana",
+      "team": "Sevilla",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Adrián de la Fuente",
       "team": "Levante",
       "goals": 2,
@@ -87116,12 +87131,6 @@
     {
       "player": "Vinícius Júnior",
       "team": "Real Madrid",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Youssouf Fofana",
-      "team": "Sevilla",
       "goals": 2,
       "penalties": null
     },
