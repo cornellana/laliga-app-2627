@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T20:06:11Z",
+  "lastUpdated": "2026-12-07T20:07:17Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,7 +82813,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "3'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -82870,17 +82870,17 @@
                   "events": null
                 },
                 {
-                  "id": "258923",
-                  "jersey": 8,
-                  "name": "Giorgi Kochorashvili",
+                  "id": "282289",
+                  "jersey": 6,
+                  "name": "Lucien Agoumé",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "282289",
-                  "jersey": 6,
-                  "name": "Lucien Agoumé",
+                  "id": "258923",
+                  "jersey": 8,
+                  "name": "Giorgi Kochorashvili",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
