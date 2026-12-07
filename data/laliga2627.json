@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:33:01Z",
+  "lastUpdated": "2026-12-07T21:34:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,8 +82813,8 @@
           "done": false,
           "result": "4-1",
           "state": "in",
-          "clock": "72'",
-          "statusText": "In Progress",
+          "clock": "73'",
+          "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
           "details": {
@@ -83319,18 +83319,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 70,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Dani Lorenzo",
                 "teamName": "Málaga",
-                "text": null
+                "text": "Izan Merino"
               },
               {
                 "id": "56209875_17",
                 "type": "SUBSTITUTION",
                 "minute": 70,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Juan Cruz",
                 "teamName": "Málaga",
-                "text": null
+                "text": "Jens Cajuste"
               }
             ]
           }
