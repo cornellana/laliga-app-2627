@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:19:56Z",
+  "lastUpdated": "2026-12-07T21:21:01Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82813,7 +82813,7 @@
           "done": false,
           "result": "3-1",
           "state": "in",
-          "clock": "58'",
+          "clock": "59'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83265,18 +83265,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 56,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Ramón Enríquez",
                 "teamName": "Málaga",
-                "text": null
+                "text": "Joaquín Muñoz"
               },
               {
                 "id": "56209246_11",
                 "type": "SUBSTITUTION",
                 "minute": 57,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "José Salinas",
                 "teamName": "Málaga",
-                "text": null
+                "text": "Ángel Recio"
               }
             ]
           }
