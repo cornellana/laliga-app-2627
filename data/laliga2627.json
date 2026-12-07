@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:47:12Z",
+  "lastUpdated": "2026-12-07T21:48:18Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -82811,9 +82811,9 @@
           "jornada": 15,
           "tv": null,
           "done": false,
-          "result": "5-1",
+          "result": "6-1",
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -83376,6 +83376,15 @@
                 "playerName": "Arouna Sangante",
                 "teamName": "Sevilla",
                 "text": "Juan Iglesias"
+              },
+              {
+                "id": "56210488_23",
+                "type": "GOAL",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": "Isaac Romero",
+                "teamName": "Sevilla",
+                "text": null
               }
             ]
           }
@@ -86877,6 +86886,12 @@
       "penalties": null
     },
     {
+      "player": "Isaac Romero",
+      "team": "Sevilla",
+      "goals": 5,
+      "penalties": null
+    },
+    {
       "player": "Jonathan David",
       "team": "Atlético",
       "goals": 5,
@@ -86897,12 +86912,6 @@
     {
       "player": "Arda Güler",
       "team": "Real Madrid",
-      "goals": 4,
-      "penalties": null
-    },
-    {
-      "player": "Isaac Romero",
-      "team": "Sevilla",
       "goals": 4,
       "penalties": null
     },
