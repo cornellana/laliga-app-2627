@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:34:33Z",
+  "lastUpdated": "2026-12-09T20:35:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -83413,10 +83413,10 @@
           "jornadaEstimada": true,
           "tv": null,
           "done": false,
-          "result": "0-4",
+          "result": "0-5",
           "state": "in",
-          "clock": "90'+2'",
-          "statusText": "In Progress",
+          "clock": "90'+3'",
+          "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
           "details": {
@@ -84059,6 +84059,15 @@
                 "minute": 84,
                 "extraTime": null,
                 "playerName": "Jesús Areso",
+                "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56252678_34",
+                "type": "GOAL",
+                "minute": 90,
+                "extraTime": 2,
+                "playerName": "Alex Berenguer",
                 "teamName": "Athletic",
                 "text": null
               }
@@ -87503,6 +87512,12 @@
       "penalties": null
     },
     {
+      "player": "Alex Berenguer",
+      "team": "Athletic",
+      "goals": 6,
+      "penalties": 2
+    },
+    {
       "player": "Fer Niño",
       "team": "Elche",
       "goals": 6,
@@ -87525,12 +87540,6 @@
       "team": "Betis",
       "goals": 5,
       "penalties": null
-    },
-    {
-      "player": "Alex Berenguer",
-      "team": "Athletic",
-      "goals": 5,
-      "penalties": 2
     },
     {
       "player": "Giuliano Simeone",
