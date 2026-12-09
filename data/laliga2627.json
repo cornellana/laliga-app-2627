@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:17:59Z",
+  "lastUpdated": "2026-12-09T20:19:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -83415,7 +83415,7 @@
           "done": false,
           "result": "0-4",
           "state": "in",
-          "clock": "75'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -83989,6 +83989,24 @@
                 "playerName": "Aymeric Laporte",
                 "teamName": "Athletic",
                 "text": null
+              },
+              {
+                "id": "56249555_26",
+                "type": "SUBSTITUTION",
+                "minute": 75,
+                "extraTime": null,
+                "playerName": "Giorgi Tsitaishvili",
+                "teamName": "Rayo",
+                "text": "Jorge de Frutos"
+              },
+              {
+                "id": "56249556_27",
+                "type": "SUBSTITUTION",
+                "minute": 75,
+                "extraTime": null,
+                "playerName": "Mikel Jauregizar",
+                "teamName": "Athletic",
+                "text": "Iñigo Ruiz de Galarreta"
               }
             ]
           }
