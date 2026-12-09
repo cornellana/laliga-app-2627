@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:30:07Z",
+  "lastUpdated": "2026-12-09T20:31:13Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -83415,7 +83415,7 @@
           "done": false,
           "result": "0-4",
           "state": "in",
-          "clock": "87'",
+          "clock": "88'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -84036,22 +84036,22 @@
                 "text": "Andrei Ratiu"
               },
               {
-                "id": "56250864_31",
+                "id": "56250865_31",
+                "type": "SUBSTITUTION",
+                "minute": 81,
+                "extraTime": null,
+                "playerName": "Randy Nteka",
+                "teamName": "Rayo",
+                "text": "Sergio Camello"
+              },
+              {
+                "id": "56250864_32",
                 "type": "SUBSTITUTION",
                 "minute": 81,
                 "extraTime": null,
                 "playerName": "Nico Serrano",
                 "teamName": "Athletic",
                 "text": "Iñaki Williams"
-              },
-              {
-                "id": "56250865_32",
-                "type": "SUBSTITUTION",
-                "minute": 82,
-                "extraTime": null,
-                "playerName": "Randy Nteka",
-                "teamName": "Rayo",
-                "text": "Sergio Camello"
               },
               {
                 "id": "56251397_33",
