@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:15:46Z",
+  "lastUpdated": "2026-12-09T20:16:52Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -83413,9 +83413,9 @@
           "jornadaEstimada": true,
           "tv": null,
           "done": false,
-          "result": "0-3",
+          "result": "0-4",
           "state": "in",
-          "clock": "73'",
+          "clock": "74'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -83978,6 +83978,15 @@
                 "minute": 64,
                 "extraTime": null,
                 "playerName": "Iñigo Ruiz de Galarreta",
+                "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56249248_25",
+                "type": "GOAL",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Aymeric Laporte",
                 "teamName": "Athletic",
                 "text": null
               }
@@ -87692,6 +87701,12 @@
       "penalties": null
     },
     {
+      "player": "Aymeric Laporte",
+      "team": "Athletic",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Ayoze Pérez",
       "team": "Villarreal",
       "goals": 2,
@@ -87928,12 +87943,6 @@
     {
       "player": "Asier Osambela",
       "team": "Osasuna",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Aymeric Laporte",
-      "team": "Athletic",
       "goals": 1,
       "penalties": null
     },
