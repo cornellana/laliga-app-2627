@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:54:56Z",
+  "lastUpdated": "2026-12-09T14:57:46Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -83414,7 +83414,7 @@
           "tv": null,
           "done": false,
           "result": null,
-          "state": "pre",
+          "state": "post",
           "clock": null,
           "statusText": null,
           "stadium": "Estadio de Vallecas",
