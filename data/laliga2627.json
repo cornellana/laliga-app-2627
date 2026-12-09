@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:27:54Z",
+  "lastUpdated": "2026-12-09T20:29:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -83415,8 +83415,8 @@
           "done": false,
           "result": "0-4",
           "state": "in",
-          "clock": "85'",
-          "statusText": "Second Half",
+          "clock": "86'",
+          "statusText": "In Progress",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
           "details": {
@@ -83991,7 +83991,16 @@
                 "text": null
               },
               {
-                "id": "56249898_26",
+                "id": "56251164_26",
+                "type": "SUBSTITUTION",
+                "minute": 74,
+                "extraTime": null,
+                "playerName": "Pedro Díaz",
+                "teamName": "Rayo",
+                "text": "Álvaro García"
+              },
+              {
+                "id": "56249898_27",
                 "type": "SUBSTITUTION",
                 "minute": 74,
                 "extraTime": null,
@@ -84000,7 +84009,7 @@
                 "text": "Unai López"
               },
               {
-                "id": "56249555_27",
+                "id": "56249555_28",
                 "type": "SUBSTITUTION",
                 "minute": 75,
                 "extraTime": null,
@@ -84009,7 +84018,7 @@
                 "text": "Jorge de Frutos"
               },
               {
-                "id": "56249556_28",
+                "id": "56249556_29",
                 "type": "SUBSTITUTION",
                 "minute": 75,
                 "extraTime": null,
@@ -84018,7 +84027,7 @@
                 "text": "Iñigo Ruiz de Galarreta"
               },
               {
-                "id": "56250863_29",
+                "id": "56250863_30",
                 "type": "SUBSTITUTION",
                 "minute": 81,
                 "extraTime": null,
@@ -84027,7 +84036,7 @@
                 "text": "Andrei Ratiu"
               },
               {
-                "id": "56250864_30",
+                "id": "56250864_31",
                 "type": "SUBSTITUTION",
                 "minute": 81,
                 "extraTime": null,
@@ -84036,7 +84045,7 @@
                 "text": "Iñaki Williams"
               },
               {
-                "id": "56250865_31",
+                "id": "56250865_32",
                 "type": "SUBSTITUTION",
                 "minute": 82,
                 "extraTime": null,
@@ -84045,13 +84054,13 @@
                 "text": "Sergio Camello"
               },
               {
-                "id": "56251164_32",
-                "type": "SUBSTITUTION",
-                "minute": 83,
+                "id": "56251397_33",
+                "type": "YELLOW_CARD",
+                "minute": 84,
                 "extraTime": null,
-                "playerName": "Pedro Díaz",
-                "teamName": "Rayo",
-                "text": "Álvaro García"
+                "playerName": "Jesús Areso",
+                "teamName": "Athletic",
+                "text": null
               }
             ]
           }
