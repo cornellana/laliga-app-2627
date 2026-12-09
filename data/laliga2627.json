@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:32:20Z",
+  "lastUpdated": "2026-12-09T20:33:27Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -83415,8 +83415,8 @@
           "done": false,
           "result": "0-4",
           "state": "in",
-          "clock": "90'",
-          "statusText": "Second Half",
+          "clock": "90'+1'",
+          "statusText": "In Progress",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
           "details": {
