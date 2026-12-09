@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:19:05Z",
+  "lastUpdated": "2026-12-09T20:20:10Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -83991,7 +83991,16 @@
                 "text": null
               },
               {
-                "id": "56249555_26",
+                "id": "56249898_26",
+                "type": "SUBSTITUTION",
+                "minute": 74,
+                "extraTime": null,
+                "playerName": "Fran Pérez",
+                "teamName": "Rayo",
+                "text": "Unai López"
+              },
+              {
+                "id": "56249555_27",
                 "type": "SUBSTITUTION",
                 "minute": 75,
                 "extraTime": null,
@@ -84000,7 +84009,7 @@
                 "text": "Jorge de Frutos"
               },
               {
-                "id": "56249556_27",
+                "id": "56249556_28",
                 "type": "SUBSTITUTION",
                 "minute": 75,
                 "extraTime": null,
