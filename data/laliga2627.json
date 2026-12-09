@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:08:02Z",
+  "lastUpdated": "2026-12-09T20:09:09Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -83415,7 +83415,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "65'",
+          "clock": "66'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -83971,6 +83971,15 @@
                 "playerName": "Alejandro Rego",
                 "teamName": "Athletic",
                 "text": "Oihan Sancet"
+              },
+              {
+                "id": "56247713_24",
+                "type": "GOAL",
+                "minute": 64,
+                "extraTime": null,
+                "playerName": "Iñigo Ruiz de Galarreta",
+                "teamName": "Athletic",
+                "text": null
               }
             ]
           }
@@ -88153,6 +88162,12 @@
     {
       "player": "Iván Martín",
       "team": "Racing",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Iñigo Ruiz de Galarreta",
+      "team": "Athletic",
       "goals": 1,
       "penalties": null
     },
