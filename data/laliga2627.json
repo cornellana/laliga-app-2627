@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:19:00Z",
+  "lastUpdated": "2026-12-09T19:20:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -83415,7 +83415,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "44'",
+          "clock": "45'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -83913,6 +83913,24 @@
                 "id": "56244527_15",
                 "type": "GOAL",
                 "minute": 37,
+                "extraTime": null,
+                "playerName": "Beñat Gerenabarrena",
+                "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56244865_16",
+                "type": "YELLOW_CARD",
+                "minute": 44,
+                "extraTime": null,
+                "playerName": "Unai López",
+                "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56244879_17",
+                "type": "YELLOW_CARD",
+                "minute": 44,
                 "extraTime": null,
                 "playerName": "Beñat Gerenabarrena",
                 "teamName": "Athletic",
