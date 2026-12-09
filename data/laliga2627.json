@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:13:30Z",
+  "lastUpdated": "2026-12-09T19:14:36Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -83413,9 +83413,9 @@
           "jornadaEstimada": true,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "state": "in",
-          "clock": "38'",
+          "clock": "40'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -83908,6 +83908,15 @@
                 "playerName": "Oihan Sancet",
                 "teamName": "Athletic",
                 "text": "Peio Canales"
+              },
+              {
+                "id": "56244527_15",
+                "type": "GOAL",
+                "minute": 37,
+                "extraTime": null,
+                "playerName": "Beñat Gerenabarrena",
+                "teamName": "Athletic",
+                "text": null
               }
             ]
           }
@@ -87861,6 +87870,12 @@
     },
     {
       "player": "Aymeric Laporte",
+      "team": "Athletic",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Beñat Gerenabarrena",
       "team": "Athletic",
       "goals": 1,
       "penalties": null
