@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:26:48Z",
+  "lastUpdated": "2026-12-09T20:27:54Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -83415,7 +83415,7 @@
           "done": false,
           "result": "0-4",
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -84043,6 +84043,15 @@
                 "playerName": "Randy Nteka",
                 "teamName": "Rayo",
                 "text": "Sergio Camello"
+              },
+              {
+                "id": "56251164_32",
+                "type": "SUBSTITUTION",
+                "minute": 83,
+                "extraTime": null,
+                "playerName": "Pedro Díaz",
+                "teamName": "Rayo",
+                "text": "Álvaro García"
               }
             ]
           }
