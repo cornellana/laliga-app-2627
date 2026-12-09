@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:22:18Z",
+  "lastUpdated": "2026-12-09T19:23:24Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -83413,9 +83413,9 @@
           "jornadaEstimada": true,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "0-2",
           "state": "in",
-          "clock": "45'+2'",
+          "clock": "45'+3'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -83933,6 +83933,15 @@
                 "minute": 44,
                 "extraTime": null,
                 "playerName": "Beñat Gerenabarrena",
+                "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56245007_18",
+                "type": "GOAL",
+                "minute": 45,
+                "extraTime": 2,
+                "playerName": "Oihan Sancet",
                 "teamName": "Athletic",
                 "text": null
               }
@@ -87563,6 +87572,12 @@
       "penalties": null
     },
     {
+      "player": "Oihan Sancet",
+      "team": "Athletic",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Pablo Durán",
       "team": "Celta",
       "goals": 3,
@@ -87745,12 +87760,6 @@
     {
       "player": "Nicolas Pepe",
       "team": "Villarreal",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Oihan Sancet",
-      "team": "Athletic",
       "goals": 2,
       "penalties": null
     },
