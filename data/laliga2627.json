@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T21:53:57Z",
+  "lastUpdated": "2026-12-11T21:55:03Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84087,11 +84087,11 @@
           "away": "Sevilla",
           "jornada": 16,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "0-0",
-          "state": "in",
-          "clock": "90'+3'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
           "details": {
