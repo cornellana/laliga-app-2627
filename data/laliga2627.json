@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T20:23:11Z",
+  "lastUpdated": "2026-12-11T20:24:16Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84090,7 +84090,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "20'",
+          "clock": "21'",
           "statusText": "First Half",
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
@@ -84147,17 +84147,17 @@
                   "events": null
                 },
                 {
-                  "id": "259916",
-                  "jersey": 20,
-                  "name": "José Antonio Morente",
+                  "id": "340677",
+                  "jersey": 16,
+                  "name": "Martim Neto",
                   "position": "CM-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "340677",
-                  "jersey": 16,
-                  "name": "Martim Neto",
+                  "id": "273424",
+                  "jersey": 12,
+                  "name": "Gonzalo Villar",
                   "position": "CM-R",
                   "isStarter": true,
                   "events": null
@@ -84171,9 +84171,9 @@
                   "events": null
                 },
                 {
-                  "id": "273424",
-                  "jersey": 12,
-                  "name": "Gonzalo Villar",
+                  "id": "259916",
+                  "jersey": 20,
+                  "name": "José Antonio Morente",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
