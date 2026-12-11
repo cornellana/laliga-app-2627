@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T20:46:18Z",
+  "lastUpdated": "2026-12-11T20:47:25Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84090,7 +84090,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "43'",
+          "clock": "44'",
           "statusText": "First Half",
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
@@ -84473,7 +84473,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56335272_1",
+                "type": "YELLOW_CARD",
+                "minute": 42,
+                "extraTime": null,
+                "playerName": "Gabriel Suazo",
+                "teamName": "Sevilla",
+                "text": null
+              }
+            ]
           }
         }
       ]
