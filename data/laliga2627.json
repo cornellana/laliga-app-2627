@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T20:22:04Z",
+  "lastUpdated": "2026-12-11T20:23:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84090,13 +84090,13 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "19'",
+          "clock": "20'",
           "statusText": "First Half",
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
           "details": {
             "homeLineup": {
-              "formation": "4-3-3",
+              "formation": "4-1-4-1",
               "players": [
                 {
                   "id": "173749",
@@ -84123,6 +84123,14 @@
                   "events": null
                 },
                 {
+                  "id": "301406",
+                  "jersey": 8,
+                  "name": "Marc Aguado",
+                  "position": "DM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
                   "id": "323286",
                   "jersey": 3,
                   "name": "Roy Revivo",
@@ -84139,10 +84147,10 @@
                   "events": null
                 },
                 {
-                  "id": "301406",
-                  "jersey": 8,
-                  "name": "Marc Aguado",
-                  "position": "CM",
+                  "id": "259916",
+                  "jersey": 20,
+                  "name": "José Antonio Morente",
+                  "position": "CM-L",
                   "isStarter": true,
                   "events": null
                 },
@@ -84150,6 +84158,14 @@
                   "id": "340677",
                   "jersey": 16,
                   "name": "Martim Neto",
+                  "position": "CM-R",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "297358",
+                  "jersey": 11,
+                  "name": "Germán Valera",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
@@ -84167,22 +84183,6 @@
                   "jersey": 14,
                   "name": "Fer Niño",
                   "position": "F",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "297358",
-                  "jersey": 11,
-                  "name": "Germán Valera",
-                  "position": "LF",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "259916",
-                  "jersey": 20,
-                  "name": "José Antonio Morente",
-                  "position": "RF",
                   "isStarter": true,
                   "events": null
                 },
