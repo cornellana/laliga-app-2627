@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T21:19:50Z",
+  "lastUpdated": "2026-12-11T21:20:56Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84090,7 +84090,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "59'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
@@ -84498,6 +84498,15 @@
                 "minute": 54,
                 "extraTime": null,
                 "playerName": "Marc Aguado",
+                "teamName": "Elche",
+                "text": null
+              },
+              {
+                "id": "56337868_6",
+                "type": "SUBSTITUTION",
+                "minute": 58,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Elche",
                 "text": null
               }
