@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T21:42:51Z",
+  "lastUpdated": "2026-12-11T21:43:58Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84090,7 +84090,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
@@ -84563,6 +84563,15 @@
                 "playerName": "Josan",
                 "teamName": "Elche",
                 "text": "Buba Sangaré"
+              },
+              {
+                "id": "56339422_13",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Elche",
+                "text": null
               }
             ]
           }
