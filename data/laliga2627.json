@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T21:23:08Z",
+  "lastUpdated": "2026-12-11T21:24:14Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84090,7 +84090,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "63'",
+          "clock": "64'",
           "statusText": "Second Half",
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
@@ -84515,9 +84515,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 61,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Isaac Romero",
                 "teamName": "Sevilla",
-                "text": null
+                "text": "Lucas Stassin"
               }
             ]
           }
