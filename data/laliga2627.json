@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T20:49:37Z",
+  "lastUpdated": "2026-12-11T21:06:36Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84090,8 +84090,8 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "45'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
           "details": {
@@ -84481,6 +84481,15 @@
                 "extraTime": null,
                 "playerName": "Gabriel Suazo",
                 "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "56336771_3",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Elche",
                 "text": null
               }
             ]
