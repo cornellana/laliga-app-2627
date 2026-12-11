@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T21:25:19Z",
+  "lastUpdated": "2026-12-11T21:26:25Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84090,7 +84090,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "65'",
+          "clock": "66'",
           "statusText": "Second Half",
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
@@ -84518,6 +84518,15 @@
                 "playerName": "Isaac Romero",
                 "teamName": "Sevilla",
                 "text": "Lucas Stassin"
+              },
+              {
+                "id": "56338358_8",
+                "type": "YELLOW_CARD",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": "Federico Redondo",
+                "teamName": "Elche",
+                "text": null
               }
             ]
           }
