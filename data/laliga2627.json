@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T21:36:17Z",
+  "lastUpdated": "2026-12-11T21:37:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84090,7 +84090,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "76'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
@@ -84542,27 +84542,27 @@
                 "type": "SUBSTITUTION",
                 "minute": 73,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Chidera Ejuke",
                 "teamName": "Sevilla",
-                "text": null
+                "text": "Rubén Vargas"
               },
               {
                 "id": "56338975_11",
                 "type": "SUBSTITUTION",
                 "minute": 73,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Abiel Osorio",
                 "teamName": "Elche",
-                "text": null
+                "text": "Fer Niño"
               },
               {
                 "id": "56338976_12",
                 "type": "SUBSTITUTION",
                 "minute": 73,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Josan",
                 "teamName": "Elche",
-                "text": null
+                "text": "Buba Sangaré"
               }
             ]
           }
