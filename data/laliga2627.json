@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T21:43:58Z",
+  "lastUpdated": "2026-12-11T21:45:03Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84090,7 +84090,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "83'",
+          "clock": "84'",
           "statusText": "Second Half",
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
@@ -84569,8 +84569,17 @@
                 "type": "SUBSTITUTION",
                 "minute": 80,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Grady Diangana",
                 "teamName": "Elche",
+                "text": "Marc Aguado"
+              },
+              {
+                "id": "56339536_14",
+                "type": "SUBSTITUTION",
+                "minute": 82,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Sevilla",
                 "text": null
               }
             ]
