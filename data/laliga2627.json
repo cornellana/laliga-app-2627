@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T21:22:02Z",
+  "lastUpdated": "2026-12-11T21:23:08Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84090,7 +84090,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "62'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
@@ -84509,6 +84509,15 @@
                 "playerName": "Javi Morcillo",
                 "teamName": "Elche",
                 "text": "Gonzalo Villar"
+              },
+              {
+                "id": "56338031_7",
+                "type": "SUBSTITUTION",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Sevilla",
+                "text": null
               }
             ]
           }
