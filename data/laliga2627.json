@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T20:12:10Z",
+  "lastUpdated": "2026-12-11T20:13:16Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84090,7 +84090,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "9'",
+          "clock": "10'",
           "statusText": "First Half",
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
@@ -84139,18 +84139,10 @@
                   "events": null
                 },
                 {
-                  "id": "273424",
-                  "jersey": 12,
-                  "name": "Gonzalo Villar",
-                  "position": "CM",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
                   "id": "301406",
                   "jersey": 8,
                   "name": "Marc Aguado",
-                  "position": "LM",
+                  "position": "CM",
                   "isStarter": true,
                   "events": null
                 },
@@ -84158,6 +84150,14 @@
                   "id": "340677",
                   "jersey": 16,
                   "name": "Martim Neto",
+                  "position": "LM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "273424",
+                  "jersey": 12,
+                  "name": "Gonzalo Villar",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
