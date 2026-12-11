@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T21:45:03Z",
+  "lastUpdated": "2026-12-11T21:46:09Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84090,7 +84090,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "84'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
@@ -84578,9 +84578,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 82,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Peque Fernández",
                 "teamName": "Sevilla",
-                "text": null
+                "text": "Félix Correia"
               }
             ]
           }
