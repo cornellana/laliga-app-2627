@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T18:22:29Z",
+  "lastUpdated": "2026-12-12T18:38:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86174,9 +86174,18 @@
                 "type": "PENALTY",
                 "minute": 45,
                 "extraTime": 4,
-                "playerName": null,
+                "playerName": "Raphinha",
                 "teamName": "FC Barcelona",
                 "text": null
+              },
+              {
+                "id": "56388936_7",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Marc Bernal",
+                "teamName": "FC Barcelona",
+                "text": "Rodri"
               }
             ]
           }
@@ -89467,8 +89476,8 @@
     {
       "player": "Raphinha",
       "team": "FC Barcelona",
-      "goals": 21,
-      "penalties": 4
+      "goals": 22,
+      "penalties": 5
     },
     {
       "player": "Kylian Mbappé",
