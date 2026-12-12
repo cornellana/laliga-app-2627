@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:41:26Z",
+  "lastUpdated": "2026-12-12T21:42:31Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86326,7 +86326,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -86731,6 +86731,24 @@
                 "playerName": "Iván Martín",
                 "teamName": "Racing",
                 "text": "Sergio Canales"
+              },
+              {
+                "id": "56404120_11",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": "Álvaro Fidalgo",
+                "teamName": "Betis",
+                "text": "Nelson Deossa"
+              },
+              {
+                "id": "56404121_12",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": "Troy Parrott",
+                "teamName": "Betis",
+                "text": "Cucho Hernández"
               }
             ]
           }
