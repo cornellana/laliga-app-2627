@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T18:38:23Z",
+  "lastUpdated": "2026-12-12T18:39:30Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85757,8 +85757,8 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "45'+4'",
-          "statusText": "Halftime",
+          "clock": "47'",
+          "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
           "details": {
@@ -86186,6 +86186,15 @@
                 "playerName": "Marc Bernal",
                 "teamName": "FC Barcelona",
                 "text": "Rodri"
+              },
+              {
+                "id": "56388968_8",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Málaga",
+                "text": null
               }
             ]
           }
