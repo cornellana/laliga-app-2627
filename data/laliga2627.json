@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T14:52:21Z",
+  "lastUpdated": "2026-12-12T14:53:27Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,8 +84601,8 @@
           "done": false,
           "result": "3-2",
           "state": "in",
-          "clock": "90'+2'",
-          "statusText": "Second Half",
+          "clock": "90'+4'",
+          "statusText": "In Progress",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
           "details": {
