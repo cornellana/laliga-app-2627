@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T17:48:18Z",
+  "lastUpdated": "2026-12-12T17:49:24Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85755,9 +85755,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "state": "in",
-          "clock": "16'",
+          "clock": "17'",
           "statusText": "First Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86132,7 +86132,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56385073_1",
+                "type": "GOAL",
+                "minute": 15,
+                "extraTime": null,
+                "playerName": "Fermín López",
+                "teamName": "FC Barcelona",
+                "text": null
+              }
+            ]
           }
         },
         {
@@ -89451,7 +89461,7 @@
     {
       "player": "Fermín López",
       "team": "FC Barcelona",
-      "goals": 8,
+      "goals": 9,
       "penalties": null
     },
     {
