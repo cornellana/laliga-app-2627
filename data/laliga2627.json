@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T18:47:16Z",
+  "lastUpdated": "2026-12-12T18:48:22Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85757,7 +85757,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "54'",
+          "clock": "55'",
           "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86195,6 +86195,15 @@
                 "playerName": "Joaquín Muñoz",
                 "teamName": "Málaga",
                 "text": "Dani Lorenzo"
+              },
+              {
+                "id": "56389723_10",
+                "type": "SUBSTITUTION",
+                "minute": 55,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Málaga",
+                "text": null
               }
             ]
           }
