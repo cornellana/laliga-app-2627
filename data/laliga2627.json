@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:27:14Z",
+  "lastUpdated": "2026-12-12T21:28:20Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86324,9 +86324,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "1-1",
           "state": "in",
-          "clock": "66'",
+          "clock": "67'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -86713,6 +86713,15 @@
                 "playerName": "Héctor Bellerín",
                 "teamName": "Betis",
                 "text": "Ángel Ortiz"
+              },
+              {
+                "id": "56402687_9",
+                "type": "GOAL",
+                "minute": 66,
+                "extraTime": null,
+                "playerName": "Isco",
+                "teamName": "Betis",
+                "text": null
               }
             ]
           }
@@ -90141,6 +90150,12 @@
       "penalties": null
     },
     {
+      "player": "Isco",
+      "team": "Betis",
+      "goals": 4,
+      "penalties": 1
+    },
+    {
       "player": "Iván Romero",
       "team": "Levante",
       "goals": 4,
@@ -90217,12 +90232,6 @@
       "team": "R. Sociedad",
       "goals": 3,
       "penalties": null
-    },
-    {
-      "player": "Isco",
-      "team": "Betis",
-      "goals": 3,
-      "penalties": 1
     },
     {
       "player": "Iñaki Williams",
