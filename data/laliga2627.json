@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T16:56:36Z",
+  "lastUpdated": "2026-12-12T16:57:42Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85206,7 +85206,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -85707,6 +85707,24 @@
                 "playerName": "Second yellow card to Pedro Díaz",
                 "teamName": "Rayo",
                 "text": null
+              },
+              {
+                "id": "56381783_27",
+                "type": "SUBSTITUTION",
+                "minute": 83,
+                "extraTime": null,
+                "playerName": "Gnangoro",
+                "teamName": "Rayo",
+                "text": "Florian Lejeune because of an injury"
+              },
+              {
+                "id": "56381784_30",
+                "type": "SUBSTITUTION",
+                "minute": 83,
+                "extraTime": null,
+                "playerName": "Mujaid Sadick",
+                "teamName": "Rayo",
+                "text": "Álvaro García"
               }
             ]
           }
