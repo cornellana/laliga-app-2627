@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:55:41Z",
+  "lastUpdated": "2026-12-12T21:56:47Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86323,11 +86323,11 @@
           "away": "Racing",
           "jornada": 16,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "1-1",
-          "state": "in",
-          "clock": "90'+4'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
           "details": {
@@ -86782,9 +86782,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 90,
                 "extraTime": 2,
-                "playerName": null,
+                "playerName": "Íñigo Sainz-Maza",
                 "teamName": "Racing",
-                "text": null
+                "text": "Iñigo Vicente"
               }
             ]
           }
