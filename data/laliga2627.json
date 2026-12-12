@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T17:07:35Z",
+  "lastUpdated": "2026-12-12T17:08:40Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85203,11 +85203,11 @@
           "away": "Rayo",
           "jornada": 16,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "2-0",
-          "state": "in",
-          "clock": "90'+5'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
           "details": {
