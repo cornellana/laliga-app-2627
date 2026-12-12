@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:22:51Z",
+  "lastUpdated": "2026-12-12T21:23:57Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86326,7 +86326,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -86694,6 +86694,24 @@
                 "extraTime": null,
                 "playerName": "Yassir Zabiri",
                 "teamName": "Racing",
+                "text": null
+              },
+              {
+                "id": "56402053_7",
+                "type": "SUBSTITUTION",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": "Aitor Ruibal",
+                "teamName": "Betis",
+                "text": "Rodrigo Riquelme"
+              },
+              {
+                "id": "56402189_8",
+                "type": "SUBSTITUTION",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Betis",
                 "text": null
               }
             ]
