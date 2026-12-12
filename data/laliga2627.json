@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T15:04:29Z",
+  "lastUpdated": "2026-12-12T15:05:35Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84598,11 +84598,11 @@
           "away": "Alavés",
           "jornada": 16,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "3-3",
-          "state": "in",
-          "clock": "90'+14'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
           "details": {
