@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T14:45:41Z",
+  "lastUpdated": "2026-12-12T14:46:48Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,7 +84601,7 @@
           "done": false,
           "result": "3-2",
           "state": "in",
-          "clock": "85'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -85108,18 +85108,27 @@
                 "type": "SUBSTITUTION",
                 "minute": 83,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Víctor García",
                 "teamName": "Levante",
-                "text": null
+                "text": "Nacho Pérez"
               },
               {
                 "id": "56356584_18",
                 "type": "SUBSTITUTION",
                 "minute": 84,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Paco Cortés",
                 "teamName": "Levante",
-                "text": null
+                "text": "Roger Brugué"
+              },
+              {
+                "id": "56356668_19",
+                "type": "SUBSTITUTION",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": "Aitor Mañas",
+                "teamName": "Alavés",
+                "text": "Antonio Blanco"
               }
             ]
           }
