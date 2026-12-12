@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T13:02:38Z",
+  "lastUpdated": "2026-12-12T13:03:45Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,7 +84601,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "1'",
+          "clock": "2'",
           "statusText": "First Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -84618,17 +84618,17 @@
                   "events": null
                 },
                 {
-                  "id": "150451",
-                  "jersey": 2,
-                  "name": "Aïssa Mandi",
+                  "id": "276841",
+                  "jersey": 4,
+                  "name": "Adrián de la Fuente",
                   "position": "CD-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "276841",
-                  "jersey": 4,
-                  "name": "Adrián de la Fuente",
+                  "id": "150451",
+                  "jersey": 2,
+                  "name": "Aïssa Mandi",
                   "position": "CD-R",
                   "isStarter": true,
                   "events": null
