@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T20:51:47Z",
+  "lastUpdated": "2026-12-12T21:07:36Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86326,8 +86326,8 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "45'+2'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
           "details": {
