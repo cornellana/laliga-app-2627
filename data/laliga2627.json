@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T19:07:10Z",
+  "lastUpdated": "2026-12-12T19:08:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85757,7 +85757,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "74'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86255,9 +86255,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 72,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Eneko Jauregi",
                 "teamName": "Málaga",
-                "text": null
+                "text": "Adrián Niño"
+              },
+              {
+                "id": "56391072_17",
+                "type": "SUBSTITUTION",
+                "minute": 74,
+                "extraTime": null,
+                "playerName": "Gavi",
+                "teamName": "FC Barcelona",
+                "text": "Raphinha"
               }
             ]
           }
