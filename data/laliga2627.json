@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T18:18:06Z",
+  "lastUpdated": "2026-12-12T18:19:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85757,7 +85757,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "45'",
+          "clock": "45'+1'",
           "statusText": "First Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86149,6 +86149,15 @@
                 "extraTime": null,
                 "playerName": "Fermín López",
                 "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "56387854_3",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Rafa Rodríguez",
+                "teamName": "Málaga",
                 "text": null
               }
             ]
