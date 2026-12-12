@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T13:03:45Z",
+  "lastUpdated": "2026-12-12T13:04:52Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,7 +84601,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "2'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -84863,17 +84863,17 @@
                   "events": null
                 },
                 {
-                  "id": "181757",
-                  "jersey": 11,
-                  "name": "Toni Martínez",
+                  "id": "198832",
+                  "jersey": 9,
+                  "name": "Mariano Díaz",
                   "position": "CF-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "198832",
-                  "jersey": 9,
-                  "name": "Mariano Díaz",
+                  "id": "181757",
+                  "jersey": 11,
+                  "name": "Toni Martínez",
                   "position": "CF-R",
                   "isStarter": true,
                   "events": null
