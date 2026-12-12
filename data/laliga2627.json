@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T16:40:10Z",
+  "lastUpdated": "2026-12-12T16:41:16Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85206,7 +85206,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -85616,6 +85616,15 @@
                 "extraTime": null,
                 "playerName": "Sergio Camello",
                 "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56378716_11",
+                "type": "YELLOW_CARD",
+                "minute": 67,
+                "extraTime": null,
+                "playerName": "Sergi Cardona",
+                "teamName": "Villarreal",
                 "text": null
               }
             ]
