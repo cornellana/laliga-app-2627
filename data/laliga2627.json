@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T19:09:21Z",
+  "lastUpdated": "2026-12-12T19:10:28Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85755,9 +85755,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "0-3",
+          "result": "0-4",
           "state": "in",
-          "clock": "76'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86267,6 +86267,15 @@
                 "playerName": "Gavi",
                 "teamName": "FC Barcelona",
                 "text": "Raphinha"
+              },
+              {
+                "id": "56391217_18",
+                "type": "GOAL",
+                "minute": 76,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "FC Barcelona",
+                "text": null
               }
             ]
           }
