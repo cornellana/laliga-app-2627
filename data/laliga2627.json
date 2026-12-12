@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T16:47:50Z",
+  "lastUpdated": "2026-12-12T16:48:56Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85206,7 +85206,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -85653,6 +85653,15 @@
                 "playerName": "Pathé Ciss",
                 "teamName": "Rayo",
                 "text": null
+              },
+              {
+                "id": "56380314_19",
+                "type": "SUBSTITUTION",
+                "minute": 75,
+                "extraTime": null,
+                "playerName": "Ayoze Pérez",
+                "teamName": "Villarreal",
+                "text": "Georges Mikautadze"
               }
             ]
           }
