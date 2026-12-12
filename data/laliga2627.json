@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T15:02:15Z",
+  "lastUpdated": "2026-12-12T15:03:22Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84599,9 +84599,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "3-2",
+          "result": "3-3",
           "state": "in",
-          "clock": "90'+12'",
+          "clock": "90'+13'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -85182,6 +85182,15 @@
                 "extraTime": 10,
                 "playerName": "Mathew Ryan",
                 "teamName": "Levante",
+                "text": null
+              },
+              {
+                "id": "56358131_28",
+                "type": "PENALTY",
+                "minute": 90,
+                "extraTime": 12,
+                "playerName": "Toni Martínez",
+                "teamName": "Alavés",
                 "text": null
               }
             ]
@@ -88641,6 +88650,12 @@
       "penalties": null
     },
     {
+      "player": "Toni Martínez",
+      "team": "Alavés",
+      "goals": 5,
+      "penalties": 3
+    },
+    {
       "player": "Arda Güler",
       "team": "Real Madrid",
       "goals": 4,
@@ -88675,12 +88690,6 @@
       "team": "Betis",
       "goals": 4,
       "penalties": null
-    },
-    {
-      "player": "Toni Martínez",
-      "team": "Alavés",
-      "goals": 4,
-      "penalties": 2
     },
     {
       "player": "Álvaro García",
