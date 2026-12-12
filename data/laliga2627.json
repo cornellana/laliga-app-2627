@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T16:53:20Z",
+  "lastUpdated": "2026-12-12T16:54:25Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85206,7 +85206,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -85695,8 +85695,17 @@
                 "type": "SUBSTITUTION",
                 "minute": 79,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Gerard Moreno",
                 "teamName": "Villarreal",
+                "text": "Alberto Moleiro"
+              },
+              {
+                "id": "56381501_24",
+                "type": "RED_CARD",
+                "minute": 81,
+                "extraTime": null,
+                "playerName": "Second yellow card to Pedro Díaz",
+                "teamName": "Rayo",
                 "text": null
               }
             ]
