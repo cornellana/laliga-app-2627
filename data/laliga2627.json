@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T20:34:16Z",
+  "lastUpdated": "2026-12-12T20:35:21Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86326,7 +86326,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "30'",
+          "clock": "31'",
           "statusText": "First Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -86684,6 +86684,15 @@
                 "minute": 18,
                 "extraTime": null,
                 "playerName": "Facu González",
+                "teamName": "Racing",
+                "text": null
+              },
+              {
+                "id": "56397740_4",
+                "type": "GOAL",
+                "minute": 30,
+                "extraTime": null,
+                "playerName": "Yassir Zabiri",
                 "teamName": "Racing",
                 "text": null
               }
@@ -89970,16 +89979,16 @@
       "penalties": 3
     },
     {
+      "player": "Yassir Zabiri",
+      "team": "Racing",
+      "goals": 13,
+      "penalties": null
+    },
+    {
       "player": "Lamine Yamal",
       "team": "FC Barcelona",
       "goals": 12,
       "penalties": 1
-    },
-    {
-      "player": "Yassir Zabiri",
-      "team": "Racing",
-      "goals": 12,
-      "penalties": null
     },
     {
       "player": "Ante Budimir",
