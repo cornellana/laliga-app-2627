@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T14:40:08Z",
+  "lastUpdated": "2026-12-12T14:41:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,7 +84601,7 @@
           "done": false,
           "result": "3-2",
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -85093,6 +85093,15 @@
                 "playerName": "Thiago Fernández",
                 "teamName": "Levante",
                 "text": "Iván Romero"
+              },
+              {
+                "id": "56356128_16",
+                "type": "YELLOW_CARD",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Karl Etta Eyong",
+                "teamName": "Levante",
+                "text": null
               }
             ]
           }
