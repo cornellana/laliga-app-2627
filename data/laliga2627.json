@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T18:51:42Z",
+  "lastUpdated": "2026-12-12T18:52:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85757,7 +85757,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86228,18 +86228,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 58,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "João Cancelo",
                 "teamName": "FC Barcelona",
-                "text": null
+                "text": "Fermín López"
               },
               {
                 "id": "56389971_14",
                 "type": "SUBSTITUTION",
                 "minute": 58,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Gabriel Jesus",
                 "teamName": "FC Barcelona",
-                "text": null
+                "text": "Anthony Gordon"
               }
             ]
           }
