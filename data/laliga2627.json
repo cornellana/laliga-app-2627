@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T17:03:13Z",
+  "lastUpdated": "2026-12-12T17:04:18Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85204,9 +85204,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "2-0",
           "state": "in",
-          "clock": "90'+1'",
+          "clock": "90'+2'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -85725,6 +85725,15 @@
                 "playerName": "Mujaid Sadick",
                 "teamName": "Rayo",
                 "text": "Álvaro García"
+              },
+              {
+                "id": "56382202_31",
+                "type": "GOAL",
+                "minute": 90,
+                "extraTime": 1,
+                "playerName": null,
+                "teamName": "Villarreal",
+                "text": null
               }
             ]
           }
