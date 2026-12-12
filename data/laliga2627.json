@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T13:22:31Z",
+  "lastUpdated": "2026-12-12T13:23:37Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,13 +84601,13 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "21'",
+          "clock": "22'",
           "statusText": "First Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
           "details": {
             "homeLineup": {
-              "formation": "4-4-2",
+              "formation": "4-2-3-1",
               "players": [
                 {
                   "id": "141438",
@@ -84650,10 +84650,18 @@
                   "events": null
                 },
                 {
+                  "id": "334794",
+                  "jersey": 18,
+                  "name": "Enzo Bardeli",
+                  "position": "AM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
                   "id": "317784",
                   "jersey": 8,
                   "name": "Jon Ander Olasagasti",
-                  "position": "CM-L",
+                  "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
@@ -84661,22 +84669,6 @@
                   "id": "362752",
                   "jersey": 6,
                   "name": "Dani Requena",
-                  "position": "CM-R",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "334794",
-                  "jersey": 18,
-                  "name": "Enzo Bardeli",
-                  "position": "LM",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "267591",
-                  "jersey": 7,
-                  "name": "Roger Brugué",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
@@ -84685,7 +84677,7 @@
                   "id": "342136",
                   "jersey": 10,
                   "name": "Petar Ratkov",
-                  "position": "CF-L",
+                  "position": "F",
                   "isStarter": true,
                   "events": null
                 },
@@ -84693,7 +84685,15 @@
                   "id": "311054",
                   "jersey": 9,
                   "name": "Iván Romero",
-                  "position": "CF-R",
+                  "position": "AM-L",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "267591",
+                  "jersey": 7,
+                  "name": "Roger Brugué",
+                  "position": "AM-R",
                   "isStarter": true,
                   "events": null
                 },
