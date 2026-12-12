@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:54:36Z",
+  "lastUpdated": "2026-12-12T21:55:41Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86326,7 +86326,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "90'+3'",
+          "clock": "90'+4'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -86776,6 +86776,15 @@
                 "playerName": "Asier Villalibre",
                 "teamName": "Racing",
                 "text": "Yassir Zabiri"
+              },
+              {
+                "id": "56404681_16",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": 2,
+                "playerName": null,
+                "teamName": "Racing",
+                "text": null
               }
             ]
           }
