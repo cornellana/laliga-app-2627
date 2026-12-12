@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T19:24:43Z",
+  "lastUpdated": "2026-12-12T19:25:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85754,11 +85754,11 @@
           "away": "FC Barcelona",
           "jornada": 16,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "0-6",
-          "state": "in",
-          "clock": "90'+2'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
           "details": {
