@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T19:12:40Z",
+  "lastUpdated": "2026-12-12T19:13:46Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85755,9 +85755,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "0-4",
+          "result": "0-5",
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86282,8 +86282,17 @@
                 "type": "SUBSTITUTION",
                 "minute": 79,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Izan Merino",
                 "teamName": "Málaga",
+                "text": "Pablo Martínez"
+              },
+              {
+                "id": "56391403_20",
+                "type": "GOAL",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Gabriel Jesus",
+                "teamName": "FC Barcelona",
                 "text": null
               }
             ]
@@ -89681,6 +89690,12 @@
       "penalties": null
     },
     {
+      "player": "Gabriel Jesus",
+      "team": "FC Barcelona",
+      "goals": 5,
+      "penalties": null
+    },
+    {
       "player": "Giuliano Simeone",
       "team": "Atlético",
       "goals": 5,
@@ -89719,12 +89734,6 @@
     {
       "player": "Arda Güler",
       "team": "Real Madrid",
-      "goals": 4,
-      "penalties": null
-    },
-    {
-      "player": "Gabriel Jesus",
-      "team": "FC Barcelona",
       "goals": 4,
       "penalties": null
     },
