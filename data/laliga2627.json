@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T18:52:49Z",
+  "lastUpdated": "2026-12-12T18:53:55Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85757,7 +85757,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "60'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86240,6 +86240,15 @@
                 "playerName": "Gabriel Jesus",
                 "teamName": "FC Barcelona",
                 "text": "Anthony Gordon"
+              },
+              {
+                "id": "56390055_15",
+                "type": "SUBSTITUTION",
+                "minute": 58,
+                "extraTime": null,
+                "playerName": "Alejandro Balde",
+                "teamName": "FC Barcelona",
+                "text": "Eric García"
               }
             ]
           }
