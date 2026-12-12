@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T16:34:41Z",
+  "lastUpdated": "2026-12-12T16:35:47Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85206,7 +85206,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "62'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -85597,6 +85597,15 @@
                 "minute": 45,
                 "extraTime": null,
                 "playerName": "Pedro Díaz",
+                "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56377534_9",
+                "type": "SUBSTITUTION",
+                "minute": 62,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Rayo",
                 "text": null
               }
