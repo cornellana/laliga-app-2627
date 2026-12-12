@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T14:18:02Z",
+  "lastUpdated": "2026-12-12T14:19:08Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,7 +84601,7 @@
           "done": false,
           "result": "3-1",
           "state": "in",
-          "clock": "58'",
+          "clock": "59'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -85037,6 +85037,15 @@
                 "minute": 56,
                 "extraTime": null,
                 "playerName": "Toni Martínez",
+                "teamName": "Alavés",
+                "text": null
+              },
+              {
+                "id": "56354213_10",
+                "type": "SUBSTITUTION",
+                "minute": 57,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Alavés",
                 "text": null
               }
