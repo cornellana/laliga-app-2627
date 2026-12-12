@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T18:21:23Z",
+  "lastUpdated": "2026-12-12T18:22:29Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85755,10 +85755,10 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "0-2",
+          "result": "0-3",
           "state": "in",
           "clock": "45'+4'",
-          "statusText": "First Half",
+          "statusText": "Halftime",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
           "details": {
@@ -86158,6 +86158,24 @@
                 "extraTime": null,
                 "playerName": "Rafa Rodríguez",
                 "teamName": "Málaga",
+                "text": null
+              },
+              {
+                "id": "56388120_4",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": 2,
+                "playerName": "Alfonso Herrero",
+                "teamName": "Málaga",
+                "text": null
+              },
+              {
+                "id": "56388147_5",
+                "type": "PENALTY",
+                "minute": 45,
+                "extraTime": 4,
+                "playerName": null,
+                "teamName": "FC Barcelona",
                 "text": null
               }
             ]
