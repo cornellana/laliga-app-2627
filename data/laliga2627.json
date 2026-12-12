@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:50:14Z",
+  "lastUpdated": "2026-12-12T21:51:19Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86326,7 +86326,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -86758,6 +86758,15 @@
                 "playerName": "Hugo Pérez",
                 "teamName": "Racing",
                 "text": "Iker Luque"
+              },
+              {
+                "id": "56404529_14",
+                "type": "SUBSTITUTION",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Racing",
+                "text": null
               }
             ]
           }
