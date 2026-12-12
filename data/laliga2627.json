@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T19:06:04Z",
+  "lastUpdated": "2026-12-12T19:07:10Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85757,7 +85757,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "73'",
+          "clock": "74'",
           "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86249,6 +86249,15 @@
                 "playerName": "Alejandro Balde",
                 "teamName": "FC Barcelona",
                 "text": "Eric García"
+              },
+              {
+                "id": "56391006_16",
+                "type": "SUBSTITUTION",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Málaga",
+                "text": null
               }
             ]
           }
