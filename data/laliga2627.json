@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T17:05:24Z",
+  "lastUpdated": "2026-12-12T17:06:29Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85206,7 +85206,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "90'+3'",
+          "clock": "90'+4'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -85732,6 +85732,15 @@
                 "minute": 90,
                 "extraTime": 1,
                 "playerName": "Pape Gueye",
+                "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "56382290_32",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": 2,
+                "playerName": null,
                 "teamName": "Villarreal",
                 "text": null
               }
