@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T19:18:10Z",
+  "lastUpdated": "2026-12-12T19:19:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85755,9 +85755,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "0-5",
+          "result": "0-6",
           "state": "in",
-          "clock": "85'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86302,6 +86302,15 @@
                 "extraTime": null,
                 "playerName": "Joaquín Muñoz",
                 "teamName": "Málaga",
+                "text": null
+              },
+              {
+                "id": "56391690_22",
+                "type": "GOAL",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": "Karim Adeyemi",
+                "teamName": "FC Barcelona",
                 "text": null
               }
             ]
@@ -89837,6 +89846,12 @@
       "penalties": null
     },
     {
+      "player": "Karim Adeyemi",
+      "team": "FC Barcelona",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Lee Kang-In",
       "team": "Atlético",
       "goals": 3,
@@ -90025,12 +90040,6 @@
     {
       "player": "Julián Alvarez",
       "team": "Atlético",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Karim Adeyemi",
-      "team": "FC Barcelona",
       "goals": 2,
       "penalties": null
     },
