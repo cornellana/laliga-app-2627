@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T14:07:00Z",
+  "lastUpdated": "2026-12-12T14:08:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,13 +84601,13 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "47'",
+          "clock": "48'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
           "details": {
             "homeLineup": {
-              "formation": "4-2-3-1",
+              "formation": "4-3-3",
               "players": [
                 {
                   "id": "141438",
@@ -84650,17 +84650,17 @@
                   "events": null
                 },
                 {
-                  "id": "334794",
-                  "jersey": 18,
-                  "name": "Enzo Bardeli",
-                  "position": "AM",
+                  "id": "317784",
+                  "jersey": 8,
+                  "name": "Jon Ander Olasagasti",
+                  "position": "CM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "317784",
-                  "jersey": 8,
-                  "name": "Jon Ander Olasagasti",
+                  "id": "334794",
+                  "jersey": 18,
+                  "name": "Enzo Bardeli",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
@@ -84685,7 +84685,7 @@
                   "id": "311054",
                   "jersey": 9,
                   "name": "Iván Romero",
-                  "position": "AM-L",
+                  "position": "LF",
                   "isStarter": true,
                   "events": null
                 },
@@ -84693,7 +84693,7 @@
                   "id": "267591",
                   "jersey": 7,
                   "name": "Roger Brugué",
-                  "position": "AM-R",
+                  "position": "RF",
                   "isStarter": true,
                   "events": null
                 },
