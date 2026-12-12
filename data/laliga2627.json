@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T13:50:02Z",
+  "lastUpdated": "2026-12-12T14:05:54Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,8 +84601,8 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "45'+2'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
           "details": {
@@ -84994,6 +84994,33 @@
                 "playerName": "Petar Ratkov",
                 "teamName": "Levante",
                 "text": null
+              },
+              {
+                "id": "56352973_4",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Abde Rebbach",
+                "teamName": "Alavés",
+                "text": "Mariano Díaz"
+              },
+              {
+                "id": "56352974_5",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Jonny Otto",
+                "teamName": "Alavés",
+                "text": "Youssef Enriquez"
+              },
+              {
+                "id": "56352975_6",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Carles Aleñá",
+                "teamName": "Alavés",
+                "text": "Ander Guevara"
               }
             ]
           }
