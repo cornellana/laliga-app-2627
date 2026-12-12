@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:23:57Z",
+  "lastUpdated": "2026-12-12T21:25:03Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86326,7 +86326,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "62'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -86710,9 +86710,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 60,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Héctor Bellerín",
                 "teamName": "Betis",
-                "text": null
+                "text": "Ángel Ortiz"
               }
             ]
           }
