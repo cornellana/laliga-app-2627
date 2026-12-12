@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T14:19:08Z",
+  "lastUpdated": "2026-12-12T14:20:13Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,7 +84601,7 @@
           "done": false,
           "result": "3-1",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -85045,9 +85045,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 57,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Miguel Rodríguez",
                 "teamName": "Alavés",
-                "text": null
+                "text": "Nicolás Valentini"
               }
             ]
           }
