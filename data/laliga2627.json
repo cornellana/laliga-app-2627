@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T13:07:05Z",
+  "lastUpdated": "2026-12-12T13:08:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84599,9 +84599,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "6'",
+          "clock": "7'",
           "statusText": "First Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -84976,7 +84976,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56349516_1",
+                "type": "GOAL",
+                "minute": 5,
+                "extraTime": null,
+                "playerName": "Petar Ratkov",
+                "teamName": "Levante",
+                "text": null
+              }
+            ]
           }
         },
         {
@@ -89323,6 +89333,12 @@
     {
       "player": "Pedri",
       "team": "FC Barcelona",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Petar Ratkov",
+      "team": "Levante",
       "goals": 1,
       "penalties": null
     },
