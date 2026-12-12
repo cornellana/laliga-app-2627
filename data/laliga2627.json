@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T19:11:34Z",
+  "lastUpdated": "2026-12-12T19:12:40Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85757,7 +85757,7 @@
           "done": false,
           "result": "0-4",
           "state": "in",
-          "clock": "79'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86275,6 +86275,15 @@
                 "extraTime": null,
                 "playerName": "Gabriel Jesus",
                 "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "56391350_19",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Málaga",
                 "text": null
               }
             ]
