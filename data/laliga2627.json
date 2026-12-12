@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T18:50:36Z",
+  "lastUpdated": "2026-12-12T18:51:42Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85757,7 +85757,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "58'",
+          "clock": "59'",
           "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86213,6 +86213,33 @@
                 "playerName": "Jens Cajuste",
                 "teamName": "Málaga",
                 "text": "Rafa Rodríguez"
+              },
+              {
+                "id": "56389944_12",
+                "type": "YELLOW_CARD",
+                "minute": 57,
+                "extraTime": null,
+                "playerName": "Carlos Puga",
+                "teamName": "Málaga",
+                "text": null
+              },
+              {
+                "id": "56389970_13",
+                "type": "SUBSTITUTION",
+                "minute": 58,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "56389971_14",
+                "type": "SUBSTITUTION",
+                "minute": 58,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "FC Barcelona",
+                "text": null
               }
             ]
           }
