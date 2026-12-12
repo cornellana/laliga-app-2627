@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T16:01:26Z",
+  "lastUpdated": "2026-12-12T16:02:31Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85207,7 +85207,7 @@
           "result": "1-0",
           "state": "in",
           "clock": "45'+1'",
-          "statusText": "First Half",
+          "statusText": "Halftime",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
           "details": {
@@ -85589,6 +85589,15 @@
                 "extraTime": null,
                 "playerName": "Nicolas Pepe",
                 "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "56370326_6",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Pedro Díaz",
+                "teamName": "Rayo",
                 "text": null
               }
             ]
