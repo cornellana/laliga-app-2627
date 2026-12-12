@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T16:52:14Z",
+  "lastUpdated": "2026-12-12T16:53:20Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85206,7 +85206,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "79'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -85687,6 +85687,15 @@
                 "minute": 76,
                 "extraTime": null,
                 "playerName": "Luiz Júnior",
+                "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "56381345_23",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Villarreal",
                 "text": null
               }
