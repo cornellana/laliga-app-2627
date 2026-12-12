@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T19:13:46Z",
+  "lastUpdated": "2026-12-12T19:14:51Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85757,7 +85757,7 @@
           "done": false,
           "result": "0-5",
           "state": "in",
-          "clock": "81'",
+          "clock": "82'",
           "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86293,6 +86293,15 @@
                 "extraTime": null,
                 "playerName": "Gabriel Jesus",
                 "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "56391476_21",
+                "type": "YELLOW_CARD",
+                "minute": 82,
+                "extraTime": null,
+                "playerName": "Joaquín Muñoz",
+                "teamName": "Málaga",
                 "text": null
               }
             ]
