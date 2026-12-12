@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T17:04:18Z",
+  "lastUpdated": "2026-12-12T17:05:24Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85206,7 +85206,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -85731,7 +85731,7 @@
                 "type": "GOAL",
                 "minute": 90,
                 "extraTime": 1,
-                "playerName": null,
+                "playerName": "Pape Gueye",
                 "teamName": "Villarreal",
                 "text": null
               }
@@ -89218,6 +89218,12 @@
       "penalties": null
     },
     {
+      "player": "Pape Gueye",
+      "team": "Villarreal",
+      "goals": 4,
+      "penalties": 1
+    },
+    {
       "player": "Álvaro García",
       "team": "Rayo",
       "goals": 4,
@@ -89324,12 +89330,6 @@
       "team": "Celta",
       "goals": 3,
       "penalties": null
-    },
-    {
-      "player": "Pape Gueye",
-      "team": "Villarreal",
-      "goals": 3,
-      "penalties": 1
     },
     {
       "player": "Petar Ratkov",
