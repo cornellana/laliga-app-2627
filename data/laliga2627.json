@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T13:17:01Z",
+  "lastUpdated": "2026-12-12T13:18:07Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,8 +84601,8 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "16'",
-          "statusText": "In Progress",
+          "clock": "17'",
+          "statusText": "First Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
           "details": {
@@ -84666,17 +84666,17 @@
                   "events": null
                 },
                 {
-                  "id": "267591",
-                  "jersey": 7,
-                  "name": "Roger Brugué",
+                  "id": "334794",
+                  "jersey": 18,
+                  "name": "Enzo Bardeli",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "334794",
-                  "jersey": 18,
-                  "name": "Enzo Bardeli",
+                  "id": "267591",
+                  "jersey": 7,
+                  "name": "Roger Brugué",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
