@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T18:49:29Z",
+  "lastUpdated": "2026-12-12T18:50:36Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85757,7 +85757,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "57'",
+          "clock": "58'",
           "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86201,9 +86201,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 55,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "David Larrubia",
                 "teamName": "Málaga",
-                "text": null
+                "text": "Juan Cruz"
+              },
+              {
+                "id": "56389849_11",
+                "type": "SUBSTITUTION",
+                "minute": 55,
+                "extraTime": null,
+                "playerName": "Jens Cajuste",
+                "teamName": "Málaga",
+                "text": "Rafa Rodríguez"
               }
             ]
           }
