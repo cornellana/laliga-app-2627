@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T14:36:48Z",
+  "lastUpdated": "2026-12-12T14:37:55Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,7 +84601,7 @@
           "done": false,
           "result": "3-2",
           "state": "in",
-          "clock": "76'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -85077,22 +85077,22 @@
                 "text": "Petar Ratkov"
               },
               {
-                "id": "56355386_14",
+                "id": "56355508_14",
+                "type": "YELLOW_CARD",
+                "minute": 71,
+                "extraTime": null,
+                "playerName": "Álex Primo",
+                "teamName": "Levante",
+                "text": null
+              },
+              {
+                "id": "56355386_15",
                 "type": "SUBSTITUTION",
                 "minute": 72,
                 "extraTime": null,
                 "playerName": "Thiago Fernández",
                 "teamName": "Levante",
                 "text": "Iván Romero"
-              },
-              {
-                "id": "56355508_15",
-                "type": "YELLOW_CARD",
-                "minute": 74,
-                "extraTime": null,
-                "playerName": "Álex Primo",
-                "teamName": "Levante",
-                "text": null
               }
             ]
           }
