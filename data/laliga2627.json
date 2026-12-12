@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T14:55:39Z",
+  "lastUpdated": "2026-12-12T14:56:46Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,7 +84601,7 @@
           "done": false,
           "result": "3-2",
           "state": "in",
-          "clock": "90'+6'",
+          "clock": "90'+7'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -85155,6 +85155,15 @@
                 "extraTime": 3,
                 "playerName": "Antonio Sivera",
                 "teamName": "Alavés",
+                "text": null
+              },
+              {
+                "id": "56357531_23",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 6,
+                "playerName": "Jon Ander Olasagasti",
+                "teamName": "Levante",
                 "text": null
               }
             ]
