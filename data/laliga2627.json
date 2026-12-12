@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T19:10:28Z",
+  "lastUpdated": "2026-12-12T19:11:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85757,7 +85757,7 @@
           "done": false,
           "result": "0-4",
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
@@ -86273,7 +86273,7 @@
                 "type": "GOAL",
                 "minute": 76,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Gabriel Jesus",
                 "teamName": "FC Barcelona",
                 "text": null
               }
@@ -89714,6 +89714,12 @@
       "penalties": null
     },
     {
+      "player": "Gabriel Jesus",
+      "team": "FC Barcelona",
+      "goals": 4,
+      "penalties": null
+    },
+    {
       "player": "Iván Romero",
       "team": "Levante",
       "goals": 4,
@@ -89782,12 +89788,6 @@
     {
       "player": "Félix Correia",
       "team": "Sevilla",
-      "goals": 3,
-      "penalties": null
-    },
-    {
-      "player": "Gabriel Jesus",
-      "team": "FC Barcelona",
       "goals": 3,
       "penalties": null
     },
