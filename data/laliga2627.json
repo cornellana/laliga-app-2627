@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T14:33:28Z",
+  "lastUpdated": "2026-12-12T14:34:35Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84601,7 +84601,7 @@
           "done": false,
           "result": "3-2",
           "state": "in",
-          "clock": "73'",
+          "clock": "74'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -85075,6 +85075,15 @@
                 "playerName": "Karl Etta Eyong",
                 "teamName": "Levante",
                 "text": "Petar Ratkov"
+              },
+              {
+                "id": "56355386_14",
+                "type": "SUBSTITUTION",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": "Thiago Fernández",
+                "teamName": "Levante",
+                "text": "Iván Romero"
               }
             ]
           }
