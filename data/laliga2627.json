@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T14:15:49Z",
+  "lastUpdated": "2026-12-12T14:16:56Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84599,9 +84599,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "3-0",
+          "result": "3-1",
           "state": "in",
-          "clock": "56'",
+          "clock": "57'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -85029,6 +85029,15 @@
                 "extraTime": null,
                 "playerName": "Petar Ratkov",
                 "teamName": "Levante",
+                "text": null
+              },
+              {
+                "id": "56353979_9",
+                "type": "GOAL",
+                "minute": 56,
+                "extraTime": null,
+                "playerName": "Toni Martínez",
+                "teamName": "Alavés",
                 "text": null
               }
             ]
@@ -88656,6 +88665,12 @@
       "penalties": 1
     },
     {
+      "player": "Toni Martínez",
+      "team": "Alavés",
+      "goals": 3,
+      "penalties": 1
+    },
+    {
       "player": "Yan Diomande",
       "team": "Real Madrid",
       "goals": 3,
@@ -88840,12 +88855,6 @@
       "team": "Villarreal",
       "goals": 2,
       "penalties": null
-    },
-    {
-      "player": "Toni Martínez",
-      "team": "Alavés",
-      "goals": 2,
-      "penalties": 1
     },
     {
       "player": "Troy Parrott",
