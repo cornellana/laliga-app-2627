@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T14:11:25Z",
+  "lastUpdated": "2026-12-12T14:12:32Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -84599,9 +84599,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "2-0",
+          "result": "3-0",
           "state": "in",
-          "clock": "51'",
+          "clock": "52'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -85021,6 +85021,15 @@
                 "playerName": "Carles Aleñá",
                 "teamName": "Alavés",
                 "text": "Ander Guevara"
+              },
+              {
+                "id": "56353534_8",
+                "type": "GOAL",
+                "minute": 51,
+                "extraTime": null,
+                "playerName": "Petar Ratkov",
+                "teamName": "Levante",
+                "text": null
               }
             ]
           }
@@ -88623,6 +88632,12 @@
       "penalties": 1
     },
     {
+      "player": "Petar Ratkov",
+      "team": "Levante",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Rodrigo Riquelme",
       "team": "Betis",
       "goals": 3,
@@ -88813,12 +88828,6 @@
       "team": "Sevilla",
       "goals": 2,
       "penalties": 1
-    },
-    {
-      "player": "Petar Ratkov",
-      "team": "Levante",
-      "goals": 2,
-      "penalties": null
     },
     {
       "player": "Robert Navarro",
