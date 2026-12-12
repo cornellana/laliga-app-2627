@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T15:32:54Z",
+  "lastUpdated": "2026-12-12T15:34:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85204,9 +85204,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "18'",
+          "clock": "19'",
           "statusText": "First Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -85581,7 +85581,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56364751_1",
+                "type": "GOAL",
+                "minute": 18,
+                "extraTime": null,
+                "playerName": "Nicolas Pepe",
+                "teamName": "Villarreal",
+                "text": null
+              }
+            ]
           }
         },
         {
@@ -89154,6 +89164,12 @@
       "penalties": null
     },
     {
+      "player": "Nicolas Pepe",
+      "team": "Villarreal",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Oihan Sancet",
       "team": "Athletic",
       "goals": 3,
@@ -89348,12 +89364,6 @@
     {
       "player": "Miguel Sierra",
       "team": "Sevilla",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Nicolas Pepe",
-      "team": "Villarreal",
       "goals": 2,
       "penalties": null
     },
