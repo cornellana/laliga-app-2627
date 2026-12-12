@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T16:43:27Z",
+  "lastUpdated": "2026-12-12T16:44:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -85206,7 +85206,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "71'",
+          "clock": "72'",
           "statusText": "Second Half",
           "stadium": "Estadio de la Cerámica",
           "venueCity": "Villarreal",
@@ -85644,6 +85644,15 @@
                 "playerName": "Adrià Pedrosa",
                 "teamName": "Rayo",
                 "text": "Jozhua Vertrouwd because of an injury"
+              },
+              {
+                "id": "56379482_18",
+                "type": "YELLOW_CARD",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": "Pathé Ciss",
+                "teamName": "Rayo",
+                "text": null
               }
             ]
           }
