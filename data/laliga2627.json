@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:52:25Z",
+  "lastUpdated": "2026-12-12T21:53:31Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86326,7 +86326,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "90'+1'",
+          "clock": "90'+2'",
           "statusText": "Second Half",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
@@ -86767,6 +86767,15 @@
                 "playerName": "Jeanuël Belocian",
                 "teamName": "Racing",
                 "text": "Facu González"
+              },
+              {
+                "id": "56404604_15",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": 2,
+                "playerName": "Asier Villalibre",
+                "teamName": "Racing",
+                "text": "Yassir Zabiri"
               }
             ]
           }
