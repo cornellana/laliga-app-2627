@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:48:03Z",
+  "lastUpdated": "2026-12-12T21:49:08Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86326,8 +86326,8 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "87'",
-          "statusText": "Second Half",
+          "clock": "88'",
+          "statusText": "In Progress",
           "stadium": "Estadio La Cartuja",
           "venueCity": "Sevilla",
           "details": {
@@ -86749,6 +86749,15 @@
                 "playerName": "Troy Parrott",
                 "teamName": "Betis",
                 "text": "Cucho Hernández"
+              },
+              {
+                "id": "56404440_13",
+                "type": "SUBSTITUTION",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Racing",
+                "text": null
               }
             ]
           }
