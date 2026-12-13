@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T13:48:00Z",
+  "lastUpdated": "2026-12-13T13:49:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86805,7 +86805,7 @@
           "done": false,
           "result": "2-2",
           "state": "in",
-          "clock": "45'+1'",
+          "clock": "45'+2'",
           "statusText": "First Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -87241,6 +87241,15 @@
                 "extraTime": null,
                 "playerName": "Arnaut Danjuma",
                 "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56419797_9",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": 1,
+                "playerName": "Giuliano Simeone",
+                "teamName": "Atlético",
                 "text": null
               }
             ]
