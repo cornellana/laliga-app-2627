@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T18:48:28Z",
+  "lastUpdated": "2026-12-13T18:49:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,7 +87896,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "54'",
+          "clock": "55'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88310,6 +88310,15 @@
                 "playerName": "Jon Pacheco",
                 "teamName": "R. Sociedad",
                 "text": "Mamadou Sarr"
+              },
+              {
+                "id": "56451048_22",
+                "type": "YELLOW_CARD",
+                "minute": 53,
+                "extraTime": null,
+                "playerName": "Jon Gorrotxategi",
+                "teamName": "R. Sociedad",
+                "text": null
               }
             ]
           }
