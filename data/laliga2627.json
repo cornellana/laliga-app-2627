@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T14:27:52Z",
+  "lastUpdated": "2026-12-13T14:28:58Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86805,7 +86805,7 @@
           "done": false,
           "result": "2-2",
           "state": "in",
-          "clock": "65'",
+          "clock": "66'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -87278,6 +87278,33 @@
                 "playerName": "Marc Pubill",
                 "teamName": "Atlético",
                 "text": "Giuliano Simeone"
+              },
+              {
+                "id": "56424785_15",
+                "type": "SUBSTITUTION",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": "Rodrigo Mendoza",
+                "teamName": "Atlético",
+                "text": "Koke"
+              },
+              {
+                "id": "56424786_16",
+                "type": "SUBSTITUTION",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": "Pepelu",
+                "teamName": "Valencia",
+                "text": "Javi Guerra"
+              },
+              {
+                "id": "56424787_17",
+                "type": "SUBSTITUTION",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": "Hugo Duro",
+                "teamName": "Valencia",
+                "text": "Umar Sadiq"
               }
             ]
           }
