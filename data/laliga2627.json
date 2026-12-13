@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T17:01:45Z",
+  "lastUpdated": "2026-12-13T17:02:51Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87371,9 +87371,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "1-1",
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87845,6 +87845,15 @@
                 "extraTime": null,
                 "playerName": "José María Giménez",
                 "teamName": "Deportivo",
+                "text": null
+              },
+              {
+                "id": "56443414_21",
+                "type": "OWN_GOAL",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": "Diego Villares",
+                "teamName": "Athletic",
                 "text": null
               }
             ]
