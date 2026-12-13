@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T18:23:58Z",
+  "lastUpdated": "2026-12-13T18:40:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,8 +87896,8 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "45'+5'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
           "details": {
@@ -88301,6 +88301,15 @@
                 "playerName": "Martín Satriano",
                 "teamName": "Getafe",
                 "text": null
+              },
+              {
+                "id": "56450485_20",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Jon Pacheco",
+                "teamName": "R. Sociedad",
+                "text": "Mamadou Sarr"
               }
             ]
           }
