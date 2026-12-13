@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T19:26:45Z",
+  "lastUpdated": "2026-12-13T19:27:52Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,7 +87896,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "90'+3'",
+          "clock": "90'+4'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88406,9 +88406,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 89,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Luka Sucic",
                 "teamName": "R. Sociedad",
-                "text": null
+                "text": "Mikel Oyarzabal"
               }
             ]
           }
