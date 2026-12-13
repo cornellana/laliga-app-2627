@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:12:41Z",
+  "lastUpdated": "2026-12-13T21:13:48Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88441,7 +88441,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "52'",
+          "clock": "53'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -88860,6 +88860,15 @@
                 "playerName": "Iñigo Arguibide",
                 "teamName": "Osasuna",
                 "text": "Valentin Rosier"
+              },
+              {
+                "id": "56460908_7",
+                "type": "GOAL",
+                "minute": 51,
+                "extraTime": null,
+                "playerName": "Bernardo Silva",
+                "teamName": "Real Madrid",
+                "text": null
               }
             ]
           }
@@ -92664,6 +92673,12 @@
     {
       "player": "Asier Osambela",
       "team": "Osasuna",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Bernardo Silva",
+      "team": "Real Madrid",
       "goals": 1,
       "penalties": null
     },
