@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T16:43:12Z",
+  "lastUpdated": "2026-12-13T16:44:18Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,7 +87373,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87801,6 +87801,15 @@
                 "playerName": "Robert Navarro",
                 "teamName": "Athletic",
                 "text": "Jesús Areso"
+              },
+              {
+                "id": "56441511_14",
+                "type": "SUBSTITUTION",
+                "minute": 67,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Deportivo",
+                "text": null
               }
             ]
           }
