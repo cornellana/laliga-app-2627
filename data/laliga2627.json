@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T15:19:31Z",
+  "lastUpdated": "2026-12-13T15:20:37Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,7 +87373,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "3'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87438,26 +87438,18 @@
                   "events": null
                 },
                 {
-                  "id": "297353",
-                  "jersey": 21,
-                  "name": "Mario Soriano Carreno",
+                  "id": "375390",
+                  "jersey": 11,
+                  "name": "David Mella",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "375390",
-                  "jersey": 11,
-                  "name": "David Mella",
+                  "id": "297353",
+                  "jersey": 21,
+                  "name": "Mario Soriano Carreno",
                   "position": "RM",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "122260",
-                  "jersey": 7,
-                  "name": "Pierre-Emerick Aubameyang",
-                  "position": "CF-L",
                   "isStarter": true,
                   "events": null
                 },
@@ -87465,6 +87457,14 @@
                   "id": "414299",
                   "jersey": 32,
                   "name": "Bil Nsongo",
+                  "position": "CF-L",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "122260",
+                  "jersey": 7,
+                  "name": "Pierre-Emerick Aubameyang",
                   "position": "CF-R",
                   "isStarter": true,
                   "events": null
