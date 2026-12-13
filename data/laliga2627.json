@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T17:57:38Z",
+  "lastUpdated": "2026-12-13T17:58:43Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,7 +87896,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "24'",
+          "clock": "25'",
           "statusText": "First Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88258,13 +88258,13 @@
                 "text": null
               },
               {
-                "id": "56447715_9",
+                "id": "56447715_10",
                 "type": "SUBSTITUTION",
                 "minute": 21,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Davinchi",
                 "teamName": "Getafe",
-                "text": null
+                "text": "Ramón Terrats because of an injury"
               }
             ]
           }
