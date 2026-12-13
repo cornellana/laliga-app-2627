@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T15:36:01Z",
+  "lastUpdated": "2026-12-13T15:37:07Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87371,9 +87371,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "19'",
+          "clock": "20'",
           "statusText": "First Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87756,7 +87756,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56434581_3",
+                "type": "GOAL",
+                "minute": 19,
+                "extraTime": null,
+                "playerName": "Bil Nsongo",
+                "teamName": "Deportivo",
+                "text": null
+              }
+            ]
           }
         },
         {
@@ -91205,6 +91215,12 @@
       "penalties": null
     },
     {
+      "player": "Bil Nsongo",
+      "team": "Deportivo",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Carlos Espí",
       "team": "Real Madrid",
       "goals": 3,
@@ -91375,12 +91391,6 @@
     {
       "player": "Ayoze Pérez",
       "team": "Villarreal",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Bil Nsongo",
-      "team": "Deportivo",
       "goals": 2,
       "penalties": null
     },
