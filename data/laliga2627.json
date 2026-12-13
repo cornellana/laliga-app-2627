@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:40:00Z",
+  "lastUpdated": "2026-12-13T21:41:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88441,7 +88441,7 @@
           "done": false,
           "result": "4-0",
           "state": "in",
-          "clock": "79'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -88921,6 +88921,33 @@
                 "minute": 77,
                 "extraTime": null,
                 "playerName": "Vinícius Júnior",
+                "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "56462651_14",
+                "type": "SUBSTITUTION",
+                "minute": 78,
+                "extraTime": null,
+                "playerName": "Brahim Díaz",
+                "teamName": "Real Madrid",
+                "text": "Kylian Mbappé"
+              },
+              {
+                "id": "56462652_15",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": "Carlos Espí",
+                "teamName": "Real Madrid",
+                "text": "Jude Bellingham"
+              },
+              {
+                "id": "56462717_16",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Real Madrid",
                 "text": null
               }
