@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:41:06Z",
+  "lastUpdated": "2026-12-13T21:42:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88946,6 +88946,15 @@
                 "id": "56462717_16",
                 "type": "SUBSTITUTION",
                 "minute": 79,
+                "extraTime": null,
+                "playerName": "Endrick",
+                "teamName": "Real Madrid",
+                "text": "Arda Güler"
+              },
+              {
+                "id": "56462741_17",
+                "type": "SUBSTITUTION",
+                "minute": 80,
                 "extraTime": null,
                 "playerName": null,
                 "teamName": "Real Madrid",
