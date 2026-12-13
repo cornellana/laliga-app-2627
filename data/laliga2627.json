@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:19:17Z",
+  "lastUpdated": "2026-12-13T21:20:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88441,7 +88441,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -88869,6 +88869,15 @@
                 "playerName": "Bernardo Silva",
                 "teamName": "Real Madrid",
                 "text": null
+              },
+              {
+                "id": "56461548_8",
+                "type": "SUBSTITUTION",
+                "minute": 58,
+                "extraTime": null,
+                "playerName": "Romain Del Castillo",
+                "teamName": "Osasuna",
+                "text": "Jon Moncayola"
               }
             ]
           }
