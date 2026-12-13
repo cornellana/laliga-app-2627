@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T15:22:48Z",
+  "lastUpdated": "2026-12-13T15:23:57Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,7 +87373,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "6'",
+          "clock": "7'",
           "statusText": "First Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87390,9 +87390,9 @@
                   "events": null
                 },
                 {
-                  "id": "188398",
-                  "jersey": 20,
-                  "name": "José María Giménez",
+                  "id": "259915",
+                  "jersey": 15,
+                  "name": "Miguel Loureiro",
                   "position": "CD",
                   "isStarter": true,
                   "events": null
@@ -87406,9 +87406,9 @@
                   "events": null
                 },
                 {
-                  "id": "259915",
-                  "jersey": 15,
-                  "name": "Miguel Loureiro",
+                  "id": "188398",
+                  "jersey": 20,
+                  "name": "José María Giménez",
                   "position": "CD-R",
                   "isStarter": true,
                   "events": null
