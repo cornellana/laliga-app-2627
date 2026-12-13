@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T18:07:31Z",
+  "lastUpdated": "2026-12-13T18:08:36Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,7 +87896,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "34'",
+          "clock": "35'",
           "statusText": "First Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88265,6 +88265,24 @@
                 "playerName": "Davinchi",
                 "teamName": "Getafe",
                 "text": "Ramón Terrats because of an injury"
+              },
+              {
+                "id": "56448559_11",
+                "type": "YELLOW_CARD",
+                "minute": 32,
+                "extraTime": null,
+                "playerName": "Mamadou Sarr",
+                "teamName": "R. Sociedad",
+                "text": null
+              },
+              {
+                "id": "56448560_12",
+                "type": "YELLOW_CARD",
+                "minute": 32,
+                "extraTime": null,
+                "playerName": "Carlos Soler",
+                "teamName": "R. Sociedad",
+                "text": null
               }
             ]
           }
