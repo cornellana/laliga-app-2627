@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T17:35:46Z",
+  "lastUpdated": "2026-12-13T17:36:51Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,7 +87896,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "2'",
+          "clock": "3'",
           "statusText": "First Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88091,7 +88091,7 @@
               ]
             },
             "awayLineup": {
-              "formation": "4-4-2",
+              "formation": "4-5-1",
               "players": [
                 {
                   "id": "196339",
@@ -88134,26 +88134,10 @@
                   "events": null
                 },
                 {
-                  "id": "357147",
-                  "jersey": 6,
-                  "name": "Mario Martín",
-                  "position": "CM-L",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
                   "id": "307186",
                   "jersey": 16,
                   "name": "Francho Serrano",
-                  "position": "CM-R",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "310259",
-                  "jersey": 20,
-                  "name": "Ivan Azón",
-                  "position": "LM",
+                  "position": "CM-L",
                   "isStarter": true,
                   "events": null
                 },
@@ -88161,7 +88145,15 @@
                   "id": "309838",
                   "jersey": 11,
                   "name": "Ramón Terrats",
-                  "position": "RM",
+                  "position": "CM-R",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "357147",
+                  "jersey": 6,
+                  "name": "Mario Martín",
+                  "position": "AM",
                   "isStarter": true,
                   "events": null
                 },
@@ -88169,7 +88161,15 @@
                   "id": "284854",
                   "jersey": 10,
                   "name": "Martín Satriano",
-                  "position": "CF-L",
+                  "position": "LM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "310259",
+                  "jersey": 20,
+                  "name": "Ivan Azón",
+                  "position": "RM",
                   "isStarter": true,
                   "events": null
                 },
@@ -88177,7 +88177,7 @@
                   "id": "218122",
                   "jersey": 19,
                   "name": "Enes Ünal",
-                  "position": "CF-R",
+                  "position": "F",
                   "isStarter": true,
                   "events": null
                 },
