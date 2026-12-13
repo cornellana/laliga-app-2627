@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T15:20:37Z",
+  "lastUpdated": "2026-12-13T15:21:42Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,13 +87373,13 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "4'",
+          "clock": "5'",
           "statusText": "First Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
           "details": {
             "homeLineup": {
-              "formation": "4-4-2",
+              "formation": "5-3-2",
               "players": [
                 {
                   "id": "300926",
@@ -87390,18 +87390,10 @@
                   "events": null
                 },
                 {
-                  "id": "259915",
-                  "jersey": 15,
-                  "name": "Miguel Loureiro",
-                  "position": "CD-L",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
                   "id": "188398",
                   "jersey": 20,
                   "name": "José María Giménez",
-                  "position": "CD-R",
+                  "position": "CD",
                   "isStarter": true,
                   "events": null
                 },
@@ -87409,6 +87401,22 @@
                   "id": "275924",
                   "jersey": 12,
                   "name": "Giacomo Quagliata",
+                  "position": "CD-L",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "259915",
+                  "jersey": 15,
+                  "name": "Miguel Loureiro",
+                  "position": "CD-R",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "375390",
+                  "jersey": 11,
+                  "name": "David Mella",
                   "position": "LB",
                   "isStarter": true,
                   "events": null
@@ -87422,6 +87430,14 @@
                   "events": null
                 },
                 {
+                  "id": "356639",
+                  "jersey": 16,
+                  "name": "Lorenzo Amatucci",
+                  "position": "CM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
                   "id": "345489",
                   "jersey": 6,
                   "name": "Marc Casadó",
@@ -87430,26 +87446,10 @@
                   "events": null
                 },
                 {
-                  "id": "356639",
-                  "jersey": 16,
-                  "name": "Lorenzo Amatucci",
-                  "position": "CM-R",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "375390",
-                  "jersey": 11,
-                  "name": "David Mella",
-                  "position": "LM",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
                   "id": "297353",
                   "jersey": 21,
                   "name": "Mario Soriano Carreno",
-                  "position": "RM",
+                  "position": "CM-R",
                   "isStarter": true,
                   "events": null
                 },
