@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:49:52Z",
+  "lastUpdated": "2026-12-13T21:50:59Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88441,7 +88441,7 @@
           "done": false,
           "result": "5-0",
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -88977,6 +88977,15 @@
                 "playerName": "Ferland Mendy",
                 "teamName": "Real Madrid",
                 "text": "Álvaro Carreras"
+              },
+              {
+                "id": "56463050_20",
+                "type": "GOAL",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": "Carlos Espí",
+                "teamName": "Real Madrid",
+                "text": null
               }
             ]
           }
@@ -92335,6 +92344,12 @@
       "penalties": 3
     },
     {
+      "player": "Carlos Espí",
+      "team": "Real Madrid",
+      "goals": 4,
+      "penalties": null
+    },
+    {
       "player": "Isco",
       "team": "Betis",
       "goals": 4,
@@ -92403,12 +92418,6 @@
     {
       "player": "Bil Nsongo",
       "team": "Deportivo",
-      "goals": 3,
-      "penalties": null
-    },
-    {
-      "player": "Carlos Espí",
-      "team": "Real Madrid",
       "goals": 3,
       "penalties": null
     },
