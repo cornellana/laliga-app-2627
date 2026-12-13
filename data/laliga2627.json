@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T16:38:48Z",
+  "lastUpdated": "2026-12-13T16:39:54Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,7 +87373,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "63'",
+          "clock": "64'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87772,6 +87772,33 @@
                 "minute": 56,
                 "extraTime": null,
                 "playerName": "Aitor Paredes",
+                "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56441199_11",
+                "type": "SUBSTITUTION",
+                "minute": 63,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56441200_12",
+                "type": "SUBSTITUTION",
+                "minute": 63,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56441202_13",
+                "type": "SUBSTITUTION",
+                "minute": 63,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Athletic",
                 "text": null
               }
