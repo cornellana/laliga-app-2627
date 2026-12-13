@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:42:11Z",
+  "lastUpdated": "2026-12-13T21:43:17Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88441,7 +88441,7 @@
           "done": false,
           "result": "4-0",
           "state": "in",
-          "clock": "81'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -88955,6 +88955,15 @@
                 "id": "56462741_17",
                 "type": "SUBSTITUTION",
                 "minute": 80,
+                "extraTime": null,
+                "playerName": "Thiago Pitarch",
+                "teamName": "Real Madrid",
+                "text": "Bernardo Silva"
+              },
+              {
+                "id": "56462787_18",
+                "type": "SUBSTITUTION",
+                "minute": 82,
                 "extraTime": null,
                 "playerName": null,
                 "teamName": "Real Madrid",
