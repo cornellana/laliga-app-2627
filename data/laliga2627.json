@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T14:47:35Z",
+  "lastUpdated": "2026-12-13T14:48:41Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86805,7 +86805,7 @@
           "done": false,
           "result": "2-2",
           "state": "in",
-          "clock": "85'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -87332,6 +87332,15 @@
                 "playerName": "Pablo Maffeo",
                 "teamName": "Valencia",
                 "text": "Luis Rioja"
+              },
+              {
+                "id": "56428219_21",
+                "type": "SUBSTITUTION",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": "Dani Raba",
+                "teamName": "Valencia",
+                "text": "Arnaut Danjuma"
               }
             ]
           }
