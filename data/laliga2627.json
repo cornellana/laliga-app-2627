@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T20:29:19Z",
+  "lastUpdated": "2026-12-13T20:30:25Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88441,7 +88441,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "27'",
+          "clock": "28'",
           "statusText": "First Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -88841,6 +88841,15 @@
                 "extraTime": null,
                 "playerName": "Kylian Mbappé",
                 "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "56457891_3",
+                "type": "YELLOW_CARD",
+                "minute": 27,
+                "extraTime": null,
+                "playerName": "Valentin Rosier",
+                "teamName": "Osasuna",
                 "text": null
               }
             ]
