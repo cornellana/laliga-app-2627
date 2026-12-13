@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T13:53:25Z",
+  "lastUpdated": "2026-12-13T14:02:55Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87043,25 +87043,25 @@
                   "events": null
                 },
                 {
-                  "id": "248681",
-                  "jersey": 23,
-                  "name": "Filip Ugrinic",
+                  "id": "212185",
+                  "jersey": 2,
+                  "name": "Guido Rodríguez",
                   "position": "CM-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "212185",
-                  "jersey": 2,
-                  "name": "Guido Rodríguez",
+                  "id": "248681",
+                  "jersey": 23,
+                  "name": "Filip Ugrinic",
                   "position": "CM-R",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "231618",
-                  "jersey": 7,
-                  "name": "Arnaut Danjuma",
+                  "id": "16340",
+                  "jersey": 8,
+                  "name": "Javier Guerra",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
@@ -87083,9 +87083,9 @@
                   "events": null
                 },
                 {
-                  "id": "16340",
-                  "jersey": 8,
-                  "name": "Javier Guerra",
+                  "id": "231618",
+                  "jersey": 7,
+                  "name": "Arnaut Danjuma",
                   "position": "RCF",
                   "isStarter": true,
                   "events": null
