@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T18:57:12Z",
+  "lastUpdated": "2026-12-13T18:58:18Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,7 +87896,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "63'",
+          "clock": "64'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88334,7 +88334,7 @@
                 "type": "PENALTY",
                 "minute": 63,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Mikel Oyarzabal",
                 "teamName": "R. Sociedad",
                 "text": null
               }
@@ -91735,6 +91735,12 @@
       "penalties": null
     },
     {
+      "player": "Mikel Oyarzabal",
+      "team": "R. Sociedad",
+      "goals": 4,
+      "penalties": 1
+    },
+    {
       "player": "Orri Óskarsson",
       "team": "R. Sociedad",
       "goals": 4,
@@ -91833,12 +91839,6 @@
     {
       "player": "Martín Satriano",
       "team": "Getafe",
-      "goals": 3,
-      "penalties": null
-    },
-    {
-      "player": "Mikel Oyarzabal",
-      "team": "R. Sociedad",
       "goals": 3,
       "penalties": null
     },
