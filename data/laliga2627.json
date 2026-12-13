@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T16:39:54Z",
+  "lastUpdated": "2026-12-13T16:41:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,7 +87373,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "64'",
+          "clock": "65'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87776,31 +87776,31 @@
                 "text": null
               },
               {
-                "id": "56441199_11",
+                "id": "56441200_11",
                 "type": "SUBSTITUTION",
                 "minute": 63,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Alejandro Rego",
                 "teamName": "Athletic",
-                "text": null
+                "text": "Beñat Prados"
               },
               {
-                "id": "56441200_12",
+                "id": "56441199_12",
                 "type": "SUBSTITUTION",
                 "minute": 63,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Peio Canales",
                 "teamName": "Athletic",
-                "text": null
+                "text": "Aitor Paredes"
               },
               {
                 "id": "56441202_13",
                 "type": "SUBSTITUTION",
                 "minute": 63,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Robert Navarro",
                 "teamName": "Athletic",
-                "text": null
+                "text": "Jesús Areso"
               }
             ]
           }
