@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T13:51:16Z",
+  "lastUpdated": "2026-12-13T13:53:25Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87000,7 +87000,7 @@
               ]
             },
             "awayLineup": {
-              "formation": "4-4-2",
+              "formation": "4-4-1-1",
               "players": [
                 {
                   "id": "165334",
@@ -87078,7 +87078,7 @@
                   "id": "211770",
                   "jersey": 6,
                   "name": "Umar Sadiq",
-                  "position": "CF-L",
+                  "position": "F",
                   "isStarter": true,
                   "events": null
                 },
@@ -87086,7 +87086,7 @@
                   "id": "16340",
                   "jersey": 8,
                   "name": "Javier Guerra",
-                  "position": "CF-R",
+                  "position": "RCF",
                   "isStarter": true,
                   "events": null
                 },
