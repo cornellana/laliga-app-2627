@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T19:08:07Z",
+  "lastUpdated": "2026-12-13T19:09:13Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,7 +87896,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "74'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88355,6 +88355,24 @@
                 "playerName": "Pablo Marín",
                 "teamName": "R. Sociedad",
                 "text": "Jon Gorrotxategi"
+              },
+              {
+                "id": "56451943_27",
+                "type": "SUBSTITUTION",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": "Alberto Risco",
+                "teamName": "Getafe",
+                "text": "Martín Satriano"
+              },
+              {
+                "id": "56451944_28",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Abdel Abqar",
+                "teamName": "Getafe",
+                "text": "Mario Martín"
               }
             ]
           }
