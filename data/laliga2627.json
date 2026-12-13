@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T16:44:18Z",
+  "lastUpdated": "2026-12-13T16:45:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,7 +87373,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87807,9 +87807,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 67,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Luismi Cruz",
                 "teamName": "Deportivo",
-                "text": null
+                "text": "Marc Casadó"
               }
             ]
           }
