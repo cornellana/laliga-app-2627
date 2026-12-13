@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T20:49:04Z",
+  "lastUpdated": "2026-12-13T21:06:02Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88851,6 +88851,15 @@
                 "playerName": "Valentin Rosier",
                 "teamName": "Osasuna",
                 "text": null
+              },
+              {
+                "id": "56460394_5",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Iñigo Arguibide",
+                "teamName": "Osasuna",
+                "text": "Valentin Rosier"
               }
             ]
           }
