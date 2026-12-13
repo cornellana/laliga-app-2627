@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T19:13:34Z",
+  "lastUpdated": "2026-12-13T19:14:40Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,7 +87896,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "79'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88373,6 +88373,15 @@
                 "playerName": "Abdel Abqar",
                 "teamName": "Getafe",
                 "text": "Mario Martín"
+              },
+              {
+                "id": "56452428_29",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Getafe",
+                "text": null
               }
             ]
           }
