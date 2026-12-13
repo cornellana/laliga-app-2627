@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T13:45:49Z",
+  "lastUpdated": "2026-12-13T13:46:55Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86805,7 +86805,7 @@
           "done": false,
           "result": "2-2",
           "state": "in",
-          "clock": "44'",
+          "clock": "45'",
           "statusText": "First Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -87232,6 +87232,15 @@
                 "extraTime": null,
                 "playerName": "Pablo Barrios",
                 "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "56419595_8",
+                "type": "GOAL",
+                "minute": 44,
+                "extraTime": null,
+                "playerName": "Arnaut Danjuma",
+                "teamName": "Valencia",
                 "text": null
               }
             ]
@@ -90693,6 +90702,12 @@
       "penalties": null
     },
     {
+      "player": "Arnaut Danjuma",
+      "team": "Valencia",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Carlos Espí",
       "team": "Real Madrid",
       "goals": 3,
@@ -90851,12 +90866,6 @@
     {
       "player": "Antonio Rüdiger",
       "team": "Real Madrid",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Arnaut Danjuma",
-      "team": "Valencia",
       "goals": 2,
       "penalties": null
     },
