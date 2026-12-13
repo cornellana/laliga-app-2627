@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T16:48:41Z",
+  "lastUpdated": "2026-12-13T16:49:46Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,7 +87373,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "73'",
+          "clock": "74'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87810,6 +87810,15 @@
                 "playerName": "Luismi Cruz",
                 "teamName": "Deportivo",
                 "text": "Marc Casadó"
+              },
+              {
+                "id": "56442019_15",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Yeremay Hernández",
+                "teamName": "Deportivo",
+                "text": "Bil Nsongo because of an injury"
               }
             ]
           }
