@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T14:02:55Z",
+  "lastUpdated": "2026-12-13T14:09:16Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86805,8 +86805,8 @@
           "done": false,
           "result": "2-2",
           "state": "in",
-          "clock": "45'+4'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
           "details": {
@@ -86862,17 +86862,17 @@
                   "events": null
                 },
                 {
-                  "id": "290802",
-                  "jersey": 5,
-                  "name": "Johnny Cardoso",
+                  "id": "336634",
+                  "jersey": 8,
+                  "name": "Pablo Barrios",
                   "position": "CM-R",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "336634",
-                  "jersey": 8,
-                  "name": "Pablo Barrios",
+                  "id": "290802",
+                  "jersey": 5,
+                  "name": "Johnny Cardoso",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
