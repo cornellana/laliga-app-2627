@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T18:56:07Z",
+  "lastUpdated": "2026-12-13T18:57:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87894,9 +87894,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "2-0",
           "state": "in",
-          "clock": "62'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88317,6 +88317,24 @@
                 "minute": 53,
                 "extraTime": null,
                 "playerName": "Jon Gorrotxategi",
+                "teamName": "R. Sociedad",
+                "text": null
+              },
+              {
+                "id": "56451390_23",
+                "type": "YELLOW_CARD",
+                "minute": 62,
+                "extraTime": null,
+                "playerName": "Zaid Romero",
+                "teamName": "Getafe",
+                "text": null
+              },
+              {
+                "id": "56451391_24",
+                "type": "PENALTY",
+                "minute": 63,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "R. Sociedad",
                 "text": null
               }
