@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:38:55Z",
+  "lastUpdated": "2026-12-13T21:40:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88441,7 +88441,7 @@
           "done": false,
           "result": "4-0",
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -88914,6 +88914,15 @@
                 "playerName": "Rockson Yeboah",
                 "teamName": "Osasuna",
                 "text": "Enzo Boyomo"
+              },
+              {
+                "id": "56462620_13",
+                "type": "GOAL",
+                "minute": 77,
+                "extraTime": null,
+                "playerName": "Vinícius Júnior",
+                "teamName": "Real Madrid",
+                "text": null
               }
             ]
           }
@@ -92458,6 +92467,12 @@
       "penalties": null
     },
     {
+      "player": "Vinícius Júnior",
+      "team": "Real Madrid",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Yan Diomande",
       "team": "Real Madrid",
       "goals": 3,
@@ -92628,12 +92643,6 @@
     {
       "player": "Troy Parrott",
       "team": "Betis",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Vinícius Júnior",
-      "team": "Real Madrid",
       "goals": 2,
       "penalties": null
     },
