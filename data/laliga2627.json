@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T19:23:27Z",
+  "lastUpdated": "2026-12-13T19:24:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,7 +87896,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88382,6 +88382,24 @@
                 "playerName": "Borja Mayoral",
                 "teamName": "Getafe",
                 "text": "Iván Azón"
+              },
+              {
+                "id": "56453054_36",
+                "type": "RED_CARD",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Davinchi",
+                "teamName": "Getafe",
+                "text": null
+              },
+              {
+                "id": "56453060_37",
+                "type": "SUBSTITUTION",
+                "minute": 89,
+                "extraTime": null,
+                "playerName": "Beñat Turrientes",
+                "teamName": "R. Sociedad",
+                "text": "Carlos Soler"
               }
             ]
           }
