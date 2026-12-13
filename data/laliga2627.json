@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T16:54:08Z",
+  "lastUpdated": "2026-12-13T16:55:14Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,7 +87373,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87828,6 +87828,15 @@
                 "playerName": "Yeremay Hernández",
                 "teamName": "Deportivo",
                 "text": "Bil Nsongo because of an injury"
+              },
+              {
+                "id": "56442658_17",
+                "type": "SUBSTITUTION",
+                "minute": 77,
+                "extraTime": null,
+                "playerName": "Maroan Sannadi",
+                "teamName": "Athletic",
+                "text": "Iñaki Williams"
               }
             ]
           }
