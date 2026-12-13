@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T14:49:46Z",
+  "lastUpdated": "2026-12-13T14:50:52Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86805,7 +86805,7 @@
           "done": false,
           "result": "2-2",
           "state": "in",
-          "clock": "87'",
+          "clock": "88'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -87341,6 +87341,15 @@
                 "playerName": "Dani Raba",
                 "teamName": "Valencia",
                 "text": "Arnaut Danjuma"
+              },
+              {
+                "id": "56428541_22",
+                "type": "RED_CARD",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": "Hugo Duro",
+                "teamName": "Valencia",
+                "text": null
               }
             ]
           }
