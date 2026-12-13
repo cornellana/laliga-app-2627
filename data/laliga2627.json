@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T17:44:31Z",
+  "lastUpdated": "2026-12-13T17:45:37Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,8 +87896,8 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "10'",
-          "statusText": "In Progress",
+          "clock": "12'",
+          "statusText": "First Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
           "details": {
@@ -88091,7 +88091,7 @@
               ]
             },
             "awayLineup": {
-              "formation": "4-5-1",
+              "formation": "4-4-1-1",
               "players": [
                 {
                   "id": "196339",
@@ -88150,14 +88150,6 @@
                   "events": null
                 },
                 {
-                  "id": "357147",
-                  "jersey": 6,
-                  "name": "Mario Martín",
-                  "position": "AM",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
                   "id": "284854",
                   "jersey": 10,
                   "name": "Martín Satriano",
@@ -88178,6 +88170,14 @@
                   "jersey": 19,
                   "name": "Enes Ünal",
                   "position": "F",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "357147",
+                  "jersey": 6,
+                  "name": "Mario Martín",
+                  "position": "RCF",
                   "isStarter": true,
                   "events": null
                 },
