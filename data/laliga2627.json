@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T19:24:33Z",
+  "lastUpdated": "2026-12-13T19:25:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,7 +87896,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "90'",
+          "clock": "90'+2'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88400,6 +88400,15 @@
                 "playerName": "Beñat Turrientes",
                 "teamName": "R. Sociedad",
                 "text": "Carlos Soler"
+              },
+              {
+                "id": "56453213_38",
+                "type": "SUBSTITUTION",
+                "minute": 89,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "R. Sociedad",
+                "text": null
               }
             ]
           }
