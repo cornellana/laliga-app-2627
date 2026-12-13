@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T16:33:21Z",
+  "lastUpdated": "2026-12-13T16:34:27Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,7 +87373,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "57'",
+          "clock": "59'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87764,6 +87764,15 @@
                 "extraTime": null,
                 "playerName": "Bil Nsongo",
                 "teamName": "Deportivo",
+                "text": null
+              },
+              {
+                "id": "56440494_10",
+                "type": "YELLOW_CARD",
+                "minute": 56,
+                "extraTime": null,
+                "playerName": "Aitor Paredes",
+                "teamName": "Athletic",
                 "text": null
               }
             ]
