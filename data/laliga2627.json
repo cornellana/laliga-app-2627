@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T19:14:40Z",
+  "lastUpdated": "2026-12-13T19:15:46Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,7 +87896,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "81'",
+          "clock": "82'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88379,9 +88379,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 80,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Borja Mayoral",
                 "teamName": "Getafe",
-                "text": null
+                "text": "Iván Azón"
               }
             ]
           }
