@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T14:38:49Z",
+  "lastUpdated": "2026-12-13T14:39:55Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86805,7 +86805,7 @@
           "done": false,
           "result": "2-2",
           "state": "in",
-          "clock": "76'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -87305,6 +87305,33 @@
                 "playerName": "Hugo Duro",
                 "teamName": "Valencia",
                 "text": "Umar Sadiq"
+              },
+              {
+                "id": "56426474_18",
+                "type": "SUBSTITUTION",
+                "minute": 75,
+                "extraTime": null,
+                "playerName": "Aaron Mayol",
+                "teamName": "Valencia",
+                "text": "Filip Ugrinic"
+              },
+              {
+                "id": "56426475_19",
+                "type": "SUBSTITUTION",
+                "minute": 75,
+                "extraTime": null,
+                "playerName": "Morten Hjulmand",
+                "teamName": "Atlético",
+                "text": "Pablo Barrios"
+              },
+              {
+                "id": "56426476_20",
+                "type": "SUBSTITUTION",
+                "minute": 75,
+                "extraTime": null,
+                "playerName": "Pablo Maffeo",
+                "teamName": "Valencia",
+                "text": "Luis Rioja"
               }
             ]
           }
