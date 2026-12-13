@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T18:59:23Z",
+  "lastUpdated": "2026-12-13T19:00:29Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,7 +87896,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "65'",
+          "clock": "66'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88343,9 +88343,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 64,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Yangel Herrera",
                 "teamName": "R. Sociedad",
-                "text": null
+                "text": "Job Ochieng"
+              },
+              {
+                "id": "56451422_26",
+                "type": "SUBSTITUTION",
+                "minute": 64,
+                "extraTime": null,
+                "playerName": "Pablo Marín",
+                "teamName": "R. Sociedad",
+                "text": "Jon Gorrotxategi"
               }
             ]
           }
