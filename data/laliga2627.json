@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T14:19:07Z",
+  "lastUpdated": "2026-12-13T14:20:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86805,7 +86805,7 @@
           "done": false,
           "result": "2-2",
           "state": "in",
-          "clock": "56'",
+          "clock": "57'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -87266,18 +87266,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 55,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Robin Le Normand",
                 "teamName": "Atlético",
-                "text": null
+                "text": "Cristian Romero"
               },
               {
                 "id": "56423410_14",
                 "type": "SUBSTITUTION",
                 "minute": 55,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Marc Pubill",
                 "teamName": "Atlético",
-                "text": null
+                "text": "Giuliano Simeone"
               }
             ]
           }
