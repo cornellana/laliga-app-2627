@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:45:28Z",
+  "lastUpdated": "2026-12-13T21:46:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88441,7 +88441,7 @@
           "done": false,
           "result": "4-0",
           "state": "in",
-          "clock": "85'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -88965,9 +88965,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 82,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Jonathan Dubasin",
                 "teamName": "Osasuna",
-                "text": null
+                "text": "Raúl Moro"
               },
               {
                 "id": "56462787_19",
