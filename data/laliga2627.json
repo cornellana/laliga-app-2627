@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:33:28Z",
+  "lastUpdated": "2026-12-13T21:34:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88441,7 +88441,7 @@
           "done": false,
           "result": "3-0",
           "state": "in",
-          "clock": "73'",
+          "clock": "74'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -88885,6 +88885,15 @@
                 "minute": 69,
                 "extraTime": null,
                 "playerName": "Arda Güler",
+                "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "56462388_10",
+                "type": "YELLOW_CARD",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Álvaro Carreras",
                 "teamName": "Real Madrid",
                 "text": null
               }
