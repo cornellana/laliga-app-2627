@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T13:36:58Z",
+  "lastUpdated": "2026-12-13T13:38:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86805,7 +86805,7 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "35'",
+          "clock": "36'",
           "statusText": "First Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -87221,7 +87221,7 @@
                 "type": "GOAL",
                 "minute": 34,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Alejandro Grimaldo",
                 "teamName": "Atlético",
                 "text": null
               }
@@ -90510,6 +90510,12 @@
       "penalties": null
     },
     {
+      "player": "Alejandro Grimaldo",
+      "team": "Atlético",
+      "goals": 8,
+      "penalties": 5
+    },
+    {
       "player": "Roberto Fernández",
       "team": "Espanyol",
       "goals": 8,
@@ -90520,12 +90526,6 @@
       "team": "Málaga",
       "goals": 7,
       "penalties": null
-    },
-    {
-      "player": "Alejandro Grimaldo",
-      "team": "Atlético",
-      "goals": 7,
-      "penalties": 5
     },
     {
       "player": "Lucas Boyé",
