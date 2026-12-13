@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:34:34Z",
+  "lastUpdated": "2026-12-13T21:35:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88441,7 +88441,7 @@
           "done": false,
           "result": "3-0",
           "state": "in",
-          "clock": "74'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -88896,6 +88896,24 @@
                 "playerName": "Álvaro Carreras",
                 "teamName": "Real Madrid",
                 "text": null
+              },
+              {
+                "id": "56462410_11",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Raúl García",
+                "teamName": "Osasuna",
+                "text": "Ante Budimir"
+              },
+              {
+                "id": "56462411_12",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Rockson Yeboah",
+                "teamName": "Osasuna",
+                "text": "Enzo Boyomo"
               }
             ]
           }
