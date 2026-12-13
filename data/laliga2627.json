@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T20:23:52Z",
+  "lastUpdated": "2026-12-13T20:24:57Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88441,7 +88441,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "22'",
+          "clock": "23'",
           "statusText": "First Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -88824,7 +88824,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56457405_1",
+                "type": "YELLOW_CARD",
+                "minute": 20,
+                "extraTime": null,
+                "playerName": "Raúl Moro",
+                "teamName": "Osasuna",
+                "text": null
+              }
+            ]
           }
         }
       ]
