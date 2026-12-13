@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T16:50:51Z",
+  "lastUpdated": "2026-12-13T16:51:57Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,7 +87373,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87812,7 +87812,16 @@
                 "text": "Marc Casadó"
               },
               {
-                "id": "56442019_15",
+                "id": "56442197_15",
+                "type": "SUBSTITUTION",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Deportivo",
+                "text": null
+              },
+              {
+                "id": "56442019_16",
                 "type": "SUBSTITUTION",
                 "minute": 73,
                 "extraTime": null,
