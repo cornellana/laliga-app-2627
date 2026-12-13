@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T20:24:57Z",
+  "lastUpdated": "2026-12-13T20:26:02Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88439,9 +88439,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "23'",
+          "clock": "24'",
           "statusText": "First Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -88832,6 +88832,15 @@
                 "extraTime": null,
                 "playerName": "Raúl Moro",
                 "teamName": "Osasuna",
+                "text": null
+              },
+              {
+                "id": "56457508_2",
+                "type": "PENALTY",
+                "minute": 23,
+                "extraTime": null,
+                "playerName": "Kylian Mbappé",
+                "teamName": "Real Madrid",
                 "text": null
               }
             ]
@@ -92043,8 +92052,8 @@
     {
       "player": "Kylian Mbappé",
       "team": "Real Madrid",
-      "goals": 14,
-      "penalties": 3
+      "goals": 15,
+      "penalties": 4
     },
     {
       "player": "Yassir Zabiri",
