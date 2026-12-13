@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T16:51:57Z",
+  "lastUpdated": "2026-12-13T16:53:02Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,7 +87373,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "76'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87816,9 +87816,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 72,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Diego Villares",
                 "teamName": "Deportivo",
-                "text": null
+                "text": "Mario Soriano"
               },
               {
                 "id": "56442019_16",
