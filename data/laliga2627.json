@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T18:22:52Z",
+  "lastUpdated": "2026-12-13T18:23:58Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,8 +87896,8 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "45'+4'",
-          "statusText": "First Half",
+          "clock": "45'+5'",
+          "statusText": "Halftime",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
           "details": {
@@ -88291,6 +88291,15 @@
                 "extraTime": null,
                 "playerName": "Carlos Soler",
                 "teamName": "R. Sociedad",
+                "text": null
+              },
+              {
+                "id": "56449885_18",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": 4,
+                "playerName": "Martín Satriano",
+                "teamName": "Getafe",
                 "text": null
               }
             ]
