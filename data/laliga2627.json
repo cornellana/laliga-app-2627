@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T14:18:01Z",
+  "lastUpdated": "2026-12-13T14:19:07Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86805,7 +86805,7 @@
           "done": false,
           "result": "2-2",
           "state": "in",
-          "clock": "55'",
+          "clock": "56'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -87260,6 +87260,24 @@
                 "playerName": "Arnau Ortiz",
                 "teamName": "Atlético",
                 "text": "Marcos Llorente"
+              },
+              {
+                "id": "56423409_13",
+                "type": "SUBSTITUTION",
+                "minute": 55,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "56423410_14",
+                "type": "SUBSTITUTION",
+                "minute": 55,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Atlético",
+                "text": null
               }
             ]
           }
