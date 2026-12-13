@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T19:22:21Z",
+  "lastUpdated": "2026-12-13T19:23:27Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87896,7 +87896,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "88'",
+          "clock": "89'",
           "statusText": "Second Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -88382,15 +88382,6 @@
                 "playerName": "Borja Mayoral",
                 "teamName": "Getafe",
                 "text": "Iván Azón"
-              },
-              {
-                "id": "56452952_30",
-                "type": "YELLOW_CARD",
-                "minute": 86,
-                "extraTime": null,
-                "playerName": "Davinchi",
-                "teamName": "Getafe",
-                "text": null
               }
             ]
           }
