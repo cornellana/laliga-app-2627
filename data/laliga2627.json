@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:50:59Z",
+  "lastUpdated": "2026-12-13T21:52:04Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88441,7 +88441,7 @@
           "done": false,
           "result": "5-0",
           "state": "in",
-          "clock": "90'",
+          "clock": "90'+1'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
