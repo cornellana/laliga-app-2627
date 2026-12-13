@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T13:35:52Z",
+  "lastUpdated": "2026-12-13T13:36:58Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86803,9 +86803,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "2-1",
           "state": "in",
-          "clock": "34'",
+          "clock": "35'",
           "statusText": "First Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -87205,6 +87205,24 @@
                 "extraTime": null,
                 "playerName": "Umar Sadiq",
                 "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56418897_5",
+                "type": "YELLOW_CARD",
+                "minute": 33,
+                "extraTime": null,
+                "playerName": "Guido Rodríguez",
+                "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56418988_6",
+                "type": "GOAL",
+                "minute": 34,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Atlético",
                 "text": null
               }
             ]
