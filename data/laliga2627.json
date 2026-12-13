@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T13:44:43Z",
+  "lastUpdated": "2026-12-13T13:45:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86803,9 +86803,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "2-1",
+          "result": "2-2",
           "state": "in",
-          "clock": "43'",
+          "clock": "44'",
           "statusText": "First Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -87222,6 +87222,15 @@
                 "minute": 34,
                 "extraTime": null,
                 "playerName": "Alejandro Grimaldo",
+                "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "56419558_7",
+                "type": "YELLOW_CARD",
+                "minute": 42,
+                "extraTime": null,
+                "playerName": "Pablo Barrios",
                 "teamName": "Atlético",
                 "text": null
               }
