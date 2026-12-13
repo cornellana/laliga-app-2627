@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T14:53:05Z",
+  "lastUpdated": "2026-12-13T14:54:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -86805,7 +86805,7 @@
           "done": false,
           "result": "2-2",
           "state": "in",
-          "clock": "90'",
+          "clock": "90'+2'",
           "statusText": "Second Half",
           "stadium": "Riyadh Air Metropolitano",
           "venueCity": "Madrid",
@@ -87349,6 +87349,15 @@
                 "extraTime": null,
                 "playerName": "Hugo Duro",
                 "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56428718_23",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 1,
+                "playerName": "Jonathan David",
+                "teamName": "Atlético",
                 "text": null
               }
             ]
