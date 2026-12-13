@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T17:02:51Z",
+  "lastUpdated": "2026-12-13T17:03:56Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,7 +87373,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "87'",
+          "clock": "88'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87854,6 +87854,15 @@
                 "extraTime": null,
                 "playerName": "Diego Villares",
                 "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56443588_22",
+                "type": "YELLOW_CARD",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": "Luismi Cruz",
+                "teamName": "Deportivo",
                 "text": null
               }
             ]
