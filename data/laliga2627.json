@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T21:30:12Z",
+  "lastUpdated": "2026-12-13T21:31:17Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -88439,9 +88439,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "2-0",
+          "result": "3-0",
           "state": "in",
-          "clock": "69'",
+          "clock": "71'",
           "statusText": "Second Half",
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
@@ -88878,6 +88878,15 @@
                 "playerName": "Romain Del Castillo",
                 "teamName": "Osasuna",
                 "text": "Jon Moncayola"
+              },
+              {
+                "id": "56462138_9",
+                "type": "GOAL",
+                "minute": 69,
+                "extraTime": null,
+                "playerName": "Arda Güler",
+                "teamName": "Real Madrid",
+                "text": null
               }
             ]
           }
@@ -92188,6 +92197,12 @@
       "penalties": null
     },
     {
+      "player": "Arda Güler",
+      "team": "Real Madrid",
+      "goals": 5,
+      "penalties": null
+    },
+    {
       "player": "Gabriel Jesus",
       "team": "FC Barcelona",
       "goals": 5,
@@ -92228,12 +92243,6 @@
       "team": "Alavés",
       "goals": 5,
       "penalties": 3
-    },
-    {
-      "player": "Arda Güler",
-      "team": "Real Madrid",
-      "goals": 4,
-      "penalties": null
     },
     {
       "player": "Isco",
