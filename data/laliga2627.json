@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T17:05:02Z",
+  "lastUpdated": "2026-12-13T17:06:08Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -87373,7 +87373,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -87864,6 +87864,24 @@
                 "playerName": "Luismi Cruz",
                 "teamName": "Deportivo",
                 "text": null
+              },
+              {
+                "id": "56443762_23",
+                "type": "SUBSTITUTION",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Adama Traoré",
+                "teamName": "Deportivo",
+                "text": "David Mella"
+              },
+              {
+                "id": "56443763_24",
+                "type": "SUBSTITUTION",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Riki Rodríguez",
+                "teamName": "Deportivo",
+                "text": "Lorenzo Amatucci"
               }
             ]
           }
