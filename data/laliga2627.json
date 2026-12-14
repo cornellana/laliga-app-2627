@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:56:35Z",
+  "lastUpdated": "2026-12-14T21:57:41Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,7 +89006,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "90'+7'",
+          "clock": "90'+8'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89535,7 +89535,7 @@
                 "text": null
               },
               {
-                "id": "56474730_25",
+                "id": "56474803_25",
                 "type": "MISSED_PENALTY",
                 "minute": 90,
                 "extraTime": 5,
