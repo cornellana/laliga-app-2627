@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:44:31Z",
+  "lastUpdated": "2026-12-14T21:45:37Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,7 +89006,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "85'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89467,17 +89467,26 @@
                 "type": "SUBSTITUTION",
                 "minute": 83,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Tyrhys Dolan",
                 "teamName": "Espanyol",
-                "text": null
+                "text": "Bryan Zaragoza"
               },
               {
                 "id": "56474319_16",
                 "type": "SUBSTITUTION",
                 "minute": 83,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Leandro Cabrera",
                 "teamName": "Espanyol",
+                "text": "Javi Hernández"
+              },
+              {
+                "id": "56474341_17",
+                "type": "GOAL",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": "Ilaix Moriba",
+                "teamName": "Celta",
                 "text": null
               }
             ]
@@ -93115,6 +93124,12 @@
       "penalties": null
     },
     {
+      "player": "Ilaix Moriba",
+      "team": "Celta",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Julián Alvarez",
       "team": "Atlético",
       "goals": 2,
@@ -93471,12 +93486,6 @@
     {
       "player": "Iker Luque",
       "team": "Racing",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Ilaix Moriba",
-      "team": "Celta",
       "goals": 1,
       "penalties": null
     },
