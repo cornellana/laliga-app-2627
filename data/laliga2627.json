@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:52:12Z",
+  "lastUpdated": "2026-12-14T21:53:18Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,7 +89006,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89515,6 +89515,15 @@
                 "playerName": "Javi Puado",
                 "teamName": "Espanyol",
                 "text": "Roger Hinojo"
+              },
+              {
+                "id": "56474679_23",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 3,
+                "playerName": "Aleix Febas",
+                "teamName": "Celta",
+                "text": null
               }
             ]
           }
