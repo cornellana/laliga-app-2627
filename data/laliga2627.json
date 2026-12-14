@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:43:25Z",
+  "lastUpdated": "2026-12-14T21:44:31Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89004,9 +89004,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "1-1",
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89461,6 +89461,24 @@
                 "playerName": "Ilaix Moriba",
                 "teamName": "Celta",
                 "text": "Marcos Alonso"
+              },
+              {
+                "id": "56474318_15",
+                "type": "SUBSTITUTION",
+                "minute": 83,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Espanyol",
+                "text": null
+              },
+              {
+                "id": "56474319_16",
+                "type": "SUBSTITUTION",
+                "minute": 83,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Espanyol",
+                "text": null
               }
             ]
           }
