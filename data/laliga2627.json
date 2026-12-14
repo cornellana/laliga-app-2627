@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:15:58Z",
+  "lastUpdated": "2026-12-14T21:17:04Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,13 +89006,13 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "56'",
+          "clock": "57'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
           "details": {
             "homeLineup": {
-              "formation": "4-4-2",
+              "formation": "3-4-2-1",
               "players": [
                 {
                   "id": "307419",
@@ -89023,34 +89023,26 @@
                   "events": null
                 },
                 {
-                  "id": "346210",
-                  "jersey": 3,
-                  "name": "Quilindschy Hartman",
+                  "id": "277314",
+                  "jersey": 16,
+                  "name": "Vanja Drkusic",
+                  "position": "CD",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "367946",
+                  "jersey": 28,
+                  "name": "Javi Hernandez",
                   "position": "CD-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "277314",
-                  "jersey": 16,
-                  "name": "Vanja Drkusic",
+                  "id": "346210",
+                  "jersey": 3,
+                  "name": "Quilindschy Hartman",
                   "position": "CD-R",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "401377",
-                  "jersey": 21,
-                  "name": "Roger Hinojo",
-                  "position": "LB",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "323737",
-                  "jersey": 5,
-                  "name": "Clemens Riedel",
-                  "position": "RB",
                   "isStarter": true,
                   "events": null
                 },
@@ -89063,25 +89055,25 @@
                   "events": null
                 },
                 {
-                  "id": "367946",
-                  "jersey": 28,
-                  "name": "Javi Hernandez",
+                  "id": "3111255",
+                  "jersey": 36,
+                  "name": "Alejandro Santiago",
                   "position": "CM-R",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "311571",
-                  "jersey": 15,
-                  "name": "Bryan Zaragoza",
+                  "id": "401377",
+                  "jersey": 21,
+                  "name": "Roger Hinojo",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "3111255",
-                  "jersey": 36,
-                  "name": "Alejandro Santiago",
+                  "id": "323737",
+                  "jersey": 5,
+                  "name": "Clemens Riedel",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
@@ -89090,6 +89082,14 @@
                   "id": "354621",
                   "jersey": 18,
                   "name": "Marcos Fernández",
+                  "position": "F",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "311571",
+                  "jersey": 15,
+                  "name": "Bryan Zaragoza",
                   "position": "CF-L",
                   "isStarter": true,
                   "events": null
