@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:33:34Z",
+  "lastUpdated": "2026-12-14T21:34:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,7 +89006,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "74'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89436,22 +89436,22 @@
                 "text": "Javi Galán"
               },
               {
-                "id": "56473559_12",
-                "type": "SUBSTITUTION",
-                "minute": 70,
-                "extraTime": null,
-                "playerName": "Pol Lozano",
-                "teamName": "Espanyol",
-                "text": "Alejandro Santiago"
-              },
-              {
-                "id": "56473614_13",
+                "id": "56473614_12",
                 "type": "SUBSTITUTION",
                 "minute": 70,
                 "extraTime": null,
                 "playerName": "Jofre Carreras",
                 "teamName": "Espanyol",
                 "text": "Marcos Fernández"
+              },
+              {
+                "id": "56473559_13",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": "Pol Lozano",
+                "teamName": "Espanyol",
+                "text": "Alejandro Santiago"
               }
             ]
           }
