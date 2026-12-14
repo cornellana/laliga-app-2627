@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:21:27Z",
+  "lastUpdated": "2026-12-14T21:22:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,7 +89006,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "62'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89415,6 +89415,24 @@
                 "extraTime": null,
                 "playerName": "Javi Hernández",
                 "teamName": "Espanyol",
+                "text": null
+              },
+              {
+                "id": "56473096_10",
+                "type": "SUBSTITUTION",
+                "minute": 62,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Celta",
+                "text": null
+              },
+              {
+                "id": "56473097_11",
+                "type": "SUBSTITUTION",
+                "minute": 62,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Celta",
                 "text": null
               }
             ]
