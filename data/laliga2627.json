@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T20:19:01Z",
+  "lastUpdated": "2026-12-14T20:20:07Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89004,9 +89004,9 @@
           "jornada": 16,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "16'",
+          "clock": "17'",
           "statusText": "First Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89389,7 +89389,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56470320_1",
+                "type": "GOAL",
+                "minute": 16,
+                "extraTime": null,
+                "playerName": "Javi Hernández",
+                "teamName": "Espanyol",
+                "text": null
+              }
+            ]
           }
         }
       ]
@@ -93404,6 +93414,12 @@
     {
       "player": "Iñigo Ruiz de Galarreta",
       "team": "Athletic",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Javi Hernández",
+      "team": "Espanyol",
       "goals": 1,
       "penalties": null
     },
