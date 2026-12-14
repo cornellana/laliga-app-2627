@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:13:44Z",
+  "lastUpdated": "2026-12-14T21:14:51Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,7 +89006,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "54'",
+          "clock": "55'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89023,9 +89023,9 @@
                   "events": null
                 },
                 {
-                  "id": "323737",
-                  "jersey": 5,
-                  "name": "Clemens Riedel",
+                  "id": "346210",
+                  "jersey": 3,
+                  "name": "Quilindschy Hartman",
                   "position": "CD-L",
                   "isStarter": true,
                   "events": null
@@ -89039,34 +89039,18 @@
                   "events": null
                 },
                 {
-                  "id": "311571",
-                  "jersey": 15,
-                  "name": "Bryan Zaragoza",
+                  "id": "401377",
+                  "jersey": 21,
+                  "name": "Roger Hinojo",
                   "position": "LB",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "3111255",
-                  "jersey": 36,
-                  "name": "Alejandro Santiago",
+                  "id": "323737",
+                  "jersey": 5,
+                  "name": "Clemens Riedel",
                   "position": "RB",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "401377",
-                  "jersey": 21,
-                  "name": "Roger Hinojo",
-                  "position": "CM-L",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "346210",
-                  "jersey": 3,
-                  "name": "Quilindschy Hartman",
-                  "position": "CM-R",
                   "isStarter": true,
                   "events": null
                 },
@@ -89074,7 +89058,7 @@
                   "id": "255272",
                   "jersey": 8,
                   "name": "Edu Expósito",
-                  "position": "LM",
+                  "position": "CM-L",
                   "isStarter": true,
                   "events": null
                 },
@@ -89082,6 +89066,22 @@
                   "id": "367946",
                   "jersey": 28,
                   "name": "Javi Hernandez",
+                  "position": "CM-R",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "311571",
+                  "jersey": 15,
+                  "name": "Bryan Zaragoza",
+                  "position": "LM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "3111255",
+                  "jersey": 36,
+                  "name": "Alejandro Santiago",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
