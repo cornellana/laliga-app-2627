@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:58:47Z",
+  "lastUpdated": "2026-12-14T21:59:52Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89003,11 +89003,11 @@
           "away": "Celta",
           "jornada": 16,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "1-1",
-          "state": "in",
-          "clock": "90'+9'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
           "details": {
@@ -89517,7 +89517,16 @@
                 "text": "Roger Hinojo"
               },
               {
-                "id": "56474679_23",
+                "id": "56474893_22",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 2,
+                "playerName": "Ferran Jutglà",
+                "teamName": "Celta",
+                "text": null
+              },
+              {
+                "id": "56474679_24",
                 "type": "YELLOW_CARD",
                 "minute": 90,
                 "extraTime": 3,
@@ -89526,21 +89535,12 @@
                 "text": null
               },
               {
-                "id": "56474729_24",
+                "id": "56474729_25",
                 "type": "RED_CARD",
                 "minute": 90,
                 "extraTime": 4,
                 "playerName": "Second yellow card to Aleix Febas",
                 "teamName": "Celta",
-                "text": null
-              },
-              {
-                "id": "56474803_25",
-                "type": "MISSED_PENALTY",
-                "minute": 90,
-                "extraTime": 5,
-                "playerName": "Javi Puado",
-                "teamName": "Espanyol",
                 "text": null
               }
             ]
