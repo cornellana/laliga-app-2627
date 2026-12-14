@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:48:54Z",
+  "lastUpdated": "2026-12-14T21:50:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,7 +89006,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89487,6 +89487,33 @@
                 "extraTime": null,
                 "playerName": "Ilaix Moriba",
                 "teamName": "Celta",
+                "text": null
+              },
+              {
+                "id": "56474562_18",
+                "type": "SUBSTITUTION",
+                "minute": 89,
+                "extraTime": null,
+                "playerName": "Couhaib Driouech",
+                "teamName": "Celta",
+                "text": "Hugo Álvarez"
+              },
+              {
+                "id": "56474590_19",
+                "type": "SUBSTITUTION",
+                "minute": 89,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Celta",
+                "text": null
+              },
+              {
+                "id": "56474591_20",
+                "type": "SUBSTITUTION",
+                "minute": 89,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Espanyol",
                 "text": null
               }
             ]
