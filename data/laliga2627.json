@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:54:24Z",
+  "lastUpdated": "2026-12-14T21:55:30Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,7 +89006,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "90'+4'",
+          "clock": "90'+6'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89523,6 +89523,24 @@
                 "extraTime": 3,
                 "playerName": "Aleix Febas",
                 "teamName": "Celta",
+                "text": null
+              },
+              {
+                "id": "56474729_24",
+                "type": "RED_CARD",
+                "minute": 90,
+                "extraTime": 4,
+                "playerName": "Aleix Febas",
+                "teamName": "Celta",
+                "text": null
+              },
+              {
+                "id": "56474730_25",
+                "type": "MISSED_PENALTY",
+                "minute": 90,
+                "extraTime": 5,
+                "playerName": null,
+                "teamName": "Espanyol",
                 "text": null
               }
             ]
