@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:09:17Z",
+  "lastUpdated": "2026-12-14T21:10:24Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,7 +89006,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "50'",
+          "clock": "51'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89413,7 +89413,7 @@
                 "type": "YELLOW_CARD",
                 "minute": 48,
                 "extraTime": null,
-                "playerName": "Javi Hernandez",
+                "playerName": "Javi Hernández",
                 "teamName": "Espanyol",
                 "text": null
               }
