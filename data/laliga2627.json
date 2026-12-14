@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:18:09Z",
+  "lastUpdated": "2026-12-14T21:19:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89031,17 +89031,17 @@
                   "events": null
                 },
                 {
-                  "id": "367946",
-                  "jersey": 28,
-                  "name": "Javi Hernandez",
+                  "id": "346210",
+                  "jersey": 3,
+                  "name": "Quilindschy Hartman",
                   "position": "CD-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "346210",
-                  "jersey": 3,
-                  "name": "Quilindschy Hartman",
+                  "id": "323737",
+                  "jersey": 5,
+                  "name": "Clemens Riedel",
                   "position": "CD-R",
                   "isStarter": true,
                   "events": null
@@ -89055,9 +89055,9 @@
                   "events": null
                 },
                 {
-                  "id": "3111255",
-                  "jersey": 36,
-                  "name": "Alejandro Santiago",
+                  "id": "367946",
+                  "jersey": 28,
+                  "name": "Javi Hernandez",
                   "position": "CM-R",
                   "isStarter": true,
                   "events": null
@@ -89071,17 +89071,17 @@
                   "events": null
                 },
                 {
-                  "id": "323737",
-                  "jersey": 5,
-                  "name": "Clemens Riedel",
+                  "id": "3111255",
+                  "jersey": 36,
+                  "name": "Alejandro Santiago",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "354621",
-                  "jersey": 18,
-                  "name": "Marcos Fernández",
+                  "id": "318773",
+                  "jersey": 9,
+                  "name": "Roberto Fernández",
                   "position": "F",
                   "isStarter": true,
                   "events": null
@@ -89095,9 +89095,9 @@
                   "events": null
                 },
                 {
-                  "id": "318773",
-                  "jersey": 9,
-                  "name": "Roberto Fernández",
+                  "id": "354621",
+                  "jersey": 18,
+                  "name": "Marcos Fernández",
                   "position": "CF-R",
                   "isStarter": true,
                   "events": null
