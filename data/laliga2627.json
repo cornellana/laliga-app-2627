@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:31:23Z",
+  "lastUpdated": "2026-12-14T21:32:29Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,7 +89006,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "72'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89449,9 +89449,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 70,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Jofre Carreras",
                 "teamName": "Espanyol",
-                "text": null
+                "text": "Marcos Fernández"
               }
             ]
           }
