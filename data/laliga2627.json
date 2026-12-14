@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:50:00Z",
+  "lastUpdated": "2026-12-14T21:51:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,7 +89006,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "90'",
+          "clock": "90'+1'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89503,18 +89503,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 89,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Hugo González",
                 "teamName": "Celta",
-                "text": null
+                "text": "Pablo Durán"
               },
               {
                 "id": "56474591_20",
                 "type": "SUBSTITUTION",
                 "minute": 89,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Javi Puado",
                 "teamName": "Espanyol",
-                "text": null
+                "text": "Roger Hinojo"
               }
             ]
           }
