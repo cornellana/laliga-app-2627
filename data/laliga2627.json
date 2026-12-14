@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:29:12Z",
+  "lastUpdated": "2026-12-14T21:30:17Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89434,6 +89434,15 @@
                 "playerName": "Williot Swedberg",
                 "teamName": "Celta",
                 "text": "Javi Galán"
+              },
+              {
+                "id": "56473559_12",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": "Pol Lozano",
+                "teamName": "Espanyol",
+                "text": "Alejandro Santiago"
               }
             ]
           }
