@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T20:46:40Z",
+  "lastUpdated": "2026-12-14T20:47:46Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,8 +89006,8 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "44'",
-          "statusText": "In Progress",
+          "clock": "45'",
+          "statusText": "First Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
           "details": {
@@ -89236,17 +89236,17 @@
                   "events": null
                 },
                 {
-                  "id": "240235",
-                  "jersey": 14,
-                  "name": "Aleix Febas",
+                  "id": "414293",
+                  "jersey": 30,
+                  "name": "Hugo Burcio",
                   "position": "CM-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "414293",
-                  "jersey": 30,
-                  "name": "Hugo Burcio",
+                  "id": "240235",
+                  "jersey": 14,
+                  "name": "Aleix Febas",
                   "position": "CM-R",
                   "isStarter": true,
                   "events": null
