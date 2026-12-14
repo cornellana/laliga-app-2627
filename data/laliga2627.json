@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:30:17Z",
+  "lastUpdated": "2026-12-14T21:31:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89006,7 +89006,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "70'",
+          "clock": "72'",
           "statusText": "Second Half",
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
@@ -89443,6 +89443,15 @@
                 "playerName": "Pol Lozano",
                 "teamName": "Espanyol",
                 "text": "Alejandro Santiago"
+              },
+              {
+                "id": "56473614_13",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Espanyol",
+                "text": null
               }
             ]
           }
