@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T21:59:52Z",
+  "lastUpdated": "2026-12-16T11:18:36Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89905,73 +89905,9 @@
       ]
     },
     {
-      "date": "2027-01-10",
+      "date": "2027-01-08",
       "jornada": 19,
       "games": [
-        {
-          "id": "401882746",
-          "time": "21:00",
-          "home": "Alavés",
-          "away": "R. Sociedad",
-          "jornada": 19,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Mendizorrotza",
-          "venueCity": "Vitoria-Gasteiz",
-          "details": null
-        },
-        {
-          "id": "401882745",
-          "time": "21:00",
-          "home": "Athletic",
-          "away": "Villarreal",
-          "jornada": 19,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "San Mamés",
-          "venueCity": "Bilbao",
-          "details": null
-        },
-        {
-          "id": "401882744",
-          "time": "21:00",
-          "home": "Atlético",
-          "away": "Racing",
-          "jornada": 19,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Riyadh Air Metropolitano",
-          "venueCity": "Madrid",
-          "details": null
-        },
-        {
-          "id": "401882743",
-          "time": "21:00",
-          "home": "Deportivo",
-          "away": "Rayo",
-          "jornada": 19,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Riazor",
-          "venueCity": "La Coruña",
-          "details": null
-        },
         {
           "id": "401882742",
           "time": "21:00",
@@ -89987,12 +89923,18 @@
           "stadium": "Estadio Martínez Valero",
           "venueCity": "Elche",
           "details": null
-        },
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "jornada": 19,
+      "games": [
         {
-          "id": "401882741",
-          "time": "21:00",
-          "home": "Espanyol",
-          "away": "Betis",
+          "id": "401882744",
+          "time": "14:00",
+          "home": "Atlético",
+          "away": "Racing",
           "jornada": 19,
           "tv": null,
           "done": false,
@@ -90000,15 +89942,15 @@
           "state": "pre",
           "clock": null,
           "statusText": null,
-          "stadium": "RCDE Stadium",
-          "venueCity": "Barcelona",
+          "stadium": "Riyadh Air Metropolitano",
+          "venueCity": "Madrid",
           "details": null
         },
         {
-          "id": "401882740",
-          "time": "21:00",
-          "home": "Osasuna",
-          "away": "FC Barcelona",
+          "id": "401882743",
+          "time": "16:15",
+          "home": "Deportivo",
+          "away": "Rayo",
           "jornada": 19,
           "tv": null,
           "done": false,
@@ -90016,8 +89958,24 @@
           "state": "pre",
           "clock": null,
           "statusText": null,
-          "stadium": "El Sadar",
-          "venueCity": "Pamplona",
+          "stadium": "Riazor",
+          "venueCity": "La Coruña",
+          "details": null
+        },
+        {
+          "id": "401882737",
+          "time": "18:30",
+          "home": "Valencia",
+          "away": "Málaga",
+          "jornada": 19,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "Mestalla Stadium",
+          "venueCity": "Manises",
           "details": null
         },
         {
@@ -90035,7 +89993,83 @@
           "stadium": "Santiago Bernabéu",
           "venueCity": "Madrid",
           "details": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "jornada": 19,
+      "games": [
+        {
+          "id": "401882746",
+          "time": "14:00",
+          "home": "Alavés",
+          "away": "R. Sociedad",
+          "jornada": 19,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "Mendizorrotza",
+          "venueCity": "Vitoria-Gasteiz",
+          "details": null
         },
+        {
+          "id": "401882741",
+          "time": "16:15",
+          "home": "Espanyol",
+          "away": "Betis",
+          "jornada": 19,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "RCDE Stadium",
+          "venueCity": "Barcelona",
+          "details": null
+        },
+        {
+          "id": "401882745",
+          "time": "18:30",
+          "home": "Athletic",
+          "away": "Villarreal",
+          "jornada": 19,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "San Mamés",
+          "venueCity": "Bilbao",
+          "details": null
+        },
+        {
+          "id": "401882740",
+          "time": "21:00",
+          "home": "Osasuna",
+          "away": "FC Barcelona",
+          "jornada": 19,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "El Sadar",
+          "venueCity": "Pamplona",
+          "details": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "jornada": 19,
+      "games": [
         {
           "id": "401882738",
           "time": "21:00",
@@ -90050,22 +90084,6 @@
           "statusText": null,
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
-          "details": null
-        },
-        {
-          "id": "401882737",
-          "time": "21:00",
-          "home": "Valencia",
-          "away": "Málaga",
-          "jornada": 19,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Mestalla Stadium",
-          "venueCity": "Manises",
           "details": null
         }
       ]
