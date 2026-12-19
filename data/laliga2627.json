@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:17:47Z",
+  "lastUpdated": "2026-12-19T18:18:53Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90671,9 +90671,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "1-3",
+          "result": "2-3",
           "state": "in",
-          "clock": "45'+2'",
+          "clock": "45'+3'",
           "statusText": "First Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -91102,6 +91102,24 @@
                 "extraTime": null,
                 "playerName": "Georges Mikautadze",
                 "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "56612218_8",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Aimar Oroz",
+                "teamName": "Osasuna",
+                "text": null
+              },
+              {
+                "id": "56612238_9",
+                "type": "GOAL",
+                "minute": 45,
+                "extraTime": 2,
+                "playerName": "Jon Moncayola",
+                "teamName": "Osasuna",
                 "text": null
               }
             ]
@@ -95263,6 +95281,12 @@
     {
       "player": "Jon Martín",
       "team": "R. Sociedad",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Jon Moncayola",
+      "team": "Osasuna",
       "goals": 1,
       "penalties": null
     },
