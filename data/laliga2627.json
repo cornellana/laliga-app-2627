@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T19:03:36Z",
+  "lastUpdated": "2026-12-19T19:04:42Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90673,7 +90673,7 @@
           "done": false,
           "result": "1-3",
           "state": "in",
-          "clock": "69'",
+          "clock": "71'",
           "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -91179,10 +91179,28 @@
               {
                 "id": "56615384_20",
                 "type": "SUBSTITUTION",
-                "minute": 68,
+                "minute": 67,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Carlos Maciá",
                 "teamName": "Villarreal",
+                "text": "Santi Comesaña"
+              },
+              {
+                "id": "56615389_21",
+                "type": "YELLOW_CARD",
+                "minute": 69,
+                "extraTime": null,
+                "playerName": "Alex Freeman",
+                "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "56615390_22",
+                "type": "YELLOW_CARD",
+                "minute": 69,
+                "extraTime": null,
+                "playerName": "Diego Rico",
+                "teamName": "Osasuna",
                 "text": null
               }
             ]
