@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T19:27:52Z",
+  "lastUpdated": "2026-12-19T19:28:59Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90670,11 +90670,11 @@
           "away": "Villarreal",
           "jornada": 17,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "1-3",
-          "state": "in",
-          "clock": "90'+4'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
           "details": {
