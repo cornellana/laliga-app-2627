@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T13:50:02Z",
+  "lastUpdated": "2026-12-19T14:04:56Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89611,10 +89611,18 @@
                   "events": null
                 },
                 {
+                  "id": "277307",
+                  "jersey": 24,
+                  "name": "Youssouf Fofana",
+                  "position": "AM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
                   "id": "254320",
                   "jersey": 18,
                   "name": "Jon Guridi",
-                  "position": "AM",
+                  "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
@@ -89622,14 +89630,6 @@
                   "id": "282289",
                   "jersey": 6,
                   "name": "Lucien Agoumé",
-                  "position": "LM",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "277307",
-                  "jersey": 24,
-                  "name": "Youssouf Fofana",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
