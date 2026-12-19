@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:26:59Z",
+  "lastUpdated": "2026-12-19T14:28:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,7 +89562,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "66'",
+          "clock": "67'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -90000,6 +90000,15 @@
                 "extraTime": null,
                 "playerName": "Iñigo Vicente",
                 "teamName": "Racing",
+                "text": null
+              },
+              {
+                "id": "56584303_15",
+                "type": "SUBSTITUTION",
+                "minute": 66,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Sevilla",
                 "text": null
               }
             ]
