@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T16:44:32Z",
+  "lastUpdated": "2026-12-19T16:45:38Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90114,7 +90114,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -90584,9 +90584,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 64,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Pepelu",
                 "teamName": "Valencia",
-                "text": null
+                "text": "Copete"
               }
             ]
           }
