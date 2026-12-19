@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T16:04:14Z",
+  "lastUpdated": "2026-12-19T16:05:21Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90114,7 +90114,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "45'+1'",
+          "clock": "45'+2'",
           "statusText": "First Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -90522,6 +90522,15 @@
                 "minute": 37,
                 "extraTime": null,
                 "playerName": "Umar Sadiq",
+                "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56598702_4",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Luis Rioja",
                 "teamName": "Valencia",
                 "text": null
               }
