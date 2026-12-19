@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T17:04:20Z",
+  "lastUpdated": "2026-12-19T17:05:26Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90114,7 +90114,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "88'",
+          "clock": "89'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -90596,6 +90596,69 @@
                 "playerName": "Arnau Martínez",
                 "teamName": "Valencia",
                 "text": null
+              },
+              {
+                "id": "56606468_20",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Urko González de Zárate",
+                "teamName": "Espanyol",
+                "text": "Bryan Zaragoza"
+              },
+              {
+                "id": "56606715_21",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Alejandro Santiago",
+                "teamName": "Espanyol",
+                "text": "Edu Expósito because of an injury"
+              },
+              {
+                "id": "56607146_22",
+                "type": "SUBSTITUTION",
+                "minute": 75,
+                "extraTime": null,
+                "playerName": "Harvey Elliott",
+                "teamName": "Valencia",
+                "text": "José Gayà"
+              },
+              {
+                "id": "56607147_23",
+                "type": "SUBSTITUTION",
+                "minute": 75,
+                "extraTime": null,
+                "playerName": "Jesús Vázquez",
+                "teamName": "Valencia",
+                "text": "Guido Rodríguez"
+              },
+              {
+                "id": "56607534_24",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Marcos Fernández",
+                "teamName": "Espanyol",
+                "text": "Roberto Fernández"
+              },
+              {
+                "id": "56607535_25",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Pere Milla",
+                "teamName": "Espanyol",
+                "text": "Javi Hernández"
+              },
+              {
+                "id": "56607787_26",
+                "type": "SUBSTITUTION",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": "Leandro Cabrera",
+                "teamName": "Espanyol",
+                "text": "Vanja Drkusic"
               }
             ]
           }
