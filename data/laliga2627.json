@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T20:42:29Z",
+  "lastUpdated": "2026-12-19T20:43:36Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91261,7 +91261,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "38'",
+          "clock": "39'",
           "statusText": "First Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -91652,15 +91652,6 @@
                 "minute": 5,
                 "extraTime": null,
                 "playerName": "Raphinha",
-                "teamName": "FC Barcelona",
-                "text": null
-              },
-              {
-                "id": "56619753_8",
-                "type": "YELLOW_CARD",
-                "minute": 37,
-                "extraTime": null,
-                "playerName": "Gerard Martín",
                 "teamName": "FC Barcelona",
                 "text": null
               }
