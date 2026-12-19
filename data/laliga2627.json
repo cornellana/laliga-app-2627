@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T17:40:00Z",
+  "lastUpdated": "2026-12-19T17:41:07Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90673,7 +90673,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "9'",
+          "clock": "10'",
           "statusText": "First Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -91048,6 +91048,15 @@
                 "extraTime": null,
                 "playerName": "Aimar Oroz",
                 "teamName": "Osasuna",
+                "text": null
+              },
+              {
+                "id": "56609504_2",
+                "type": "GOAL",
+                "minute": 8,
+                "extraTime": null,
+                "playerName": "Carlos Romero",
+                "teamName": "Villarreal",
                 "text": null
               }
             ]
@@ -94547,6 +94556,12 @@
       "penalties": null
     },
     {
+      "player": "Carlos Romero",
+      "team": "Villarreal",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Cucho Hernández",
       "team": "Betis",
       "goals": 3,
@@ -94723,12 +94738,6 @@
     {
       "player": "Carlos Dotor",
       "team": "Málaga",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Carlos Romero",
-      "team": "Villarreal",
       "goals": 2,
       "penalties": null
     },
