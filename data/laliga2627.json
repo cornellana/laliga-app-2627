@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T21:40:14Z",
+  "lastUpdated": "2026-12-19T21:41:21Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91261,7 +91261,7 @@
           "done": false,
           "result": "3-0",
           "state": "in",
-          "clock": "73'",
+          "clock": "74'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -91715,6 +91715,33 @@
                 "minute": 67,
                 "extraTime": null,
                 "playerName": "Jon Martín",
+                "teamName": "R. Sociedad",
+                "text": null
+              },
+              {
+                "id": "56622533_26",
+                "type": "SUBSTITUTION",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "56622534_27",
+                "type": "SUBSTITUTION",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "56622535_28",
+                "type": "SUBSTITUTION",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "R. Sociedad",
                 "text": null
               }
