@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:41:26Z",
+  "lastUpdated": "2026-12-19T14:42:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,7 +89562,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -90046,6 +90046,15 @@
                 "playerName": "Matteo Prati",
                 "teamName": "Racing",
                 "text": "Iñigo Vicente"
+              },
+              {
+                "id": "56585834_20",
+                "type": "YELLOW_CARD",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Isaac Romero",
+                "teamName": "Sevilla",
+                "text": null
               }
             ]
           }
