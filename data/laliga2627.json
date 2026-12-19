@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:21:26Z",
+  "lastUpdated": "2026-12-19T14:22:32Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,7 +89562,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "60'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -89989,9 +89989,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 58,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Asier Villalibre",
                 "teamName": "Racing",
-                "text": null
+                "text": "Sergio Canales"
               }
             ]
           }
