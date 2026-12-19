@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T13:42:18Z",
+  "lastUpdated": "2026-12-19T13:43:24Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,7 +89562,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "41'",
+          "clock": "42'",
           "statusText": "First Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -89946,6 +89946,15 @@
                 "extraTime": null,
                 "playerName": "Rubén Vargas",
                 "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "56578515_7",
+                "type": "YELLOW_CARD",
+                "minute": 40,
+                "extraTime": null,
+                "playerName": "Facu González",
+                "teamName": "Racing",
                 "text": null
               }
             ]
