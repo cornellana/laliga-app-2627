@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:22:32Z",
+  "lastUpdated": "2026-12-19T14:23:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,7 +89562,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -89992,6 +89992,15 @@
                 "playerName": "Asier Villalibre",
                 "teamName": "Racing",
                 "text": "Sergio Canales"
+              },
+              {
+                "id": "56583857_14",
+                "type": "YELLOW_CARD",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "Iñigo Vicente",
+                "teamName": "Racing",
+                "text": null
               }
             ]
           }
