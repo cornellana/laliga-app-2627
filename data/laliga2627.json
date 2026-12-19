@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T15:38:05Z",
+  "lastUpdated": "2026-12-19T15:39:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90114,7 +90114,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "20'",
+          "clock": "21'",
           "statusText": "First Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -90309,7 +90309,7 @@
               ]
             },
             "awayLineup": {
-              "formation": "3-4-3",
+              "formation": "3-4-2-1",
               "players": [
                 {
                   "id": "307419",
@@ -90368,9 +90368,9 @@
                   "events": null
                 },
                 {
-                  "id": "367946",
-                  "jersey": 28,
-                  "name": "Javi Hernandez",
+                  "id": "310682",
+                  "jersey": 23,
+                  "name": "Omar El Hilali",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
@@ -90392,9 +90392,9 @@
                   "events": null
                 },
                 {
-                  "id": "310682",
-                  "jersey": 23,
-                  "name": "Omar El Hilali",
+                  "id": "367946",
+                  "jersey": 28,
+                  "name": "Javi Hernandez",
                   "position": "CF-R",
                   "isStarter": true,
                   "events": null
