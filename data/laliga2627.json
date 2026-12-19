@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T19:17:55Z",
+  "lastUpdated": "2026-12-19T19:19:01Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90673,7 +90673,7 @@
           "done": false,
           "result": "1-3",
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -91222,22 +91222,22 @@
                 "text": "Rubén García"
               },
               {
-                "id": "56616281_25",
+                "id": "56616282_25",
                 "type": "SUBSTITUTION",
                 "minute": 83,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Iñigo Arguibide",
                 "teamName": "Osasuna",
-                "text": null
+                "text": "Jon Moncayola"
               },
               {
-                "id": "56616282_26",
+                "id": "56616281_26",
                 "type": "SUBSTITUTION",
                 "minute": 83,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Raúl García",
                 "teamName": "Osasuna",
-                "text": null
+                "text": "Ante Budimir"
               }
             ]
           }
