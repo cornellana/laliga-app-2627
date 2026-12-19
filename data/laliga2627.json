@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T16:07:34Z",
+  "lastUpdated": "2026-12-19T16:23:35Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90114,8 +90114,8 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "45'+4'",
-          "statusText": "Halftime",
+          "clock": "47'",
+          "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
           "details": {
