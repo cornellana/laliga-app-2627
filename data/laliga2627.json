@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:20:20Z",
+  "lastUpdated": "2026-12-19T14:21:26Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,7 +89562,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -89981,6 +89981,15 @@
                 "minute": 47,
                 "extraTime": null,
                 "playerName": "Pedro Felipe",
+                "teamName": "Racing",
+                "text": null
+              },
+              {
+                "id": "56583405_13",
+                "type": "SUBSTITUTION",
+                "minute": 58,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Racing",
                 "text": null
               }
