@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:21:05Z",
+  "lastUpdated": "2026-12-19T18:22:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90673,7 +90673,7 @@
           "done": false,
           "result": "1-3",
           "state": "in",
-          "clock": "45'+5'",
+          "clock": "45'+6'",
           "statusText": "First Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -91110,6 +91110,15 @@
                 "minute": 45,
                 "extraTime": null,
                 "playerName": "Aimar Oroz",
+                "teamName": "Osasuna",
+                "text": null
+              },
+              {
+                "id": "56612431_11",
+                "type": "RED_CARD",
+                "minute": 45,
+                "extraTime": 5,
+                "playerName": "Enzo Boyomo",
                 "teamName": "Osasuna",
                 "text": null
               }
