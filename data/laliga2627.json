@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:08:12Z",
+  "lastUpdated": "2026-12-19T14:09:18Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,7 +89562,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "47'",
+          "clock": "48'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -89974,6 +89974,15 @@
                 "playerName": "Aarón Martín",
                 "teamName": "Racing",
                 "text": "Facu González"
+              },
+              {
+                "id": "56581560_12",
+                "type": "YELLOW_CARD",
+                "minute": 47,
+                "extraTime": null,
+                "playerName": "Pedro Felipe",
+                "teamName": "Racing",
+                "text": null
               }
             ]
           }
