@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T16:45:38Z",
+  "lastUpdated": "2026-12-19T16:46:45Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90114,7 +90114,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "69'",
+          "clock": "70'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -90587,6 +90587,15 @@
                 "playerName": "Pepelu",
                 "teamName": "Valencia",
                 "text": "Copete"
+              },
+              {
+                "id": "56605499_19",
+                "type": "YELLOW_CARD",
+                "minute": 66,
+                "extraTime": null,
+                "playerName": "Arnau Martínez",
+                "teamName": "Valencia",
+                "text": null
               }
             ]
           }
