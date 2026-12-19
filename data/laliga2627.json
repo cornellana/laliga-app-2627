@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T17:51:08Z",
+  "lastUpdated": "2026-12-19T17:52:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90673,7 +90673,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "20'",
+          "clock": "21'",
           "statusText": "First Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -91066,6 +91066,15 @@
                 "extraTime": null,
                 "playerName": "Ante Budimir",
                 "teamName": "Osasuna",
+                "text": null
+              },
+              {
+                "id": "56610288_4",
+                "type": "YELLOW_CARD",
+                "minute": 20,
+                "extraTime": null,
+                "playerName": "Santi Comesaña",
+                "teamName": "Villarreal",
                 "text": null
               }
             ]
