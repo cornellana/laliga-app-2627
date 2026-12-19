@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:38:07Z",
+  "lastUpdated": "2026-12-19T14:39:13Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,7 +89562,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "77'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -90043,9 +90043,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 75,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Matteo Prati",
                 "teamName": "Racing",
-                "text": null
+                "text": "Iñigo Vicente"
               }
             ]
           }
