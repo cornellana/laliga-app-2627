@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T13:40:04Z",
+  "lastUpdated": "2026-12-19T13:41:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,7 +89562,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "39'",
+          "clock": "40'",
           "statusText": "First Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -89808,17 +89808,17 @@
                   "events": null
                 },
                 {
-                  "id": "330545",
-                  "jersey": 23,
-                  "name": "Iván Martín",
+                  "id": "286604",
+                  "jersey": 8,
+                  "name": "André Almeida",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "286604",
-                  "jersey": 8,
-                  "name": "André Almeida",
+                  "id": "330545",
+                  "jersey": 23,
+                  "name": "Iván Martín",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
