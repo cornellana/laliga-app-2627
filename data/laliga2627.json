@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:52:32Z",
+  "lastUpdated": "2026-12-19T18:53:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90673,7 +90673,7 @@
           "done": false,
           "result": "1-3",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -91154,18 +91154,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 58,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Gerard Moreno",
                 "teamName": "Villarreal",
-                "text": null
+                "text": "Nicolas Pepe"
               },
               {
                 "id": "56614474_18",
                 "type": "SUBSTITUTION",
                 "minute": 58,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Ayoze Pérez",
                 "teamName": "Villarreal",
-                "text": null
+                "text": "Carlos Romero"
               }
             ]
           }
