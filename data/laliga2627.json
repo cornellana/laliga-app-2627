@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T21:26:01Z",
+  "lastUpdated": "2026-12-19T21:27:07Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91261,7 +91261,7 @@
           "done": false,
           "result": "3-0",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -91694,7 +91694,7 @@
               {
                 "id": "56621773_19",
                 "type": "SUBSTITUTION",
-                "minute": 57,
+                "minute": 56,
                 "extraTime": null,
                 "playerName": "Orri Óskarsson",
                 "teamName": "R. Sociedad",
