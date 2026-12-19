@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:24:26Z",
+  "lastUpdated": "2026-12-19T18:25:32Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90674,7 +90674,7 @@
           "result": "1-3",
           "state": "in",
           "clock": "45'+9'",
-          "statusText": "First Half",
+          "statusText": "Halftime",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
           "details": {
@@ -91119,6 +91119,24 @@
                 "minute": 45,
                 "extraTime": 5,
                 "playerName": "Enzo Boyomo",
+                "teamName": "Osasuna",
+                "text": null
+              },
+              {
+                "id": "56612611_12",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": 8,
+                "playerName": "Nicolas Pepe",
+                "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "56612612_13",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": 8,
+                "playerName": "Jon Moncayola",
                 "teamName": "Osasuna",
                 "text": null
               }
