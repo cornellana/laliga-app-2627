@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T17:35:33Z",
+  "lastUpdated": "2026-12-19T17:36:40Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90671,9 +90671,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "4'",
+          "clock": "6'",
           "statusText": "First Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -91040,7 +91040,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56609210_1",
+                "type": "GOAL",
+                "minute": 5,
+                "extraTime": null,
+                "playerName": "Aimar Oroz",
+                "teamName": "Osasuna",
+                "text": null
+              }
+            ]
           }
         },
         {
@@ -94663,6 +94673,12 @@
       "penalties": null
     },
     {
+      "player": "Aimar Oroz",
+      "team": "Osasuna",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Aitor Paredes",
       "team": "Athletic",
       "goals": 2,
@@ -94857,12 +94873,6 @@
     {
       "player": "Adrià Pedrosa",
       "team": "Rayo",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Aimar Oroz",
-      "team": "Osasuna",
       "goals": 1,
       "penalties": null
     },
