@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T21:18:22Z",
+  "lastUpdated": "2026-12-19T21:19:28Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91259,9 +91259,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "2-0",
+          "result": "3-0",
           "state": "in",
-          "clock": "51'",
+          "clock": "52'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -91681,6 +91681,15 @@
                 "playerName": "Yangel Herrera",
                 "teamName": "R. Sociedad",
                 "text": "Jon Gorrotxategi because of an injury"
+              },
+              {
+                "id": "56621349_18",
+                "type": "GOAL",
+                "minute": 51,
+                "extraTime": null,
+                "playerName": "João Cancelo",
+                "teamName": "FC Barcelona",
+                "text": null
               }
             ]
           }
@@ -95391,6 +95400,12 @@
       "penalties": null
     },
     {
+      "player": "João Cancelo",
+      "team": "FC Barcelona",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Julián Alvarez",
       "team": "Atlético",
       "goals": 2,
@@ -95831,12 +95846,6 @@
     {
       "player": "José Antonio Morante",
       "team": "Betis",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "João Cancelo",
-      "team": "FC Barcelona",
       "goals": 1,
       "penalties": null
     },
