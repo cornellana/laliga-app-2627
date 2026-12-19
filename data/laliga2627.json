@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T20:44:43Z",
+  "lastUpdated": "2026-12-19T20:45:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91261,7 +91261,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "40'",
+          "clock": "41'",
           "statusText": "First Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -91656,7 +91656,7 @@
                 "text": null
               },
               {
-                "id": "56619860_10",
+                "id": "56619860_11",
                 "type": "RED_CARD",
                 "minute": 38,
                 "extraTime": null,
