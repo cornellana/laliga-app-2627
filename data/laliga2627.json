@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T20:56:02Z",
+  "lastUpdated": "2026-12-19T21:12:54Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91661,6 +91661,15 @@
                 "minute": 38,
                 "extraTime": null,
                 "playerName": "Gerard Martín",
+                "teamName": "FC Barcelona",
+                "text": null
+              },
+              {
+                "id": "56620962_15",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "FC Barcelona",
                 "text": null
               }
