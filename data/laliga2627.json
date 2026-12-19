@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:44:47Z",
+  "lastUpdated": "2026-12-19T14:45:53Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89560,7 +89560,7 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "2-0",
+          "result": "3-0",
           "state": "in",
           "clock": "84'",
           "statusText": "Second Half",
@@ -90053,6 +90053,15 @@
                 "minute": 80,
                 "extraTime": null,
                 "playerName": "Isaac Romero",
+                "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "56586058_21",
+                "type": "GOAL",
+                "minute": 83,
+                "extraTime": null,
+                "playerName": "Giorgi Kochorashvili",
                 "teamName": "Sevilla",
                 "text": null
               }
@@ -94127,6 +94136,12 @@
     {
       "player": "Giacomo Quagliata",
       "team": "Deportivo",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Giorgi Kochorashvili",
+      "team": "Sevilla",
       "goals": 1,
       "penalties": null
     },
