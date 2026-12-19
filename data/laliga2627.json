@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:54:48Z",
+  "lastUpdated": "2026-12-19T14:55:55Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89559,11 +89559,11 @@
           "away": "Racing",
           "jornada": 17,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "4-0",
-          "state": "in",
-          "clock": "90'+3'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
           "details": {
