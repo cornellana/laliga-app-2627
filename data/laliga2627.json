@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T21:12:54Z",
+  "lastUpdated": "2026-12-19T21:14:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91261,8 +91261,8 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "45'+6'",
-          "statusText": "Halftime",
+          "clock": "47'",
+          "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
@@ -91669,9 +91669,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 45,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "João Cancelo",
                 "teamName": "FC Barcelona",
-                "text": null
+                "text": "Karim Adeyemi"
+              },
+              {
+                "id": "56620980_16",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Yangel Herrera",
+                "teamName": "R. Sociedad",
+                "text": "Jon Gorrotxategi because of an injury"
               }
             ]
           }
