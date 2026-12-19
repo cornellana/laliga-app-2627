@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T16:42:20Z",
+  "lastUpdated": "2026-12-19T16:43:27Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90114,7 +90114,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "65'",
+          "clock": "67'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -90578,6 +90578,15 @@
                 "playerName": "Arnau Martínez",
                 "teamName": "Valencia",
                 "text": "Pablo Maffeo"
+              },
+              {
+                "id": "56605356_18",
+                "type": "SUBSTITUTION",
+                "minute": 64,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Valencia",
+                "text": null
               }
             ]
           }
