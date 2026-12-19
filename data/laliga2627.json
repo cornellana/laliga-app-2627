@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T20:05:59Z",
+  "lastUpdated": "2026-12-19T20:07:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91259,10 +91259,10 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "1'",
-          "statusText": "First Half",
+          "clock": "3'",
+          "statusText": "In Progress",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
@@ -91636,7 +91636,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56618061_1",
+                "type": "GOAL",
+                "minute": 1,
+                "extraTime": null,
+                "playerName": "Raphinha",
+                "teamName": "FC Barcelona",
+                "text": null
+              }
+            ]
           }
         }
       ]
@@ -94879,7 +94889,7 @@
     {
       "player": "Raphinha",
       "team": "FC Barcelona",
-      "goals": 22,
+      "goals": 23,
       "penalties": 5
     },
     {
