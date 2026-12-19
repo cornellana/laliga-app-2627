@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:35:52Z",
+  "lastUpdated": "2026-12-19T14:36:59Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,7 +89562,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -90025,18 +90025,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 73,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Giorgi Kochorashvili",
                 "teamName": "Sevilla",
-                "text": null
+                "text": "Jon Guridi"
               },
               {
                 "id": "56585031_18",
                 "type": "SUBSTITUTION",
                 "minute": 73,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Chidera Ejuke",
                 "teamName": "Sevilla",
-                "text": null
+                "text": "Rubén Vargas"
               }
             ]
           }
