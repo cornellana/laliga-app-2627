@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T22:02:23Z",
+  "lastUpdated": "2026-12-19T22:03:30Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91258,11 +91258,11 @@
           "away": "R. Sociedad",
           "jornada": 17,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "3-0",
-          "state": "in",
-          "clock": "90'+5'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
