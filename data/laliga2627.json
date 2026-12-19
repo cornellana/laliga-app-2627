@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T21:31:30Z",
+  "lastUpdated": "2026-12-19T21:32:36Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91261,7 +91261,7 @@
           "done": false,
           "result": "3-0",
           "state": "in",
-          "clock": "64'",
+          "clock": "65'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -91699,6 +91699,15 @@
                 "playerName": "Orri Óskarsson",
                 "teamName": "R. Sociedad",
                 "text": "Takefusa Kubo"
+              },
+              {
+                "id": "56622066_24",
+                "type": "SUBSTITUTION",
+                "minute": 63,
+                "extraTime": null,
+                "playerName": "Dominik Livakovic",
+                "teamName": "FC Barcelona",
+                "text": "Joan García because of an injury"
               }
             ]
           }
