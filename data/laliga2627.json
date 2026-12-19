@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:25:32Z",
+  "lastUpdated": "2026-12-19T18:40:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90673,8 +90673,8 @@
           "done": false,
           "result": "1-3",
           "state": "in",
-          "clock": "45'+9'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
           "details": {
@@ -91137,6 +91137,15 @@
                 "minute": 45,
                 "extraTime": 8,
                 "playerName": "Jon Moncayola",
+                "teamName": "Osasuna",
+                "text": null
+              },
+              {
+                "id": "56613470_15",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Osasuna",
                 "text": null
               }
