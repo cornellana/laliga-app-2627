@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T13:35:37Z",
+  "lastUpdated": "2026-12-19T13:36:44Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89560,9 +89560,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "2-0",
           "state": "in",
-          "clock": "34'",
+          "clock": "35'",
           "statusText": "First Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -89936,6 +89936,15 @@
                 "minute": 14,
                 "extraTime": null,
                 "playerName": "Robbie Ure",
+                "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "56577818_2",
+                "type": "GOAL",
+                "minute": 34,
+                "extraTime": null,
+                "playerName": "Rubén Vargas",
                 "teamName": "Sevilla",
                 "text": null
               }
@@ -93438,6 +93447,12 @@
       "penalties": 1
     },
     {
+      "player": "Rubén Vargas",
+      "team": "Sevilla",
+      "goals": 4,
+      "penalties": null
+    },
+    {
       "player": "Álvaro García",
       "team": "Rayo",
       "goals": 4,
@@ -93548,12 +93563,6 @@
     {
       "player": "Rodrigo Riquelme",
       "team": "Betis",
-      "goals": 3,
-      "penalties": null
-    },
-    {
-      "player": "Rubén Vargas",
-      "team": "Sevilla",
       "goals": 3,
       "penalties": null
     },
