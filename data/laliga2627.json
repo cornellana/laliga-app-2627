@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:47:00Z",
+  "lastUpdated": "2026-12-19T14:48:07Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,7 +89562,7 @@
           "done": false,
           "result": "3-0",
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -90073,6 +90073,24 @@
                 "playerName": "Juan Carlos Arana",
                 "teamName": "Racing",
                 "text": "Yassir Zabiri"
+              },
+              {
+                "id": "56586190_23",
+                "type": "SUBSTITUTION",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": "Manu Bueno",
+                "teamName": "Sevilla",
+                "text": "Lucien Agoumé"
+              },
+              {
+                "id": "56586191_24",
+                "type": "SUBSTITUTION",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": "Marc Scuri",
+                "teamName": "Sevilla",
+                "text": "Félix Correia"
               }
             ]
           }
