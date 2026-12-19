@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T16:28:00Z",
+  "lastUpdated": "2026-12-19T16:29:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90114,7 +90114,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "51'",
+          "clock": "52'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -90540,6 +90540,15 @@
                 "minute": 45,
                 "extraTime": 1,
                 "playerName": "Copete",
+                "teamName": "Espanyol",
+                "text": null
+              },
+              {
+                "id": "56602612_14",
+                "type": "YELLOW_CARD",
+                "minute": 47,
+                "extraTime": null,
+                "playerName": "Vanja Drkusic",
                 "teamName": "Espanyol",
                 "text": null
               }
