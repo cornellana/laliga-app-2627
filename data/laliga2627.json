@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:07:06Z",
+  "lastUpdated": "2026-12-19T14:08:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,8 +89562,8 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "45'+3'",
-          "statusText": "Halftime",
+          "clock": "47'",
+          "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
           "details": {
@@ -89965,6 +89965,15 @@
                 "playerName": "Jorge Castellanos",
                 "teamName": "Racing",
                 "text": "Iker Luque"
+              },
+              {
+                "id": "56581426_10",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Aarón Martín",
+                "teamName": "Racing",
+                "text": "Facu González"
               }
             ]
           }
