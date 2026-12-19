@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T16:35:41Z",
+  "lastUpdated": "2026-12-19T16:36:48Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90114,7 +90114,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "58'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -90560,6 +90560,24 @@
                 "playerName": "Javi Guerra",
                 "teamName": "Valencia",
                 "text": null
+              },
+              {
+                "id": "56604300_16",
+                "type": "SUBSTITUTION",
+                "minute": 57,
+                "extraTime": null,
+                "playerName": "David Otorbi",
+                "teamName": "Valencia",
+                "text": "Luis Rioja"
+              },
+              {
+                "id": "56604301_17",
+                "type": "SUBSTITUTION",
+                "minute": 58,
+                "extraTime": null,
+                "playerName": "Arnau Martínez",
+                "teamName": "Valencia",
+                "text": "Pablo Maffeo"
               }
             ]
           }
