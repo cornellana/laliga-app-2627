@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:02:16Z",
+  "lastUpdated": "2026-12-19T18:03:22Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90671,9 +90671,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "1-2",
           "state": "in",
-          "clock": "31'",
+          "clock": "32'",
           "statusText": "First Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -91074,6 +91074,24 @@
                 "minute": 20,
                 "extraTime": null,
                 "playerName": "Santi Comesaña",
+                "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "56610933_5",
+                "type": "YELLOW_CARD",
+                "minute": 30,
+                "extraTime": null,
+                "playerName": "Logan Costa",
+                "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "56610968_6",
+                "type": "GOAL",
+                "minute": 31,
+                "extraTime": null,
+                "playerName": "Georges Mikautadze",
                 "teamName": "Villarreal",
                 "text": null
               }
@@ -94388,6 +94406,12 @@
       "penalties": null
     },
     {
+      "player": "Georges Mikautadze",
+      "team": "Villarreal",
+      "goals": 7,
+      "penalties": 2
+    },
+    {
       "player": "Lucas Boyé",
       "team": "Alavés",
       "goals": 7,
@@ -94422,12 +94446,6 @@
       "team": "Elche",
       "goals": 6,
       "penalties": 1
-    },
-    {
-      "player": "Georges Mikautadze",
-      "team": "Villarreal",
-      "goals": 6,
-      "penalties": 2
     },
     {
       "player": "Luka Sucic",
