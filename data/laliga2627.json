@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:04:56Z",
+  "lastUpdated": "2026-12-19T14:07:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89956,6 +89956,15 @@
                 "playerName": "Facu González",
                 "teamName": "Racing",
                 "text": null
+              },
+              {
+                "id": "56581243_9",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Jorge Castellanos",
+                "teamName": "Racing",
+                "text": "Iker Luque"
               }
             ]
           }
