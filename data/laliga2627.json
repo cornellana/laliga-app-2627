@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T15:26:58Z",
+  "lastUpdated": "2026-12-19T15:28:04Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90112,9 +90112,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "state": "in",
-          "clock": "9'",
+          "clock": "10'",
           "statusText": "First Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -90163,9 +90163,9 @@
                   "events": null
                 },
                 {
-                  "id": "248681",
-                  "jersey": 23,
-                  "name": "Filip Ugrinic",
+                  "id": "16340",
+                  "jersey": 8,
+                  "name": "Javi Guerra",
                   "position": "CM-L",
                   "isStarter": true,
                   "events": null
@@ -90179,9 +90179,9 @@
                   "events": null
                 },
                 {
-                  "id": "231618",
-                  "jersey": 7,
-                  "name": "Arnaut Danjuma",
+                  "id": "248681",
+                  "jersey": 23,
+                  "name": "Filip Ugrinic",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
@@ -90203,9 +90203,9 @@
                   "events": null
                 },
                 {
-                  "id": "16340",
-                  "jersey": 8,
-                  "name": "Javi Guerra",
+                  "id": "231618",
+                  "jersey": 7,
+                  "name": "Arnaut Danjuma",
                   "position": "CF-R",
                   "isStarter": true,
                   "events": null
@@ -90497,7 +90497,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56592392_1",
+                "type": "GOAL",
+                "minute": 9,
+                "extraTime": null,
+                "playerName": "Roberto Fernández",
+                "teamName": "Espanyol",
+                "text": null
+              }
+            ]
           }
         },
         {
@@ -93806,16 +93816,16 @@
       "penalties": null
     },
     {
+      "player": "Roberto Fernández",
+      "team": "Espanyol",
+      "goals": 9,
+      "penalties": null
+    },
+    {
       "player": "Alejandro Grimaldo",
       "team": "Atlético",
       "goals": 8,
       "penalties": 5
-    },
-    {
-      "player": "Roberto Fernández",
-      "team": "Espanyol",
-      "goals": 8,
-      "penalties": null
     },
     {
       "player": "Adrián Niño",
