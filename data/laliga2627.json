@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T21:24:56Z",
+  "lastUpdated": "2026-12-19T21:26:01Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91261,8 +91261,8 @@
           "done": false,
           "result": "3-0",
           "state": "in",
-          "clock": "58'",
-          "statusText": "In Progress",
+          "clock": "59'",
+          "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
           "details": {
@@ -91690,6 +91690,15 @@
                 "playerName": "João Cancelo",
                 "teamName": "FC Barcelona",
                 "text": null
+              },
+              {
+                "id": "56621773_19",
+                "type": "SUBSTITUTION",
+                "minute": 57,
+                "extraTime": null,
+                "playerName": "Orri Óskarsson",
+                "teamName": "R. Sociedad",
+                "text": "Takefusa Kubo"
               }
             ]
           }
