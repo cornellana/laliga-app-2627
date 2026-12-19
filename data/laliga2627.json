@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T17:48:54Z",
+  "lastUpdated": "2026-12-19T17:50:01Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90673,7 +90673,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "18'",
+          "clock": "19'",
           "statusText": "First Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -91057,6 +91057,15 @@
                 "extraTime": null,
                 "playerName": "Carlos Romero",
                 "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "56610151_3",
+                "type": "YELLOW_CARD",
+                "minute": 18,
+                "extraTime": null,
+                "playerName": "Ante Budimir",
+                "teamName": "Osasuna",
                 "text": null
               }
             ]
