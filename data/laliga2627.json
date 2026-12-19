@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T16:05:21Z",
+  "lastUpdated": "2026-12-19T16:06:28Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90112,9 +90112,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "0-2",
           "state": "in",
-          "clock": "45'+2'",
+          "clock": "45'+3'",
           "statusText": "First Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -90532,6 +90532,15 @@
                 "extraTime": null,
                 "playerName": "Luis Rioja",
                 "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56598842_9",
+                "type": "OWN_GOAL",
+                "minute": 45,
+                "extraTime": 1,
+                "playerName": "Copete",
+                "teamName": "Espanyol",
                 "text": null
               }
             ]
