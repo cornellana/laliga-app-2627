@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T17:33:20Z",
+  "lastUpdated": "2026-12-19T17:34:25Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90673,7 +90673,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "2'",
+          "clock": "3'",
           "statusText": "First Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -90690,17 +90690,17 @@
                   "events": null
                 },
                 {
-                  "id": "264175",
-                  "jersey": 24,
-                  "name": "Alejandro Catena",
+                  "id": "307905",
+                  "jersey": 22,
+                  "name": "Enzo Boyomo",
                   "position": "CD-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "307905",
-                  "jersey": 22,
-                  "name": "Enzo Boyomo",
+                  "id": "264175",
+                  "jersey": 24,
+                  "name": "Alejandro Catena",
                   "position": "CD-R",
                   "isStarter": true,
                   "events": null
@@ -90725,7 +90725,7 @@
                   "id": "288760",
                   "jersey": 10,
                   "name": "Aimar Oroz",
-                  "position": "AM",
+                  "position": "M",
                   "isStarter": true,
                   "events": null
                 },
@@ -90733,7 +90733,7 @@
                   "id": "169089",
                   "jersey": 16,
                   "name": "Moi Gómez",
-                  "position": "LM",
+                  "position": "M",
                   "isStarter": true,
                   "events": null
                 },
@@ -90911,17 +90911,17 @@
                   "events": null
                 },
                 {
-                  "id": "255889",
-                  "jersey": 18,
-                  "name": "Pape Gueye",
+                  "id": "240623",
+                  "jersey": 14,
+                  "name": "Santi Comesaña",
                   "position": "CM-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "240623",
-                  "jersey": 14,
-                  "name": "Santi Comesaña",
+                  "id": "255889",
+                  "jersey": 18,
+                  "name": "Pape Gueye",
                   "position": "CM-R",
                   "isStarter": true,
                   "events": null
