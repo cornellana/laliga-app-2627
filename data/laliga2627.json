@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T20:15:58Z",
+  "lastUpdated": "2026-12-19T20:17:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91261,7 +91261,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "11'",
+          "clock": "12'",
           "statusText": "First Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -91448,7 +91448,7 @@
               ]
             },
             "awayLineup": {
-              "formation": "4-2-3-1",
+              "formation": "4-4-2",
               "players": [
                 {
                   "id": "217319",
@@ -91491,18 +91491,10 @@
                   "events": null
                 },
                 {
-                  "id": "306263",
-                  "jersey": 24,
-                  "name": "Luka Sucic",
-                  "position": "AM",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
                   "id": "297371",
                   "jersey": 8,
                   "name": "Beñat Turrientes",
-                  "position": "LM",
+                  "position": "CM-L",
                   "isStarter": true,
                   "events": null
                 },
@@ -91510,6 +91502,22 @@
                   "id": "388601",
                   "jersey": 4,
                   "name": "Jon Gorrotxategi",
+                  "position": "CM-R",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "213141",
+                  "jersey": 11,
+                  "name": "Gonçalo Guedes",
+                  "position": "LM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "256587",
+                  "jersey": 14,
+                  "name": "Takefusa Kubo",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
@@ -91518,23 +91526,15 @@
                   "id": "229018",
                   "jersey": 10,
                   "name": "Mikel Oyarzabal",
-                  "position": "F",
+                  "position": "CF-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "213141",
-                  "jersey": 11,
-                  "name": "Gonçalo Guedes",
-                  "position": "AM-L",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "256587",
-                  "jersey": 14,
-                  "name": "Takefusa Kubo",
-                  "position": "AM-R",
+                  "id": "306263",
+                  "jersey": 24,
+                  "name": "Luka Sucic",
+                  "position": "CF-R",
                   "isStarter": true,
                   "events": null
                 },
