@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:06:42Z",
+  "lastUpdated": "2026-12-19T18:07:48Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90671,9 +90671,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "1-2",
+          "result": "1-3",
           "state": "in",
-          "clock": "36'",
+          "clock": "37'",
           "statusText": "First Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -91090,6 +91090,15 @@
                 "id": "56610968_6",
                 "type": "GOAL",
                 "minute": 31,
+                "extraTime": null,
+                "playerName": "Georges Mikautadze",
+                "teamName": "Villarreal",
+                "text": null
+              },
+              {
+                "id": "56611266_7",
+                "type": "GOAL",
+                "minute": 35,
                 "extraTime": null,
                 "playerName": "Georges Mikautadze",
                 "teamName": "Villarreal",
@@ -94400,16 +94409,16 @@
       "penalties": 5
     },
     {
+      "player": "Georges Mikautadze",
+      "team": "Villarreal",
+      "goals": 8,
+      "penalties": 2
+    },
+    {
       "player": "Adrián Niño",
       "team": "Málaga",
       "goals": 7,
       "penalties": null
-    },
-    {
-      "player": "Georges Mikautadze",
-      "team": "Villarreal",
-      "goals": 7,
-      "penalties": 2
     },
     {
       "player": "Lucas Boyé",
