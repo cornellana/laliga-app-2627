@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:51:27Z",
+  "lastUpdated": "2026-12-19T14:52:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89560,10 +89560,10 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "3-0",
+          "result": "4-0",
           "state": "in",
-          "clock": "90'",
-          "statusText": "In Progress",
+          "clock": "90'+1'",
+          "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
           "details": {
@@ -90091,6 +90091,15 @@
                 "playerName": "Marc Scuri",
                 "teamName": "Sevilla",
                 "text": "Félix Correia"
+              },
+              {
+                "id": "56586736_25",
+                "type": "GOAL",
+                "minute": 90,
+                "extraTime": null,
+                "playerName": "Marc Scuri",
+                "teamName": "Sevilla",
+                "text": null
               }
             ]
           }
@@ -94355,6 +94364,12 @@
     {
       "player": "Marc Aguado",
       "team": "Elche",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Marc Scuri",
+      "team": "Sevilla",
       "goals": 1,
       "penalties": null
     },
