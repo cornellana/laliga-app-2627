@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:34:46Z",
+  "lastUpdated": "2026-12-19T14:35:52Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,7 +89562,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "74'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -90010,6 +90010,33 @@
                 "playerName": "Isaac Romero",
                 "teamName": "Sevilla",
                 "text": "Robbie Ure"
+              },
+              {
+                "id": "56585027_16",
+                "type": "YELLOW_CARD",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Lucien Agoumé",
+                "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "56585030_17",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Sevilla",
+                "text": null
+              },
+              {
+                "id": "56585031_18",
+                "type": "SUBSTITUTION",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Sevilla",
+                "text": null
               }
             ]
           }
