@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T14:28:06Z",
+  "lastUpdated": "2026-12-19T14:29:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89562,7 +89562,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -90007,9 +90007,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 66,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Isaac Romero",
                 "teamName": "Sevilla",
-                "text": null
+                "text": "Robbie Ure"
               }
             ]
           }
