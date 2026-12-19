@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T15:56:26Z",
+  "lastUpdated": "2026-12-19T15:57:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90114,7 +90114,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "38'",
+          "clock": "39'",
           "statusText": "First Half",
           "stadium": "Mestalla Stadium",
           "venueCity": "Manises",
@@ -90513,6 +90513,15 @@
                 "minute": 32,
                 "extraTime": null,
                 "playerName": "César Tárrega",
+                "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56597914_3",
+                "type": "YELLOW_CARD",
+                "minute": 37,
+                "extraTime": null,
+                "playerName": "Umar Sadiq",
                 "teamName": "Valencia",
                 "text": null
               }
