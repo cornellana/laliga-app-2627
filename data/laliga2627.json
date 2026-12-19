@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T17:34:25Z",
+  "lastUpdated": "2026-12-19T17:35:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -90673,7 +90673,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "3'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "El Sadar",
           "venueCity": "Pamplona",
@@ -90725,7 +90725,7 @@
                   "id": "288760",
                   "jersey": 10,
                   "name": "Aimar Oroz",
-                  "position": "M",
+                  "position": "AM",
                   "isStarter": true,
                   "events": null
                 },
@@ -90733,7 +90733,7 @@
                   "id": "169089",
                   "jersey": 16,
                   "name": "Moi Gómez",
-                  "position": "M",
+                  "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
