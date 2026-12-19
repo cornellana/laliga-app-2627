@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T13:16:45Z",
+  "lastUpdated": "2026-12-19T13:17:52Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -89560,9 +89560,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "15'",
+          "clock": "16'",
           "statusText": "First Half",
           "stadium": "Ramón Sánchez Pizjuán Stadium",
           "venueCity": "Sevilla",
@@ -89929,7 +89929,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56576583_1",
+                "type": "GOAL",
+                "minute": 14,
+                "extraTime": null,
+                "playerName": "Robbie Ure",
+                "teamName": "Sevilla",
+                "text": null
+              }
+            ]
           }
         },
         {
@@ -93728,6 +93738,12 @@
       "penalties": 1
     },
     {
+      "player": "Robbie Ure",
+      "team": "Sevilla",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Robert Navarro",
       "team": "Athletic",
       "goals": 2,
@@ -94276,12 +94292,6 @@
     {
       "player": "Raúl García",
       "team": "Osasuna",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Robbie Ure",
-      "team": "Sevilla",
       "goals": 1,
       "penalties": null
     },
