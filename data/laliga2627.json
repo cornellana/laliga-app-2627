@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T21:57:58Z",
+  "lastUpdated": "2026-12-19T21:59:04Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91261,7 +91261,7 @@
           "done": false,
           "result": "3-0",
           "state": "in",
-          "clock": "90'+1'",
+          "clock": "90'+2'",
           "statusText": "Second Half",
           "stadium": "Spotify Camp Nou",
           "venueCity": "Barcelona",
@@ -91762,6 +91762,33 @@
                 "playerName": "Gabriel Jesus",
                 "teamName": "FC Barcelona",
                 "text": "Fermín López"
+              },
+              {
+                "id": "56623356_31",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": null,
+                "playerName": "Ibai Aguirre",
+                "teamName": "R. Sociedad",
+                "text": "Mikel Oyarzabal"
+              },
+              {
+                "id": "56623357_32",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": null,
+                "playerName": "Gavi",
+                "teamName": "FC Barcelona",
+                "text": "Anthony Gordon"
+              },
+              {
+                "id": "56623358_33",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": null,
+                "playerName": "Jon Aramburu",
+                "teamName": "R. Sociedad",
+                "text": "Héctor Fort"
               }
             ]
           }
