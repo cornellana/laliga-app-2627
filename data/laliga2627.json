@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T14:50:15Z",
+  "lastUpdated": "2026-12-20T14:51:21Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91809,7 +91809,7 @@
           "done": false,
           "result": "3-2",
           "state": "in",
-          "clock": "90'",
+          "clock": "90'+1'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -92327,6 +92327,15 @@
                 "extraTime": null,
                 "playerName": "Adrián Niño",
                 "teamName": "Málaga",
+                "text": null
+              },
+              {
+                "id": "56643001_19",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Rayo",
                 "text": null
               }
             ]
