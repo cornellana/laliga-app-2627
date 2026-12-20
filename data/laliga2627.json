@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T13:24:58Z",
+  "lastUpdated": "2026-12-20T13:26:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91807,9 +91807,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "1-1",
           "state": "in",
-          "clock": "23'",
+          "clock": "24'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -92192,6 +92192,15 @@
                 "extraTime": null,
                 "playerName": "Adrián Niño",
                 "teamName": "Málaga",
+                "text": null
+              },
+              {
+                "id": "56633422_2",
+                "type": "OWN_GOAL",
+                "minute": 23,
+                "extraTime": null,
+                "playerName": "Alfonso Herrero",
+                "teamName": "Rayo",
                 "text": null
               }
             ]
