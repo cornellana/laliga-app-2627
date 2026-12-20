@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:50:12Z",
+  "lastUpdated": "2026-12-20T18:51:19Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "62'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93310,7 +93310,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93703,6 +93703,15 @@
                 "extraTime": null,
                 "playerName": "Nacho Pérez",
                 "teamName": "Levante",
+                "text": null
+              },
+              {
+                "id": "56663555_10",
+                "type": "YELLOW_CARD",
+                "minute": 58,
+                "extraTime": null,
+                "playerName": "Andrés García",
+                "teamName": "Getafe",
                 "text": null
               }
             ]
