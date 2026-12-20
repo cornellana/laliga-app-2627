@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T17:34:11Z",
+  "lastUpdated": "2026-12-20T17:35:17Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "2'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93282,7 +93282,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "2'",
+          "clock": "3'",
           "statusText": "First Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93472,17 +93472,17 @@
                   "events": null
                 },
                 {
-                  "id": "150451",
-                  "jersey": 2,
-                  "name": "Aïssa Mandi",
+                  "id": "276841",
+                  "jersey": 4,
+                  "name": "Adrián de la Fuente",
                   "position": "CD-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "276841",
-                  "jersey": 4,
-                  "name": "Adrián de la Fuente",
+                  "id": "150451",
+                  "jersey": 2,
+                  "name": "Aïssa Mandi",
                   "position": "CD-R",
                   "isStarter": true,
                   "events": null
@@ -93649,7 +93649,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56658160_1",
+                "type": "YELLOW_CARD",
+                "minute": 2,
+                "extraTime": null,
+                "playerName": "Johan Mojica",
+                "teamName": "Getafe",
+                "text": null
+              }
+            ]
           }
         },
         {
