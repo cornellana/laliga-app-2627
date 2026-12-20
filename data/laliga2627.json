@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T16:34:49Z",
+  "lastUpdated": "2026-12-20T16:35:55Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92378,7 +92378,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -92796,9 +92796,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 58,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Ferran Jutglà",
                 "teamName": "Celta",
-                "text": null
+                "text": "Hugo Álvarez"
               }
             ]
           }
