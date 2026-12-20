@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:37:48Z",
+  "lastUpdated": "2026-12-20T21:38:54Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93961,7 +93961,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "79'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -94425,6 +94425,15 @@
                 "playerName": "Yeremay Hernández",
                 "teamName": "Deportivo",
                 "text": "Pierre-Emerick Aubameyang"
+              },
+              {
+                "id": "56671784_12",
+                "type": "GOAL",
+                "minute": 78,
+                "extraTime": null,
+                "playerName": "Jude Bellingham",
+                "teamName": "Real Madrid",
+                "text": null
               }
             ]
           }
@@ -97677,6 +97686,12 @@
       "penalties": 1
     },
     {
+      "player": "Jude Bellingham",
+      "team": "Real Madrid",
+      "goals": 6,
+      "penalties": null
+    },
+    {
       "player": "Luka Sucic",
       "team": "R. Sociedad",
       "goals": 6,
@@ -97727,12 +97742,6 @@
     {
       "player": "Jorge de Frutos",
       "team": "Rayo",
-      "goals": 5,
-      "penalties": null
-    },
-    {
-      "player": "Jude Bellingham",
-      "team": "Real Madrid",
       "goals": 5,
       "penalties": null
     },
