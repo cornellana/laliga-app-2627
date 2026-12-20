@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:30:07Z",
+  "lastUpdated": "2026-12-20T19:31:13Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93433,11 +93433,11 @@
           "away": "Levante",
           "jornada": 17,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "1-0",
-          "state": "in",
-          "clock": "90'+9'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
           "details": {
