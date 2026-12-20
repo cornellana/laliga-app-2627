@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T14:40:17Z",
+  "lastUpdated": "2026-12-20T14:41:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91809,7 +91809,7 @@
           "done": false,
           "result": "3-1",
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -92316,9 +92316,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 78,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Giorgi Tsitaishvili",
                 "teamName": "Rayo",
-                "text": null
+                "text": "Jorge de Frutos"
               }
             ]
           }
