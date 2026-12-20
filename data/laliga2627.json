@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T17:36:23Z",
+  "lastUpdated": "2026-12-20T17:37:30Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "5'",
+          "clock": "6'",
           "statusText": "First Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93282,27 +93282,19 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "4'",
+          "clock": "5'",
           "statusText": "First Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
           "details": {
             "homeLineup": {
-              "formation": "5-4-1",
+              "formation": "4-4-2",
               "players": [
                 {
                   "id": "196339",
                   "jersey": 13,
                   "name": "David Soria",
                   "position": "G",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "181355",
-                  "jersey": 2,
-                  "name": "Djené",
-                  "position": "CD",
                   "isStarter": true,
                   "events": null
                 },
@@ -93315,9 +93307,9 @@
                   "events": null
                 },
                 {
-                  "id": "359826",
-                  "jersey": 15,
-                  "name": "Sebastián Boselli",
+                  "id": "181355",
+                  "jersey": 2,
+                  "name": "Djené",
                   "position": "CD-R",
                   "isStarter": true,
                   "events": null
@@ -93339,9 +93331,9 @@
                   "events": null
                 },
                 {
-                  "id": "357147",
-                  "jersey": 6,
-                  "name": "Mario Martín",
+                  "id": "359826",
+                  "jersey": 15,
+                  "name": "Sebastián Boselli",
                   "position": "CM-L",
                   "isStarter": true,
                   "events": null
@@ -93355,9 +93347,9 @@
                   "events": null
                 },
                 {
-                  "id": "284854",
-                  "jersey": 10,
-                  "name": "Martín Satriano",
+                  "id": "357147",
+                  "jersey": 6,
+                  "name": "Mario Martín",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
@@ -93374,7 +93366,15 @@
                   "id": "310259",
                   "jersey": 20,
                   "name": "Ivan Azón",
-                  "position": "F",
+                  "position": "CF-L",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "284854",
+                  "jersey": 10,
+                  "name": "Martín Satriano",
+                  "position": "CF-R",
                   "isStarter": true,
                   "events": null
                 },
