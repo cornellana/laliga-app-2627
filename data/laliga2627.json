@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:12:25Z",
+  "lastUpdated": "2026-12-20T19:13:32Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93427,8 +93427,8 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "82'",
-          "statusText": "In Progress",
+          "clock": "83'",
+          "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
           "details": {
