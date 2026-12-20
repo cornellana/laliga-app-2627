@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:57:59Z",
+  "lastUpdated": "2026-12-20T18:59:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "70'",
+          "clock": "71'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93341,6 +93341,15 @@
                 "playerName": "Miguel Rodríguez",
                 "teamName": "Alavés",
                 "text": "Toni Martínez"
+              },
+              {
+                "id": "56663956_11",
+                "type": "YELLOW_CARD",
+                "minute": 69,
+                "extraTime": null,
+                "playerName": "Abde Rebbach",
+                "teamName": "Alavés",
+                "text": null
               }
             ]
           }
@@ -93355,7 +93364,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93782,18 +93791,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 66,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Ramón Terrats",
                 "teamName": "Getafe",
-                "text": null
+                "text": "Dani Carvajal"
               },
               {
                 "id": "56663911_14",
                 "type": "SUBSTITUTION",
                 "minute": 66,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Enes Ünal",
                 "teamName": "Getafe",
-                "text": null
+                "text": "Iván Azón"
               }
             ]
           }
