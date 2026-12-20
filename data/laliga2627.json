@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:09:05Z",
+  "lastUpdated": "2026-12-20T19:10:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "81'",
+          "clock": "82'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93370,7 +93370,16 @@
                 "text": null
               },
               {
-                "id": "56664401_14",
+                "id": "56664402_14",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": "Josan",
+                "teamName": "Elche",
+                "text": "Tete Morente"
+              },
+              {
+                "id": "56664401_15",
                 "type": "SUBSTITUTION",
                 "minute": 79,
                 "extraTime": null,
@@ -93379,13 +93388,22 @@
                 "text": "Martim Neto"
               },
               {
-                "id": "56664402_15",
+                "id": "56664537_16",
                 "type": "SUBSTITUTION",
-                "minute": 79,
+                "minute": 80,
                 "extraTime": null,
-                "playerName": "Josan",
-                "teamName": "Elche",
-                "text": "Tete Morente"
+                "playerName": "Carlos Protesoni",
+                "teamName": "Alavés",
+                "text": "Pablo Ibáñez"
+              },
+              {
+                "id": "56664538_17",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Xanet Oláiz",
+                "teamName": "Alavés",
+                "text": "Jonny Otto"
               }
             ]
           }
@@ -93400,7 +93418,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93845,18 +93863,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 75,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Thiago Fernández",
                 "teamName": "Levante",
-                "text": null
+                "text": "Enzo Bardeli"
               },
               {
                 "id": "56664397_16",
                 "type": "SUBSTITUTION",
                 "minute": 75,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Víctor García",
                 "teamName": "Levante",
-                "text": null
+                "text": "Hugo Sotelo"
               }
             ]
           }
