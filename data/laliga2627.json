@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:13:32Z",
+  "lastUpdated": "2026-12-20T19:14:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "85'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93427,7 +93427,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "83'",
+          "clock": "84'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93890,9 +93890,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 78,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Francho Serrano",
                 "teamName": "Getafe",
-                "text": null
+                "text": "Mario Martín because of an injury"
               }
             ]
           }
