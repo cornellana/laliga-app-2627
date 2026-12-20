@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T16:02:16Z",
+  "lastUpdated": "2026-12-20T16:03:23Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92376,9 +92376,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "state": "in",
-          "clock": "45'+2'",
+          "clock": "45'+3'",
           "statusText": "First Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -92762,6 +92762,15 @@
                 "extraTime": null,
                 "playerName": "Ilaix Moriba",
                 "teamName": "Celta",
+                "text": null
+              },
+              {
+                "id": "56652521_7",
+                "type": "GOAL",
+                "minute": 45,
+                "extraTime": 2,
+                "playerName": "Marcos Llorente",
+                "teamName": "Atlético",
                 "text": null
               }
             ]
@@ -96953,6 +96962,12 @@
     {
       "player": "Marcos Fernández",
       "team": "Espanyol",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Marcos Llorente",
+      "team": "Atlético",
       "goals": 1,
       "penalties": null
     },
