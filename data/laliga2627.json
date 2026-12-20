@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T13:26:05Z",
+  "lastUpdated": "2026-12-20T13:27:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91809,7 +91809,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "24'",
+          "clock": "26'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -92201,6 +92201,15 @@
                 "extraTime": null,
                 "playerName": "Alfonso Herrero",
                 "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56633483_3",
+                "type": "YELLOW_CARD",
+                "minute": 25,
+                "extraTime": null,
+                "playerName": "Óscar González",
+                "teamName": "Málaga",
                 "text": null
               }
             ]
