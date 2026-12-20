@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T17:38:36Z",
+  "lastUpdated": "2026-12-20T17:39:42Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "7'",
+          "clock": "8'",
           "statusText": "First Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93282,7 +93282,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "6'",
+          "clock": "8'",
           "statusText": "First Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93461,7 +93461,7 @@
               ]
             },
             "awayLineup": {
-              "formation": "4-4-2",
+              "formation": "4-1-4-1",
               "players": [
                 {
                   "id": "141438",
@@ -93488,6 +93488,14 @@
                   "events": null
                 },
                 {
+                  "id": "317784",
+                  "jersey": 8,
+                  "name": "Jon Ander Olasagasti",
+                  "position": "DM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
                   "id": "3129043",
                   "jersey": 33,
                   "name": "Marc Santos Gavilán",
@@ -93504,9 +93512,9 @@
                   "events": null
                 },
                 {
-                  "id": "317784",
-                  "jersey": 8,
-                  "name": "Jon Ander Olasagasti",
+                  "id": "334794",
+                  "jersey": 18,
+                  "name": "Enzo Bardeli",
                   "position": "CM-L",
                   "isStarter": true,
                   "events": null
@@ -93520,26 +93528,18 @@
                   "events": null
                 },
                 {
-                  "id": "267591",
-                  "jersey": 7,
-                  "name": "Roger Brugué",
+                  "id": "311054",
+                  "jersey": 9,
+                  "name": "Iván Romero",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "334794",
-                  "jersey": 18,
-                  "name": "Enzo Bardeli",
+                  "id": "267591",
+                  "jersey": 7,
+                  "name": "Roger Brugué",
                   "position": "RM",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "311054",
-                  "jersey": 9,
-                  "name": "Iván Romero",
-                  "position": "CF-L",
                   "isStarter": true,
                   "events": null
                 },
@@ -93547,7 +93547,7 @@
                   "id": "342136",
                   "jersey": 10,
                   "name": "Petar Ratkov",
-                  "position": "CF-R",
+                  "position": "F",
                   "isStarter": true,
                   "events": null
                 },
