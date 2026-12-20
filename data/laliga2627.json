@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:48:57Z",
+  "lastUpdated": "2026-12-20T21:50:04Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93961,7 +93961,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "90'",
+          "clock": "90'+1'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -94485,18 +94485,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 88,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Endrick",
                 "teamName": "Real Madrid",
-                "text": null
+                "text": "Kylian Mbappé"
               },
               {
                 "id": "56672143_19",
                 "type": "SUBSTITUTION",
                 "minute": 89,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Denzel Dumfries",
                 "teamName": "Real Madrid",
-                "text": null
+                "text": "Yan Diomande"
               },
               {
                 "id": "56672146_20",
