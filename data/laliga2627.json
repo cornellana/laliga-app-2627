@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:46:42Z",
+  "lastUpdated": "2026-12-20T21:47:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93961,7 +93961,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "88'",
+          "clock": "89'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -94452,6 +94452,33 @@
                 "playerName": "Miguel Loureiro",
                 "teamName": "Deportivo",
                 "text": null
+              },
+              {
+                "id": "56672101_15",
+                "type": "YELLOW_CARD",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": "Kylian Mbappé",
+                "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "56672102_16",
+                "type": "YELLOW_CARD",
+                "minute": 87,
+                "extraTime": null,
+                "playerName": "Marc Casadó",
+                "teamName": "Deportivo",
+                "text": null
+              },
+              {
+                "id": "56672121_17",
+                "type": "SUBSTITUTION",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Trent Alexander-Arnold",
+                "teamName": "Real Madrid",
+                "text": "Jude Bellingham"
               }
             ]
           }
