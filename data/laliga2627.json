@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T14:42:30Z",
+  "lastUpdated": "2026-12-20T14:43:36Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91807,9 +91807,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "3-1",
+          "result": "3-2",
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -92319,6 +92319,15 @@
                 "playerName": "Giorgi Tsitaishvili",
                 "teamName": "Rayo",
                 "text": "Jorge de Frutos"
+              },
+              {
+                "id": "56641736_18",
+                "type": "GOAL",
+                "minute": 82,
+                "extraTime": null,
+                "playerName": "Adrián Niño",
+                "teamName": "Málaga",
+                "text": null
               }
             ]
           }
@@ -95575,15 +95584,15 @@
       "penalties": null
     },
     {
-      "player": "Roberto Fernández",
-      "team": "Espanyol",
+      "player": "Adrián Niño",
+      "team": "Málaga",
       "goals": 9,
       "penalties": null
     },
     {
-      "player": "Adrián Niño",
-      "team": "Málaga",
-      "goals": 8,
+      "player": "Roberto Fernández",
+      "team": "Espanyol",
+      "goals": 9,
       "penalties": null
     },
     {
