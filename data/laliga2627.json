@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:13:03Z",
+  "lastUpdated": "2026-12-20T18:14:08Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "41'",
+          "clock": "42'",
           "statusText": "First Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93269,7 +93269,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56661108_1",
+                "type": "SUBSTITUTION",
+                "minute": 41,
+                "extraTime": null,
+                "playerName": "Kevin Lomónaco",
+                "teamName": "Elche",
+                "text": "Pedro Bigas"
+              }
+            ]
           }
         },
         {
@@ -93282,7 +93292,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "41'",
+          "clock": "42'",
           "statusText": "First Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
