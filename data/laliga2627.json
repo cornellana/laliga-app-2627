@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:10:11Z",
+  "lastUpdated": "2026-12-20T19:11:18Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93404,6 +93404,15 @@
                 "playerName": "Xanet Oláiz",
                 "teamName": "Alavés",
                 "text": "Jonny Otto"
+              },
+              {
+                "id": "56664622_18",
+                "type": "SUBSTITUTION",
+                "minute": 83,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Alavés",
+                "text": null
               }
             ]
           }
@@ -93418,7 +93427,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "79'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
