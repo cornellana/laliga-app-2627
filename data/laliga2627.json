@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T16:45:49Z",
+  "lastUpdated": "2026-12-20T16:46:54Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92378,7 +92378,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "72'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -92826,6 +92826,15 @@
                 "playerName": "Marc Pubill",
                 "teamName": "Atlético",
                 "text": "Lee Kang-In"
+              },
+              {
+                "id": "56654976_16",
+                "type": "YELLOW_CARD",
+                "minute": 71,
+                "extraTime": null,
+                "playerName": "Cristian Romero",
+                "teamName": "Atlético",
+                "text": null
               }
             ]
           }
