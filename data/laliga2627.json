@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:35:35Z",
+  "lastUpdated": "2026-12-20T21:36:41Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93961,7 +93961,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "77'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -94413,9 +94413,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 76,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Riki Rodríguez",
                 "teamName": "Deportivo",
-                "text": null
+                "text": "Diego Villares"
+              },
+              {
+                "id": "56671719_11",
+                "type": "SUBSTITUTION",
+                "minute": 76,
+                "extraTime": null,
+                "playerName": "Yeremay Hernández",
+                "teamName": "Deportivo",
+                "text": "Pierre-Emerick Aubameyang"
               }
             ]
           }
