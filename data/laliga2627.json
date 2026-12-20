@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T13:17:17Z",
+  "lastUpdated": "2026-12-20T13:18:24Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91809,8 +91809,8 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "16'",
-          "statusText": "In Progress",
+          "clock": "17'",
+          "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
           "details": {
@@ -91826,17 +91826,17 @@
                   "events": null
                 },
                 {
-                  "id": "265996",
-                  "jersey": 15,
-                  "name": "Mujaid Sadick",
+                  "id": "294228",
+                  "jersey": 6,
+                  "name": "Pathé Ciss",
                   "position": "CD-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "294228",
-                  "jersey": 6,
-                  "name": "Pathé Ciss",
+                  "id": "265996",
+                  "jersey": 15,
+                  "name": "Mujaid Sadick",
                   "position": "CD-R",
                   "isStarter": true,
                   "events": null
