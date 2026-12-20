@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T14:39:11Z",
+  "lastUpdated": "2026-12-20T14:40:17Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91809,7 +91809,7 @@
           "done": false,
           "result": "3-1",
           "state": "in",
-          "clock": "79'",
+          "clock": "80'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -92301,6 +92301,24 @@
                 "playerName": "Juan Cruz",
                 "teamName": "Málaga",
                 "text": "Joaquín Muñoz"
+              },
+              {
+                "id": "56641036_16",
+                "type": "SUBSTITUTION",
+                "minute": 78,
+                "extraTime": null,
+                "playerName": "Alemão",
+                "teamName": "Rayo",
+                "text": "Isi Palazón"
+              },
+              {
+                "id": "56641334_17",
+                "type": "SUBSTITUTION",
+                "minute": 78,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Rayo",
+                "text": null
               }
             ]
           }
