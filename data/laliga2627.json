@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T14:54:40Z",
+  "lastUpdated": "2026-12-20T14:55:47Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91809,7 +91809,7 @@
           "done": false,
           "result": "3-2",
           "state": "in",
-          "clock": "90'+4'",
+          "clock": "90'+5'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -92355,6 +92355,15 @@
                 "playerName": "Adrián López Molina",
                 "teamName": "Málaga",
                 "text": "Óscar González"
+              },
+              {
+                "id": "56643386_22",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 3,
+                "playerName": "Pathé Ciss",
+                "teamName": "Rayo",
+                "text": null
               }
             ]
           }
