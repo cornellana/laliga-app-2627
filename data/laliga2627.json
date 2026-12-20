@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:11:18Z",
+  "lastUpdated": "2026-12-20T19:12:25Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "83'",
+          "clock": "84'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93410,9 +93410,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 83,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Mariano Díaz",
                 "teamName": "Alavés",
-                "text": null
+                "text": "Lucas Boyé"
               }
             ]
           }
@@ -93427,8 +93427,8 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "80'",
-          "statusText": "Second Half",
+          "clock": "82'",
+          "statusText": "In Progress",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
           "details": {
@@ -93884,6 +93884,15 @@
                 "playerName": "Víctor García",
                 "teamName": "Levante",
                 "text": "Hugo Sotelo"
+              },
+              {
+                "id": "56664644_17",
+                "type": "SUBSTITUTION",
+                "minute": 78,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Getafe",
+                "text": null
               }
             ]
           }
