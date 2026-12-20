@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T17:47:28Z",
+  "lastUpdated": "2026-12-20T17:48:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "16'",
+          "clock": "17'",
           "statusText": "First Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93282,7 +93282,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "15'",
+          "clock": "17'",
           "statusText": "First Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93331,17 +93331,17 @@
                   "events": null
                 },
                 {
-                  "id": "359826",
-                  "jersey": 15,
-                  "name": "Sebastián Boselli",
+                  "id": "136673",
+                  "jersey": 8,
+                  "name": "Nemanja Gudelj",
                   "position": "CM-L",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "136673",
-                  "jersey": 8,
-                  "name": "Nemanja Gudelj",
+                  "id": "359826",
+                  "jersey": 15,
+                  "name": "Sebastián Boselli",
                   "position": "CM-R",
                   "isStarter": true,
                   "events": null
