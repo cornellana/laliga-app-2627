@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T14:51:21Z",
+  "lastUpdated": "2026-12-20T14:52:28Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91809,7 +91809,7 @@
           "done": false,
           "result": "3-2",
           "state": "in",
-          "clock": "90'+1'",
+          "clock": "90'+2'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -92334,9 +92334,27 @@
                 "type": "SUBSTITUTION",
                 "minute": 90,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Marash Kumbulla",
                 "teamName": "Rayo",
-                "text": null
+                "text": "Óscar Valentín"
+              },
+              {
+                "id": "56643088_20",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": null,
+                "playerName": "Jens Cajuste",
+                "teamName": "Málaga",
+                "text": "David Larrubia"
+              },
+              {
+                "id": "56643089_21",
+                "type": "SUBSTITUTION",
+                "minute": 90,
+                "extraTime": 1,
+                "playerName": "Adrián López Molina",
+                "teamName": "Málaga",
+                "text": "Óscar González"
               }
             ]
           }
