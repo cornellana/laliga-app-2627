@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T14:10:32Z",
+  "lastUpdated": "2026-12-20T14:11:38Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91807,10 +91807,10 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "2-1",
           "state": "in",
-          "clock": "50'",
-          "statusText": "In Progress",
+          "clock": "51'",
+          "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
           "details": {
@@ -92247,6 +92247,15 @@
                 "playerName": "Álex Pastor",
                 "teamName": "Málaga",
                 "text": "Fernando Calero"
+              },
+              {
+                "id": "56636933_10",
+                "type": "GOAL",
+                "minute": 50,
+                "extraTime": null,
+                "playerName": "Adrià Pedrosa",
+                "teamName": "Rayo",
+                "text": null
               }
             ]
           }
@@ -95833,6 +95842,12 @@
       "penalties": null
     },
     {
+      "player": "Adrià Pedrosa",
+      "team": "Rayo",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Adrián de la Fuente",
       "team": "Levante",
       "goals": 2,
@@ -96033,12 +96048,6 @@
     {
       "player": "Ademola Lookman",
       "team": "Atlético",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Adrià Pedrosa",
-      "team": "Rayo",
       "goals": 1,
       "penalties": null
     },
