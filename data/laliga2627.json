@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:07:58Z",
+  "lastUpdated": "2026-12-20T19:09:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93368,6 +93368,24 @@
                 "playerName": "Lucas Boyé",
                 "teamName": "Alavés",
                 "text": null
+              },
+              {
+                "id": "56664401_14",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": "Ezequiel Ponce",
+                "teamName": "Elche",
+                "text": "Martim Neto"
+              },
+              {
+                "id": "56664402_15",
+                "type": "SUBSTITUTION",
+                "minute": 79,
+                "extraTime": null,
+                "playerName": "Josan",
+                "teamName": "Elche",
+                "text": "Tete Morente"
               }
             ]
           }
@@ -93382,7 +93400,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "77'",
+          "clock": "78'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
