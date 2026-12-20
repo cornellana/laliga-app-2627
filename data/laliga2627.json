@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T17:05:36Z",
+  "lastUpdated": "2026-12-20T17:06:42Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92378,7 +92378,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -92869,6 +92869,15 @@
                 "minute": 84,
                 "extraTime": null,
                 "playerName": "Dávid Hancko",
+                "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "56656547_21",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 1,
+                "playerName": "Johnny Cardoso",
                 "teamName": "Atlético",
                 "text": null
               }
