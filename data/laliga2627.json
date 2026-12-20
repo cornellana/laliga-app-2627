@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:47:49Z",
+  "lastUpdated": "2026-12-20T21:48:57Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93961,7 +93961,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -94479,6 +94479,33 @@
                 "playerName": "Trent Alexander-Arnold",
                 "teamName": "Real Madrid",
                 "text": "Jude Bellingham"
+              },
+              {
+                "id": "56672142_18",
+                "type": "SUBSTITUTION",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "56672143_19",
+                "type": "SUBSTITUTION",
+                "minute": 89,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "56672146_20",
+                "type": "YELLOW_CARD",
+                "minute": 89,
+                "extraTime": null,
+                "playerName": "Adrià Altimira",
+                "teamName": "Deportivo",
+                "text": null
               }
             ]
           }
