@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:25:44Z",
+  "lastUpdated": "2026-12-20T19:26:50Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93436,7 +93436,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "90'+5'",
+          "clock": "90'+6'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93926,9 +93926,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 90,
                 "extraTime": 4,
-                "playerName": null,
+                "playerName": "Yanis Musuayi",
                 "teamName": "Levante",
-                "text": null
+                "text": "Iván Romero"
               }
             ]
           }
