@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T15:56:42Z",
+  "lastUpdated": "2026-12-20T15:57:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92378,7 +92378,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "41'",
+          "clock": "42'",
           "statusText": "First Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -92752,6 +92752,15 @@
                 "minute": 33,
                 "extraTime": null,
                 "playerName": "Hugo Burcio",
+                "teamName": "Celta",
+                "text": null
+              },
+              {
+                "id": "56652024_2",
+                "type": "YELLOW_CARD",
+                "minute": 42,
+                "extraTime": null,
+                "playerName": "Ilaix Moriba",
                 "teamName": "Celta",
                 "text": null
               }
