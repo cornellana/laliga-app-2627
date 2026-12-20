@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T16:04:30Z",
+  "lastUpdated": "2026-12-20T16:19:21Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92772,6 +92772,15 @@
                 "playerName": "Marcos Llorente",
                 "teamName": "Atlético",
                 "text": null
+              },
+              {
+                "id": "56653440_9",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Marcos Alonso",
+                "teamName": "Celta",
+                "text": "Carl Starfelt because of an injury"
               }
             ]
           }
