@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T20:02:59Z",
+  "lastUpdated": "2026-12-20T20:04:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93961,7 +93961,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "2'",
+          "clock": "3'",
           "statusText": "First Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -94207,17 +94207,17 @@
                   "events": null
                 },
                 {
-                  "id": "285150",
-                  "jersey": 6,
-                  "name": "Eduardo Camavinga",
+                  "id": "265919",
+                  "jersey": 14,
+                  "name": "Aurélien Tchouaméni",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "265919",
-                  "jersey": 14,
-                  "name": "Aurélien Tchouaméni",
+                  "id": "285150",
+                  "jersey": 6,
+                  "name": "Eduardo Camavinga",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
