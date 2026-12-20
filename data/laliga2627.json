@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T13:30:29Z",
+  "lastUpdated": "2026-12-20T13:31:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91809,8 +91809,8 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "29'",
-          "statusText": "First Half",
+          "clock": "30'",
+          "statusText": "In Progress",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
           "details": {
@@ -92210,6 +92210,15 @@
                 "extraTime": null,
                 "playerName": "Óscar González",
                 "teamName": "Málaga",
+                "text": null
+              },
+              {
+                "id": "56633715_4",
+                "type": "YELLOW_CARD",
+                "minute": 29,
+                "extraTime": null,
+                "playerName": "Andrei Ratiu",
+                "teamName": "Rayo",
                 "text": null
               }
             ]
