@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T16:43:37Z",
+  "lastUpdated": "2026-12-20T16:44:43Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92378,8 +92378,8 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "70'",
-          "statusText": "In Progress",
+          "clock": "71'",
+          "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
           "details": {
@@ -92814,18 +92814,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 69,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Jonathan David",
                 "teamName": "Atlético",
-                "text": null
+                "text": "Arnau Ortiz"
               },
               {
                 "id": "56654852_15",
                 "type": "SUBSTITUTION",
                 "minute": 69,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Marc Pubill",
                 "teamName": "Atlético",
-                "text": null
+                "text": "Lee Kang-In"
               }
             ]
           }
