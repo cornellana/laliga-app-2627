@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:34:29Z",
+  "lastUpdated": "2026-12-20T21:35:35Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93961,7 +93961,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "76'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -94407,6 +94407,15 @@
                 "playerName": "Adama Traoré",
                 "teamName": "Deportivo",
                 "text": "Mario Soriano"
+              },
+              {
+                "id": "56671696_10",
+                "type": "SUBSTITUTION",
+                "minute": 76,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Deportivo",
+                "text": null
               }
             ]
           }
