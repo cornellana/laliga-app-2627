@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T20:20:31Z",
+  "lastUpdated": "2026-12-20T20:21:37Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93959,9 +93959,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "state": "in",
-          "clock": "20'",
+          "clock": "21'",
           "statusText": "First Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -94351,6 +94351,15 @@
                 "minute": 13,
                 "extraTime": null,
                 "playerName": "Eduardo Camavinga",
+                "teamName": "Real Madrid",
+                "text": null
+              },
+              {
+                "id": "56668296_2",
+                "type": "PENALTY",
+                "minute": 20,
+                "extraTime": null,
+                "playerName": "Kylian Mbappé",
                 "teamName": "Real Madrid",
                 "text": null
               }
@@ -97517,8 +97526,8 @@
     {
       "player": "Kylian Mbappé",
       "team": "Real Madrid",
-      "goals": 15,
-      "penalties": 4
+      "goals": 16,
+      "penalties": 5
     },
     {
       "player": "Yassir Zabiri",
