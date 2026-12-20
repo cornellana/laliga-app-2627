@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:28:58Z",
+  "lastUpdated": "2026-12-20T21:30:04Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93961,7 +93961,7 @@
           "done": false,
           "result": "0-2",
           "state": "in",
-          "clock": "70'",
+          "clock": "71'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -94389,6 +94389,24 @@
                 "playerName": "Kylian Mbappé",
                 "teamName": "Real Madrid",
                 "text": null
+              },
+              {
+                "id": "56671397_8",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": "Marc Casadó",
+                "teamName": "Deportivo",
+                "text": "Lorenzo Amatucci"
+              },
+              {
+                "id": "56671398_9",
+                "type": "SUBSTITUTION",
+                "minute": 70,
+                "extraTime": null,
+                "playerName": "Adama Traoré",
+                "teamName": "Deportivo",
+                "text": "Mario Soriano"
               }
             ]
           }
