@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:56:53Z",
+  "lastUpdated": "2026-12-20T18:57:59Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "69'",
+          "clock": "70'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93332,6 +93332,15 @@
                 "playerName": "Toni Martínez",
                 "teamName": "Alavés",
                 "text": null
+              },
+              {
+                "id": "56663884_10",
+                "type": "SUBSTITUTION",
+                "minute": 68,
+                "extraTime": null,
+                "playerName": "Miguel Rodríguez",
+                "teamName": "Alavés",
+                "text": "Toni Martínez"
               }
             ]
           }
@@ -93346,7 +93355,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "66'",
+          "clock": "67'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93767,6 +93776,24 @@
                 "playerName": "Karl Etta Eyong",
                 "teamName": "Levante",
                 "text": "Petar Ratkov"
+              },
+              {
+                "id": "56663910_13",
+                "type": "SUBSTITUTION",
+                "minute": 66,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Getafe",
+                "text": null
+              },
+              {
+                "id": "56663911_14",
+                "type": "SUBSTITUTION",
+                "minute": 66,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Getafe",
+                "text": null
               }
             ]
           }
