@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:21:20Z",
+  "lastUpdated": "2026-12-20T19:22:26Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "90'+3'",
+          "clock": "90'+4'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93413,6 +93413,15 @@
                 "playerName": "Mariano Díaz",
                 "teamName": "Alavés",
                 "text": "Lucas Boyé"
+              },
+              {
+                "id": "56665312_23",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 2,
+                "playerName": "Ezequiel Ponce",
+                "teamName": "Elche",
+                "text": null
               }
             ]
           }
@@ -93425,9 +93434,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "90'",
+          "clock": "90'+2'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93893,6 +93902,15 @@
                 "playerName": "Francho Serrano",
                 "teamName": "Getafe",
                 "text": "Mario Martín because of an injury"
+              },
+              {
+                "id": "56665348_20",
+                "type": "PENALTY",
+                "minute": 90,
+                "extraTime": 1,
+                "playerName": "Enes Ünal",
+                "teamName": "Getafe",
+                "text": null
               }
             ]
           }
@@ -97317,6 +97335,12 @@
       "penalties": null
     },
     {
+      "player": "Enes Ünal",
+      "team": "Getafe",
+      "goals": 3,
+      "penalties": 1
+    },
+    {
       "player": "Ferran Jutglà",
       "team": "Celta",
       "goals": 3,
@@ -97511,12 +97535,6 @@
     {
       "player": "Dani Requena",
       "team": "Levante",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Enes Ünal",
-      "team": "Getafe",
       "goals": 2,
       "penalties": null
     },
