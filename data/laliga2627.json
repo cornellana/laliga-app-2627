@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:47:59Z",
+  "lastUpdated": "2026-12-20T18:49:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92892,9 +92892,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "1-0",
           "state": "in",
-          "clock": "59'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93287,6 +93287,15 @@
                 "playerName": "Ángel Pérez",
                 "teamName": "Alavés",
                 "text": null
+              },
+              {
+                "id": "56663435_5",
+                "type": "GOAL",
+                "minute": 59,
+                "extraTime": null,
+                "playerName": "Toni Martínez",
+                "teamName": "Alavés",
+                "text": null
               }
             ]
           }
@@ -93301,7 +93310,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "57'",
+          "clock": "58'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -96969,6 +96978,12 @@
       "penalties": null
     },
     {
+      "player": "Toni Martínez",
+      "team": "Alavés",
+      "goals": 6,
+      "penalties": 3
+    },
+    {
       "player": "Abde Ezzalzouli",
       "team": "Betis",
       "goals": 5,
@@ -97021,12 +97036,6 @@
       "team": "Levante",
       "goals": 5,
       "penalties": null
-    },
-    {
-      "player": "Toni Martínez",
-      "team": "Alavés",
-      "goals": 5,
-      "penalties": 3
     },
     {
       "player": "Carlos Espí",
