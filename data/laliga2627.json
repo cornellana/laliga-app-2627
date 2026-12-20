@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:59:05Z",
+  "lastUpdated": "2026-12-20T19:00:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92892,9 +92892,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "1-0",
+          "result": "2-0",
           "state": "in",
-          "clock": "71'",
+          "clock": "72'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93343,7 +93343,16 @@
                 "text": "Toni Martínez"
               },
               {
-                "id": "56663956_11",
+                "id": "56663961_11",
+                "type": "SUBSTITUTION",
+                "minute": 69,
+                "extraTime": null,
+                "playerName": "Carles Aleñá",
+                "teamName": "Alavés",
+                "text": "Denis Suárez"
+              },
+              {
+                "id": "56663956_12",
                 "type": "YELLOW_CARD",
                 "minute": 69,
                 "extraTime": null,
@@ -93364,7 +93373,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
