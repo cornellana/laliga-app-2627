@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T14:12:44Z",
+  "lastUpdated": "2026-12-20T14:13:49Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91807,9 +91807,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "2-1",
+          "result": "3-1",
           "state": "in",
-          "clock": "52'",
+          "clock": "53'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -92254,6 +92254,15 @@
                 "minute": 50,
                 "extraTime": null,
                 "playerName": "Adrià Pedrosa",
+                "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56637163_11",
+                "type": "GOAL",
+                "minute": 52,
+                "extraTime": null,
+                "playerName": "Jorge de Frutos",
                 "teamName": "Rayo",
                 "text": null
               }
@@ -95614,6 +95623,12 @@
       "penalties": null
     },
     {
+      "player": "Jorge de Frutos",
+      "team": "Rayo",
+      "goals": 5,
+      "penalties": null
+    },
+    {
       "player": "Jude Bellingham",
       "team": "Real Madrid",
       "goals": 5,
@@ -95646,12 +95661,6 @@
     {
       "player": "Iván Romero",
       "team": "Levante",
-      "goals": 4,
-      "penalties": null
-    },
-    {
-      "player": "Jorge de Frutos",
-      "team": "Rayo",
       "goals": 4,
       "penalties": null
     },
