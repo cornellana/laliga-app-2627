@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T15:25:54Z",
+  "lastUpdated": "2026-12-20T15:27:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92378,7 +92378,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "11'",
+          "clock": "12'",
           "statusText": "First Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -92573,7 +92573,7 @@
               ]
             },
             "awayLineup": {
-              "formation": "4-3-3",
+              "formation": "4-5-1",
               "players": [
                 {
                   "id": "149622",
@@ -92616,18 +92616,10 @@
                   "events": null
                 },
                 {
-                  "id": "140791",
-                  "jersey": 6,
-                  "name": "Koke",
-                  "position": "CM",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
                   "id": "290802",
                   "jersey": 5,
                   "name": "Johnny Cardoso",
-                  "position": "LM",
+                  "position": "CM-L",
                   "isStarter": true,
                   "events": null
                 },
@@ -92635,6 +92627,30 @@
                   "id": "336634",
                   "jersey": 8,
                   "name": "Pablo Barrios",
+                  "position": "CM-R",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "140791",
+                  "jersey": 6,
+                  "name": "Koke",
+                  "position": "AM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "328289",
+                  "jersey": 16,
+                  "name": "Arnau Ortiz",
+                  "position": "LM",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "323838",
+                  "jersey": 20,
+                  "name": "Giuliano Simeone",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
@@ -92644,22 +92660,6 @@
                   "jersey": 7,
                   "name": "Lee Kang-In",
                   "position": "F",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "328289",
-                  "jersey": 16,
-                  "name": "Arnau Ortiz",
-                  "position": "LF",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "323838",
-                  "jersey": 20,
-                  "name": "Giuliano Simeone",
-                  "position": "RF",
                   "isStarter": true,
                   "events": null
                 },
