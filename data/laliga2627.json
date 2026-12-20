@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T14:25:56Z",
+  "lastUpdated": "2026-12-20T14:27:02Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91809,8 +91809,8 @@
           "done": false,
           "result": "3-1",
           "state": "in",
-          "clock": "65'",
-          "statusText": "Second Half",
+          "clock": "67'",
+          "statusText": "In Progress",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
           "details": {
@@ -92265,6 +92265,15 @@
                 "playerName": "Jorge de Frutos",
                 "teamName": "Rayo",
                 "text": null
+              },
+              {
+                "id": "56639382_12",
+                "type": "SUBSTITUTION",
+                "minute": 66,
+                "extraTime": null,
+                "playerName": "Randy Nteka",
+                "teamName": "Rayo",
+                "text": "Sergio Camello"
               }
             ]
           }
