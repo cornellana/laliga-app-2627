@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:03:46Z",
+  "lastUpdated": "2026-12-20T21:04:52Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93961,8 +93961,8 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "45'+1'",
-          "statusText": "Halftime",
+          "clock": "46'",
+          "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
           "details": {
@@ -94368,9 +94368,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 45,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Bernardo Silva",
                 "teamName": "Real Madrid",
-                "text": null
+                "text": "Eduardo Camavinga"
               }
             ]
           }
