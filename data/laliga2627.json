@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:17:29Z",
+  "lastUpdated": "2026-12-20T18:18:35Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "45'+1'",
+          "clock": "45'+2'",
           "statusText": "First Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93278,6 +93278,15 @@
                 "playerName": "Kevin Lomónaco",
                 "teamName": "Elche",
                 "text": "Pedro Bigas"
+              },
+              {
+                "id": "56661603_2",
+                "type": "YELLOW_CARD",
+                "minute": 44,
+                "extraTime": null,
+                "playerName": "Ángel Pérez",
+                "teamName": "Alavés",
+                "text": null
               }
             ]
           }
@@ -93292,7 +93301,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "45'+1'",
+          "clock": "45'+2'",
           "statusText": "First Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
