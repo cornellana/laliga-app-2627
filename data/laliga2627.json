@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T20:45:44Z",
+  "lastUpdated": "2026-12-20T20:46:50Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93961,8 +93961,8 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "45'",
-          "statusText": "First Half",
+          "clock": "45'+1'",
+          "statusText": "Halftime",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
           "details": {
