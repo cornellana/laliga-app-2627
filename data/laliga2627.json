@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T16:32:36Z",
+  "lastUpdated": "2026-12-20T16:33:43Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92378,7 +92378,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -92790,6 +92790,15 @@
                 "playerName": "Andrés Antañón",
                 "teamName": "Celta",
                 "text": "Hugo Burcio"
+              },
+              {
+                "id": "56654175_12",
+                "type": "SUBSTITUTION",
+                "minute": 58,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Celta",
+                "text": null
               }
             ]
           }
