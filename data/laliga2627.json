@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T16:56:48Z",
+  "lastUpdated": "2026-12-20T16:57:54Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92378,7 +92378,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "83'",
+          "clock": "84'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -92853,6 +92853,15 @@
                 "playerName": "Williot Swedberg",
                 "teamName": "Celta",
                 "text": "Ilaix Moriba"
+              },
+              {
+                "id": "56655799_19",
+                "type": "SUBSTITUTION",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": "Robin Le Normand",
+                "teamName": "Atlético",
+                "text": "Cristian Romero"
               }
             ]
           }
