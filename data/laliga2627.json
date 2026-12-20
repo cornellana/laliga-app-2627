@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T13:50:17Z",
+  "lastUpdated": "2026-12-20T14:06:09Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92238,6 +92238,15 @@
                 "playerName": "Rafa Rodríguez",
                 "teamName": "Málaga",
                 "text": null
+              },
+              {
+                "id": "56636141_8",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Álex Pastor",
+                "teamName": "Málaga",
+                "text": "Fernando Calero"
               }
             ]
           }
