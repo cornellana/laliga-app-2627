@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T17:58:34Z",
+  "lastUpdated": "2026-12-20T17:59:41Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "27'",
+          "clock": "28'",
           "statusText": "First Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93282,7 +93282,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "27'",
+          "clock": "28'",
           "statusText": "First Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93656,6 +93656,15 @@
                 "minute": 2,
                 "extraTime": null,
                 "playerName": "Johan Mojica",
+                "teamName": "Getafe",
+                "text": null
+              },
+              {
+                "id": "56660005_2",
+                "type": "YELLOW_CARD",
+                "minute": 26,
+                "extraTime": null,
+                "playerName": "Dani Carvajal",
                 "teamName": "Getafe",
                 "text": null
               }
