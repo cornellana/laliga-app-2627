@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T14:55:47Z",
+  "lastUpdated": "2026-12-20T14:56:54Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91806,11 +91806,11 @@
           "away": "Málaga",
           "jornada": 17,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "3-2",
-          "state": "in",
-          "clock": "90'+5'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
           "details": {
