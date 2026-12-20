@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:23:32Z",
+  "lastUpdated": "2026-12-20T19:24:38Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93436,7 +93436,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "90'+3'",
+          "clock": "90'+4'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93910,6 +93910,15 @@
                 "extraTime": 1,
                 "playerName": "Enes Ünal",
                 "teamName": "Getafe",
+                "text": null
+              },
+              {
+                "id": "56665405_21",
+                "type": "RED_CARD",
+                "minute": 90,
+                "extraTime": 2,
+                "playerName": "Nacho Pérez",
+                "teamName": "Levante",
                 "text": null
               }
             ]
