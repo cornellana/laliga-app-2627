@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:00:12Z",
+  "lastUpdated": "2026-12-20T19:01:18Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "2-0",
           "state": "in",
-          "clock": "72'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93359,6 +93359,15 @@
                 "playerName": "Abde Rebbach",
                 "teamName": "Alavés",
                 "text": null
+              },
+              {
+                "id": "56663984_13",
+                "type": "GOAL",
+                "minute": 71,
+                "extraTime": null,
+                "playerName": "Lucas Boyé",
+                "teamName": "Alavés",
+                "text": null
               }
             ]
           }
@@ -93373,7 +93382,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "69'",
+          "clock": "70'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -97046,7 +97055,7 @@
     {
       "player": "Lucas Boyé",
       "team": "Alavés",
-      "goals": 7,
+      "goals": 8,
       "penalties": 2
     },
     {
