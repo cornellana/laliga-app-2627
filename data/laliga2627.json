@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T13:06:20Z",
+  "lastUpdated": "2026-12-20T13:07:25Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91809,7 +91809,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "5'",
+          "clock": "6'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -92190,7 +92190,7 @@
                 "type": "GOAL",
                 "minute": 3,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Adrián Niño",
                 "teamName": "Málaga",
                 "text": null
               }
@@ -95455,6 +95455,12 @@
       "penalties": null
     },
     {
+      "player": "Adrián Niño",
+      "team": "Málaga",
+      "goals": 8,
+      "penalties": null
+    },
+    {
       "player": "Alejandro Grimaldo",
       "team": "Atlético",
       "goals": 8,
@@ -95465,12 +95471,6 @@
       "team": "Villarreal",
       "goals": 8,
       "penalties": 2
-    },
-    {
-      "player": "Adrián Niño",
-      "team": "Málaga",
-      "goals": 7,
-      "penalties": null
     },
     {
       "player": "Lucas Boyé",
