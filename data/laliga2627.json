@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T16:55:42Z",
+  "lastUpdated": "2026-12-20T16:56:48Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92378,7 +92378,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -92844,6 +92844,15 @@
                 "playerName": "Dávid Hancko",
                 "teamName": "Atlético",
                 "text": null
+              },
+              {
+                "id": "56655698_18",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Williot Swedberg",
+                "teamName": "Celta",
+                "text": "Ilaix Moriba"
               }
             ]
           }
