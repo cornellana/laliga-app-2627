@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:52:19Z",
+  "lastUpdated": "2026-12-20T21:53:26Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93958,11 +93958,11 @@
           "away": "Real Madrid",
           "jornada": 17,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "0-3",
-          "state": "in",
-          "clock": "90'+4'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Riazor",
           "venueCity": "La Coruña",
           "details": {
