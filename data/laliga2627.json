@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:23:28Z",
+  "lastUpdated": "2026-12-20T21:24:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93961,7 +93961,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "65'",
+          "clock": "66'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -94377,9 +94377,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 63,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Luismi Cruz",
                 "teamName": "Deportivo",
-                "text": null
+                "text": "David Mella"
               }
             ]
           }
