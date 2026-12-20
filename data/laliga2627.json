@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T16:20:27Z",
+  "lastUpdated": "2026-12-20T16:21:34Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92378,7 +92378,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "47'",
+          "clock": "48'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -92781,6 +92781,15 @@
                 "playerName": "Marcos Alonso",
                 "teamName": "Celta",
                 "text": "Carl Starfelt because of an injury"
+              },
+              {
+                "id": "56653598_10",
+                "type": "SUBSTITUTION",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Andrés Antañón",
+                "teamName": "Celta",
+                "text": "Hugo Burcio"
               }
             ]
           }
