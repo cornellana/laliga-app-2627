@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T14:28:08Z",
+  "lastUpdated": "2026-12-20T14:29:14Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91809,7 +91809,7 @@
           "done": false,
           "result": "3-1",
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -92280,27 +92280,27 @@
                 "type": "SUBSTITUTION",
                 "minute": 66,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Gnangoro",
                 "teamName": "Rayo",
-                "text": null
+                "text": "Unai López"
               },
               {
                 "id": "56639521_14",
                 "type": "SUBSTITUTION",
                 "minute": 66,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Izan Merino",
                 "teamName": "Málaga",
-                "text": null
+                "text": "Rafa Rodríguez"
               },
               {
                 "id": "56639522_15",
                 "type": "SUBSTITUTION",
                 "minute": 66,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Juan Cruz",
                 "teamName": "Málaga",
-                "text": null
+                "text": "Joaquín Muñoz"
               }
             ]
           }
