@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:53:33Z",
+  "lastUpdated": "2026-12-20T18:54:40Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "66'",
+          "clock": "67'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93296,6 +93296,24 @@
                 "playerName": "Toni Martínez",
                 "teamName": "Alavés",
                 "text": null
+              },
+              {
+                "id": "56663728_6",
+                "type": "SUBSTITUTION",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": "Grady Diangana",
+                "teamName": "Elche",
+                "text": "Javi Morcillo"
+              },
+              {
+                "id": "56663729_7",
+                "type": "SUBSTITUTION",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": "Abiel Osorio",
+                "teamName": "Elche",
+                "text": "Fer Niño"
               }
             ]
           }
@@ -93310,7 +93328,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "62'",
+          "clock": "63'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93728,9 +93746,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 62,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Karl Etta Eyong",
                 "teamName": "Levante",
-                "text": null
+                "text": "Petar Ratkov"
               }
             ]
           }
