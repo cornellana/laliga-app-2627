@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:43:21Z",
+  "lastUpdated": "2026-12-20T21:44:29Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93961,7 +93961,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "85'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -94443,6 +94443,15 @@
                 "playerName": "Vinícius Júnior",
                 "teamName": "Real Madrid",
                 "text": "Arda Güler"
+              },
+              {
+                "id": "56672021_14",
+                "type": "YELLOW_CARD",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": "Miguel Loureiro",
+                "teamName": "Deportivo",
+                "text": null
               }
             ]
           }
