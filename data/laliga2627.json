@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T16:57:54Z",
+  "lastUpdated": "2026-12-20T16:59:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92376,9 +92376,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "0-2",
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -92862,6 +92862,15 @@
                 "playerName": "Robin Le Normand",
                 "teamName": "Atlético",
                 "text": "Cristian Romero"
+              },
+              {
+                "id": "56655931_20",
+                "type": "GOAL",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": "Dávid Hancko",
+                "teamName": "Atlético",
+                "text": null
               }
             ]
           }
@@ -96788,6 +96797,12 @@
     {
       "player": "Diego Villares",
       "team": "Deportivo",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Dávid Hancko",
+      "team": "Atlético",
       "goals": 1,
       "penalties": null
     },
