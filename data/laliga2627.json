@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T16:42:31Z",
+  "lastUpdated": "2026-12-20T16:43:37Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92378,8 +92378,8 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "69'",
-          "statusText": "Second Half",
+          "clock": "70'",
+          "statusText": "In Progress",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
           "details": {
@@ -92799,6 +92799,33 @@
                 "playerName": "Ferran Jutglà",
                 "teamName": "Celta",
                 "text": "Hugo Álvarez"
+              },
+              {
+                "id": "56654785_13",
+                "type": "SUBSTITUTION",
+                "minute": 68,
+                "extraTime": null,
+                "playerName": "Jones El Abdellaoui",
+                "teamName": "Celta",
+                "text": "Javi Rueda"
+              },
+              {
+                "id": "56654851_14",
+                "type": "SUBSTITUTION",
+                "minute": 69,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "56654852_15",
+                "type": "SUBSTITUTION",
+                "minute": 69,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Atlético",
+                "text": null
               }
             ]
           }
