@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:52:27Z",
+  "lastUpdated": "2026-12-20T18:53:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "64'",
+          "clock": "66'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93310,7 +93310,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "61'",
+          "clock": "62'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93720,6 +93720,15 @@
                 "minute": 59,
                 "extraTime": null,
                 "playerName": "Iván Romero",
+                "teamName": "Levante",
+                "text": null
+              },
+              {
+                "id": "56663705_12",
+                "type": "SUBSTITUTION",
+                "minute": 62,
+                "extraTime": null,
+                "playerName": null,
                 "teamName": "Levante",
                 "text": null
               }
