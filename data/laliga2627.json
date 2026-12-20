@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:42:14Z",
+  "lastUpdated": "2026-12-20T21:43:21Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93961,7 +93961,7 @@
           "done": false,
           "result": "0-3",
           "state": "in",
-          "clock": "83'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -94440,9 +94440,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 81,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Vinícius Júnior",
                 "teamName": "Real Madrid",
-                "text": null
+                "text": "Arda Güler"
               }
             ]
           }
