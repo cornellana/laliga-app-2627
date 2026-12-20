@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T13:40:23Z",
+  "lastUpdated": "2026-12-20T13:41:29Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -91809,7 +91809,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "39'",
+          "clock": "40'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -92228,6 +92228,15 @@
                 "extraTime": null,
                 "playerName": "Mujaid Sadick",
                 "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56634242_6",
+                "type": "YELLOW_CARD",
+                "minute": 38,
+                "extraTime": null,
+                "playerName": "Rafa Rodríguez",
+                "teamName": "Málaga",
                 "text": null
               }
             ]
