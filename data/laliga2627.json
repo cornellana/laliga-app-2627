@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:22:26Z",
+  "lastUpdated": "2026-12-20T19:23:32Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92891,11 +92891,11 @@
           "away": "Elche",
           "jornada": 17,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "2-0",
-          "state": "in",
-          "clock": "90'+4'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
           "details": {
@@ -93436,7 +93436,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "90'+2'",
+          "clock": "90'+3'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
