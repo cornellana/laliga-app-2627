@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:29:01Z",
+  "lastUpdated": "2026-12-20T19:30:07Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93436,7 +93436,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "90'+8'",
+          "clock": "90'+9'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
@@ -93937,6 +93937,15 @@
                 "extraTime": 6,
                 "playerName": "Yanis Musuayi",
                 "teamName": "Levante",
+                "text": null
+              },
+              {
+                "id": "56665673_28",
+                "type": "YELLOW_CARD",
+                "minute": 90,
+                "extraTime": 7,
+                "playerName": "Ramón Terrats",
+                "teamName": "Getafe",
                 "text": null
               }
             ]
