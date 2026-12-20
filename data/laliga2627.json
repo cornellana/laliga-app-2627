@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:24:34Z",
+  "lastUpdated": "2026-12-20T21:25:40Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -93959,9 +93959,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "0-1",
+          "result": "0-2",
           "state": "in",
-          "clock": "66'",
+          "clock": "67'",
           "statusText": "Second Half",
           "stadium": "Riazor",
           "venueCity": "La Coruña",
@@ -94380,6 +94380,15 @@
                 "playerName": "Luismi Cruz",
                 "teamName": "Deportivo",
                 "text": "David Mella"
+              },
+              {
+                "id": "56671266_7",
+                "type": "GOAL",
+                "minute": 65,
+                "extraTime": null,
+                "playerName": "Kylian Mbappé",
+                "teamName": "Real Madrid",
+                "text": null
               }
             ]
           }
@@ -97544,7 +97553,7 @@
     {
       "player": "Kylian Mbappé",
       "team": "Real Madrid",
-      "goals": 16,
+      "goals": 17,
       "penalties": 5
     },
     {
