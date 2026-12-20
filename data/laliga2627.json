@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T18:54:40Z",
+  "lastUpdated": "2026-12-20T18:55:46Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92894,7 +92894,7 @@
           "done": false,
           "result": "1-0",
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "Mendizorrotza",
           "venueCity": "Vitoria-Gasteiz",
@@ -93314,6 +93314,24 @@
                 "playerName": "Abiel Osorio",
                 "teamName": "Elche",
                 "text": "Fer Niño"
+              },
+              {
+                "id": "56663788_8",
+                "type": "YELLOW_CARD",
+                "minute": 66,
+                "extraTime": null,
+                "playerName": "Nahuel Tenaglia",
+                "teamName": "Alavés",
+                "text": null
+              },
+              {
+                "id": "56663796_9",
+                "type": "YELLOW_CARD",
+                "minute": 66,
+                "extraTime": null,
+                "playerName": "Toni Martínez",
+                "teamName": "Alavés",
+                "text": null
               }
             ]
           }
@@ -93328,7 +93346,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "63'",
+          "clock": "64'",
           "statusText": "Second Half",
           "stadium": "Estadio Coliseum",
           "venueCity": "Getafe",
