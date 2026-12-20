@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T15:47:55Z",
+  "lastUpdated": "2026-12-20T15:49:00Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -92378,7 +92378,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "33'",
+          "clock": "34'",
           "statusText": "First Half",
           "stadium": "Balaidos",
           "venueCity": "Vigo",
@@ -92745,7 +92745,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56650809_1",
+                "type": "YELLOW_CARD",
+                "minute": 33,
+                "extraTime": null,
+                "playerName": "Hugo Burcio",
+                "teamName": "Celta",
+                "text": null
+              }
+            ]
           }
         },
         {
