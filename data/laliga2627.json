@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T21:30:04Z",
+  "lastUpdated": "2026-12-21T21:31:12Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -94526,7 +94526,7 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "67'",
+          "clock": "68'",
           "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -94997,7 +94997,7 @@
                 "type": "GOAL",
                 "minute": 66,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Nico Williams",
                 "teamName": "Athletic",
                 "text": null
               }
@@ -98326,6 +98326,12 @@
       "penalties": 1
     },
     {
+      "player": "Nico Williams",
+      "team": "Athletic",
+      "goals": 4,
+      "penalties": null
+    },
+    {
       "player": "Orri Óskarsson",
       "team": "R. Sociedad",
       "goals": 4,
@@ -98436,12 +98442,6 @@
     {
       "player": "Martín Satriano",
       "team": "Getafe",
-      "goals": 3,
-      "penalties": null
-    },
-    {
-      "player": "Nico Williams",
-      "team": "Athletic",
       "goals": 3,
       "penalties": null
     },
