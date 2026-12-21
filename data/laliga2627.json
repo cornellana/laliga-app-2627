@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T21:45:40Z",
+  "lastUpdated": "2026-12-21T21:46:48Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -94526,7 +94526,7 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "82'",
+          "clock": "83'",
           "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -95036,6 +95036,15 @@
                 "playerName": "Alejandro Rego",
                 "teamName": "Athletic",
                 "text": "Peio Canales"
+              },
+              {
+                "id": "56679141_40",
+                "type": "SUBSTITUTION",
+                "minute": 81,
+                "extraTime": null,
+                "playerName": "Fran García",
+                "teamName": "Betis",
+                "text": "Junior Firpo"
               }
             ]
           }
