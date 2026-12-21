@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T20:29:28Z",
+  "lastUpdated": "2026-12-21T20:30:35Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -94526,7 +94526,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "28'",
+          "clock": "29'",
           "statusText": "First Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -94909,6 +94909,15 @@
                 "extraTime": null,
                 "playerName": "Nelson Deossa",
                 "teamName": "Betis",
+                "text": null
+              },
+              {
+                "id": "56676596_6",
+                "type": "SUBSTITUTION",
+                "minute": 27,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Athletic",
                 "text": null
               }
             ]
