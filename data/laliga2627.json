@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T21:28:57Z",
+  "lastUpdated": "2026-12-21T21:30:04Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -94524,10 +94524,10 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "2-1",
           "state": "in",
-          "clock": "66'",
-          "statusText": "In Progress",
+          "clock": "67'",
+          "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
           "details": {
@@ -94991,6 +94991,15 @@
                 "playerName": "José Antonio Morante",
                 "teamName": "Betis",
                 "text": "Héctor Bellerín because of an injury"
+              },
+              {
+                "id": "56678565_35",
+                "type": "GOAL",
+                "minute": 66,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Athletic",
+                "text": null
               }
             ]
           }
