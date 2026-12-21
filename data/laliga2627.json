@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T21:14:23Z",
+  "lastUpdated": "2026-12-21T21:15:31Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -94526,7 +94526,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "51'",
+          "clock": "52'",
           "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -94945,6 +94945,15 @@
                 "extraTime": null,
                 "playerName": "Robert Navarro",
                 "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56678063_18",
+                "type": "YELLOW_CARD",
+                "minute": 51,
+                "extraTime": null,
+                "playerName": "Junior Firpo",
+                "teamName": "Betis",
                 "text": null
               }
             ]
