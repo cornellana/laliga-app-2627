@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T21:36:45Z",
+  "lastUpdated": "2026-12-21T21:37:52Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -94526,7 +94526,7 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "74'",
+          "clock": "75'",
           "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -95000,6 +95000,24 @@
                 "playerName": "Nico Williams",
                 "teamName": "Athletic",
                 "text": null
+              },
+              {
+                "id": "56678843_36",
+                "type": "SUBSTITUTION",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": "Rodrigo Riquelme",
+                "teamName": "Betis",
+                "text": "Abde Ezzalzouli"
+              },
+              {
+                "id": "56678844_37",
+                "type": "SUBSTITUTION",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": "Troy Parrott",
+                "teamName": "Betis",
+                "text": "Cucho Hernández"
               }
             ]
           }
