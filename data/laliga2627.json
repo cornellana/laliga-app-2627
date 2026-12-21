@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T20:11:36Z",
+  "lastUpdated": "2026-12-21T20:12:43Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -94524,9 +94524,9 @@
           "jornada": 17,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "state": "in",
-          "clock": "9'",
+          "clock": "10'",
           "statusText": "First Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -94901,7 +94901,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56675738_1",
+                "type": "GOAL",
+                "minute": 10,
+                "extraTime": null,
+                "playerName": "Nelson Deossa",
+                "teamName": "Betis",
+                "text": null
+              }
+            ]
           }
         }
       ]
@@ -98550,6 +98560,12 @@
       "penalties": null
     },
     {
+      "player": "Nelson Deossa",
+      "team": "Betis",
+      "goals": 2,
+      "penalties": null
+    },
+    {
       "player": "Pepelu",
       "team": "Valencia",
       "goals": 2,
@@ -99067,12 +99083,6 @@
     },
     {
       "player": "Natan",
-      "team": "Betis",
-      "goals": 1,
-      "penalties": null
-    },
-    {
-      "player": "Nelson Deossa",
       "team": "Betis",
       "goals": 1,
       "penalties": null
