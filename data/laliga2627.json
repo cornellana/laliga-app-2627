@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T21:44:33Z",
+  "lastUpdated": "2026-12-21T21:45:40Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -94526,7 +94526,7 @@
           "done": false,
           "result": "2-1",
           "state": "in",
-          "clock": "81'",
+          "clock": "82'",
           "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -95018,6 +95018,24 @@
                 "playerName": "Troy Parrott",
                 "teamName": "Betis",
                 "text": "Cucho Hernández"
+              },
+              {
+                "id": "56679099_38",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Mikel Jauregizar",
+                "teamName": "Athletic",
+                "text": "Robert Navarro"
+              },
+              {
+                "id": "56679100_39",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": "Alejandro Rego",
+                "teamName": "Athletic",
+                "text": "Peio Canales"
               }
             ]
           }
