@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T22:02:21Z",
+  "lastUpdated": "2026-12-21T22:03:28Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -94523,11 +94523,11 @@
           "away": "Betis",
           "jornada": 17,
           "tv": null,
-          "done": false,
+          "done": true,
           "result": "2-1",
-          "state": "in",
-          "clock": "90'+9'",
-          "statusText": "Second Half",
+          "state": "post",
+          "clock": null,
+          "statusText": null,
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
           "details": {
