@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T20:51:43Z",
+  "lastUpdated": "2026-12-21T20:52:50Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -94526,7 +94526,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "45'+5'",
+          "clock": "45'+6'",
           "statusText": "First Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -94926,6 +94926,15 @@
                 "minute": 44,
                 "extraTime": null,
                 "playerName": "Iñaki Williams",
+                "teamName": "Athletic",
+                "text": null
+              },
+              {
+                "id": "56677448_14",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": 4,
+                "playerName": "Aymeric Laporte",
                 "teamName": "Athletic",
                 "text": null
               }
