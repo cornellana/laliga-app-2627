@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T20:47:16Z",
+  "lastUpdated": "2026-12-21T20:48:22Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -94526,7 +94526,7 @@
           "done": false,
           "result": "0-1",
           "state": "in",
-          "clock": "45'",
+          "clock": "45'+1'",
           "statusText": "First Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -94921,9 +94921,9 @@
                 "text": "Iñigo Ruiz de Galarreta because of an injury"
               },
               {
-                "id": "56677246_7",
-                "type": "YELLOW_CARD",
-                "minute": 42,
+                "id": "56677265_12",
+                "type": "RED_CARD",
+                "minute": 44,
                 "extraTime": null,
                 "playerName": "Iñaki Williams",
                 "teamName": "Athletic",
