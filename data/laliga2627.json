@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T21:26:43Z",
+  "lastUpdated": "2026-12-21T21:27:50Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -94526,7 +94526,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "63'",
+          "clock": "65'",
           "statusText": "Second Half",
           "stadium": "San Mamés",
           "venueCity": "Bilbao",
@@ -94973,6 +94973,24 @@
                 "playerName": "Jesús Areso",
                 "teamName": "Athletic",
                 "text": "Hugo Rincón"
+              },
+              {
+                "id": "56678442_33",
+                "type": "SUBSTITUTION",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "Álvaro Fidalgo",
+                "teamName": "Betis",
+                "text": "Isco"
+              },
+              {
+                "id": "56678443_34",
+                "type": "SUBSTITUTION",
+                "minute": 61,
+                "extraTime": null,
+                "playerName": "José Antonio Morante",
+                "teamName": "Betis",
+                "text": "Héctor Bellerín because of an injury"
               }
             ]
           }
