@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T22:03:28Z",
+  "lastUpdated": "2026-12-22T11:28:05Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95306,22 +95306,6 @@
           "details": null
         },
         {
-          "id": "401882737",
-          "time": "18:30",
-          "home": "Valencia",
-          "away": "Málaga",
-          "jornada": 19,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Mestalla Stadium",
-          "venueCity": "Manises",
-          "details": null
-        },
-        {
           "id": "401882739",
           "time": "21:00",
           "home": "Real Madrid",
@@ -95373,6 +95357,22 @@
           "statusText": null,
           "stadium": "RCDE Stadium",
           "venueCity": "Barcelona",
+          "details": null
+        },
+        {
+          "id": "401882737",
+          "time": "16:15",
+          "home": "Valencia",
+          "away": "Málaga",
+          "jornada": 19,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "Mestalla Stadium",
+          "venueCity": "Manises",
           "details": null
         },
         {
