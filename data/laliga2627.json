@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T11:28:05Z",
+  "lastUpdated": "2026-12-29T13:56:21Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95432,73 +95432,9 @@
       ]
     },
     {
-      "date": "2027-01-17",
+      "date": "2027-01-15",
       "jornada": 20,
       "games": [
-        {
-          "id": "401882736",
-          "time": "21:00",
-          "home": "Atlético",
-          "away": "R. Sociedad",
-          "jornada": 20,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Riyadh Air Metropolitano",
-          "venueCity": "Madrid",
-          "details": null
-        },
-        {
-          "id": "401882733",
-          "time": "21:00",
-          "home": "FC Barcelona",
-          "away": "Elche",
-          "jornada": 20,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Spotify Camp Nou",
-          "venueCity": "Barcelona",
-          "details": null
-        },
-        {
-          "id": "401882734",
-          "time": "21:00",
-          "home": "Celta",
-          "away": "Valencia",
-          "jornada": 20,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Balaidos",
-          "venueCity": "Vigo",
-          "details": null
-        },
-        {
-          "id": "401882732",
-          "time": "21:00",
-          "home": "Getafe",
-          "away": "Athletic",
-          "jornada": 20,
-          "tv": null,
-          "done": false,
-          "result": null,
-          "state": "pre",
-          "clock": null,
-          "statusText": null,
-          "stadium": "Estadio Coliseum",
-          "venueCity": "Getafe",
-          "details": null
-        },
         {
           "id": "401882731",
           "time": "21:00",
@@ -95513,6 +95449,60 @@
           "statusText": null,
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
+          "details": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-16",
+      "jornada": 20,
+      "games": [
+        {
+          "id": "401882727",
+          "time": "14:00",
+          "home": "Villarreal",
+          "away": "Alavés",
+          "jornada": 20,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "Estadio de la Cerámica",
+          "venueCity": "Villarreal",
+          "details": null
+        },
+        {
+          "id": "401882736",
+          "time": "16:15",
+          "home": "Atlético",
+          "away": "R. Sociedad",
+          "jornada": 20,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "Riyadh Air Metropolitano",
+          "venueCity": "Madrid",
+          "details": null
+        },
+        {
+          "id": "401882735",
+          "time": "18:30",
+          "home": "Betis",
+          "away": "Deportivo",
+          "jornada": 20,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "Estadio La Cartuja",
+          "venueCity": "Sevilla",
           "details": null
         },
         {
@@ -95530,12 +95520,18 @@
           "stadium": "La Rosaleda",
           "venueCity": "Malaga",
           "details": null
-        },
+        }
+      ]
+    },
+    {
+      "date": "2027-01-17",
+      "jornada": 20,
+      "games": [
         {
-          "id": "401882729",
-          "time": "21:00",
-          "home": "Racing",
-          "away": "Osasuna",
+          "id": "401882732",
+          "time": "14:00",
+          "home": "Getafe",
+          "away": "Athletic",
           "jornada": 20,
           "tv": null,
           "done": false,
@@ -95543,13 +95539,29 @@
           "state": "pre",
           "clock": null,
           "statusText": null,
-          "stadium": "El Sardineros",
-          "venueCity": "Santander",
+          "stadium": "Estadio Coliseum",
+          "venueCity": "Getafe",
+          "details": null
+        },
+        {
+          "id": "401882733",
+          "time": "16:15",
+          "home": "FC Barcelona",
+          "away": "Elche",
+          "jornada": 20,
+          "tv": null,
+          "done": false,
+          "result": null,
+          "state": "pre",
+          "clock": null,
+          "statusText": null,
+          "stadium": "Spotify Camp Nou",
+          "venueCity": "Barcelona",
           "details": null
         },
         {
           "id": "401882728",
-          "time": "21:00",
+          "time": "18:30",
           "home": "Rayo",
           "away": "Sevilla",
           "jornada": 20,
@@ -95564,10 +95576,10 @@
           "details": null
         },
         {
-          "id": "401882735",
+          "id": "401882734",
           "time": "21:00",
-          "home": "Betis",
-          "away": "Deportivo",
+          "home": "Celta",
+          "away": "Valencia",
           "jornada": 20,
           "tv": null,
           "done": false,
@@ -95575,15 +95587,21 @@
           "state": "pre",
           "clock": null,
           "statusText": null,
-          "stadium": "Estadio La Cartuja",
-          "venueCity": "Sevilla",
+          "stadium": "Balaidos",
+          "venueCity": "Vigo",
           "details": null
-        },
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "jornada": 20,
+      "games": [
         {
-          "id": "401882727",
+          "id": "401882729",
           "time": "21:00",
-          "home": "Villarreal",
-          "away": "Alavés",
+          "home": "Racing",
+          "away": "Osasuna",
           "jornada": 20,
           "tv": null,
           "done": false,
@@ -95591,8 +95609,8 @@
           "state": "pre",
           "clock": null,
           "statusText": null,
-          "stadium": "Estadio de la Cerámica",
-          "venueCity": "Villarreal",
+          "stadium": "El Sardineros",
+          "venueCity": "Santander",
           "details": null
         }
       ]
