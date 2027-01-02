@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T16:54:15Z",
+  "lastUpdated": "2027-01-02T16:55:21Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95625,7 +95625,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "80'",
+          "clock": "81'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -96107,6 +96107,15 @@
                 "playerName": "Justin de Haas",
                 "teamName": "Valencia",
                 "text": "Copete"
+              },
+              {
+                "id": "56825517_18",
+                "type": "SUBSTITUTION",
+                "minute": 80,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Valencia",
+                "text": null
               }
             ]
           }
