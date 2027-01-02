@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T16:34:34Z",
+  "lastUpdated": "2027-01-02T16:35:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95625,7 +95625,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "60'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -96055,13 +96055,31 @@
                 "text": "Arnau Martínez"
               },
               {
-                "id": "56823502_12",
+                "id": "56823602_12",
+                "type": "YELLOW_CARD",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": "Pablo Maffeo",
+                "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56823502_13",
                 "type": "SUBSTITUTION",
                 "minute": 60,
                 "extraTime": null,
                 "playerName": "Hugo Duro",
                 "teamName": "Valencia",
                 "text": "Umar Sadiq"
+              },
+              {
+                "id": "56823617_14",
+                "type": "SUBSTITUTION",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": "Ilias Akhomach",
+                "teamName": "Valencia",
+                "text": "Dani Raba"
               }
             ]
           }
