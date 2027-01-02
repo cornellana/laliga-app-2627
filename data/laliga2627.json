@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T13:46:18Z",
+  "lastUpdated": "2027-01-02T13:47:24Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95083,7 +95083,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "45'+1'",
+          "clock": "45'+2'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95475,6 +95475,15 @@
                 "extraTime": null,
                 "playerName": "Julián Alvarez",
                 "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "56811731_7",
+                "type": "GOAL",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Álvaro García",
+                "teamName": "Rayo",
                 "text": null
               }
             ]
@@ -98768,6 +98777,12 @@
       "penalties": null
     },
     {
+      "player": "Álvaro García",
+      "team": "Rayo",
+      "goals": 5,
+      "penalties": null
+    },
+    {
       "player": "Carlos Espí",
       "team": "Real Madrid",
       "goals": 4,
@@ -98824,12 +98839,6 @@
     {
       "player": "Rubén Vargas",
       "team": "Sevilla",
-      "goals": 4,
-      "penalties": null
-    },
-    {
-      "player": "Álvaro García",
-      "team": "Rayo",
       "goals": 4,
       "penalties": null
     },
