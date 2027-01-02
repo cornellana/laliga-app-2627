@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T14:20:44Z",
+  "lastUpdated": "2027-01-02T14:21:50Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95083,7 +95083,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "60'",
+          "clock": "61'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95491,9 +95491,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 60,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Lee Kang-In",
                 "teamName": "Atlético",
-                "text": null
+                "text": "Johnny Cardoso"
+              },
+              {
+                "id": "56813174_11",
+                "type": "SUBSTITUTION",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": "Arnau Ortiz",
+                "teamName": "Atlético",
+                "text": "Jonathan David"
               }
             ]
           }
