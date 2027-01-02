@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T16:01:11Z",
+  "lastUpdated": "2027-01-02T16:02:17Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95625,7 +95625,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "45'",
+          "clock": "45'+1'",
           "statusText": "First Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -96039,7 +96039,7 @@
               {
                 "id": "56820318_6",
                 "type": "YELLOW_CARD",
-                "minute": 45,
+                "minute": 44,
                 "extraTime": null,
                 "playerName": "Dani Requena",
                 "teamName": "Levante",
