@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T14:46:08Z",
+  "lastUpdated": "2027-01-02T14:47:15Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95083,7 +95083,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "86'",
+          "clock": "87'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95590,9 +95590,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 84,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Pedro Díaz",
                 "teamName": "Rayo",
-                "text": null
+                "text": "Unai López"
               }
             ]
           }
