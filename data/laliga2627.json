@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T16:00:04Z",
+  "lastUpdated": "2027-01-02T16:01:11Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95625,7 +95625,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "44'",
+          "clock": "45'",
           "statusText": "First Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -96034,6 +96034,15 @@
                 "extraTime": null,
                 "playerName": "José Gayà",
                 "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56820318_6",
+                "type": "YELLOW_CARD",
+                "minute": 45,
+                "extraTime": null,
+                "playerName": "Dani Requena",
+                "teamName": "Levante",
                 "text": null
               }
             ]
