@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T17:39:22Z",
+  "lastUpdated": "2027-01-02T17:40:28Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -96148,7 +96148,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "8'",
+          "clock": "9'",
           "statusText": "First Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -96205,17 +96205,17 @@
                   "events": null
                 },
                 {
-                  "id": "388601",
-                  "jersey": 4,
-                  "name": "Jon Gorrotxategi",
+                  "id": "236185",
+                  "jersey": 21,
+                  "name": "Yangel Herrera",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "236185",
-                  "jersey": 21,
-                  "name": "Yangel Herrera",
+                  "id": "388601",
+                  "jersey": 4,
+                  "name": "Jon Gorrotxategi",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
