@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T13:21:04Z",
+  "lastUpdated": "2027-01-02T13:22:10Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95081,9 +95081,9 @@
           "jornada": 18,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "state": "in",
-          "clock": "21'",
+          "clock": "22'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95466,6 +95466,15 @@
                 "extraTime": null,
                 "playerName": "Adrià Pedrosa",
                 "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56811146_6",
+                "type": "GOAL",
+                "minute": 21,
+                "extraTime": null,
+                "playerName": "Julián Alvarez",
+                "teamName": "Atlético",
                 "text": null
               }
             ]
@@ -98885,6 +98894,12 @@
       "penalties": null
     },
     {
+      "player": "Julián Alvarez",
+      "team": "Atlético",
+      "goals": 3,
+      "penalties": null
+    },
+    {
       "player": "Karim Adeyemi",
       "team": "FC Barcelona",
       "goals": 3,
@@ -99079,12 +99094,6 @@
     {
       "player": "João Cancelo",
       "team": "FC Barcelona",
-      "goals": 2,
-      "penalties": null
-    },
-    {
-      "player": "Julián Alvarez",
-      "team": "Atlético",
       "goals": 2,
       "penalties": null
     },
