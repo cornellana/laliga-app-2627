@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T15:18:20Z",
+  "lastUpdated": "2027-01-02T15:19:26Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95625,13 +95625,13 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "3'",
+          "clock": "4'",
           "statusText": "First Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
           "details": {
             "homeLineup": {
-              "formation": "4-4-2",
+              "formation": "4-2-3-1",
               "players": [
                 {
                   "id": "141438",
@@ -95674,10 +95674,10 @@
                   "events": null
                 },
                 {
-                  "id": "269339",
-                  "jersey": 20,
-                  "name": "Orio Rey",
-                  "position": "CM-L",
+                  "id": "362752",
+                  "jersey": 6,
+                  "name": "Dani Requena",
+                  "position": "AM",
                   "isStarter": true,
                   "events": null
                 },
@@ -95685,22 +95685,14 @@
                   "id": "317784",
                   "jersey": 8,
                   "name": "Jon Ander Olasagasti",
-                  "position": "CM-R",
-                  "isStarter": true,
-                  "events": null
-                },
-                {
-                  "id": "362752",
-                  "jersey": 6,
-                  "name": "Dani Requena",
                   "position": "LM",
                   "isStarter": true,
                   "events": null
                 },
                 {
-                  "id": "267591",
-                  "jersey": 7,
-                  "name": "Roger Brugué",
+                  "id": "269339",
+                  "jersey": 20,
+                  "name": "Orio Rey",
                   "position": "RM",
                   "isStarter": true,
                   "events": null
@@ -95709,7 +95701,7 @@
                   "id": "346676",
                   "jersey": 21,
                   "name": "Etta Eyong",
-                  "position": "CF-L",
+                  "position": "F",
                   "isStarter": true,
                   "events": null
                 },
@@ -95717,7 +95709,15 @@
                   "id": "311054",
                   "jersey": 9,
                   "name": "Iván Romero",
-                  "position": "CF-R",
+                  "position": "AM-L",
+                  "isStarter": true,
+                  "events": null
+                },
+                {
+                  "id": "267591",
+                  "jersey": 7,
+                  "name": "Roger Brugué",
+                  "position": "AM-R",
                   "isStarter": true,
                   "events": null
                 },
