@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T15:53:30Z",
+  "lastUpdated": "2027-01-02T15:54:35Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95625,8 +95625,8 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "38'",
-          "statusText": "In Progress",
+          "clock": "39'",
+          "statusText": "First Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
           "details": {
@@ -96024,6 +96024,15 @@
                 "minute": 23,
                 "extraTime": null,
                 "playerName": "Umar Sadiq",
+                "teamName": "Valencia",
+                "text": null
+              },
+              {
+                "id": "56820062_5",
+                "type": "YELLOW_CARD",
+                "minute": 37,
+                "extraTime": null,
+                "playerName": "José Gayà",
                 "teamName": "Valencia",
                 "text": null
               }
