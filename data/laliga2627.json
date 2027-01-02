@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T16:58:38Z",
+  "lastUpdated": "2027-01-02T16:59:44Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95625,7 +95625,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "84'",
+          "clock": "85'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -96116,6 +96116,24 @@
                 "playerName": "Filip Ugrinic",
                 "teamName": "Valencia",
                 "text": "Pepelu"
+              },
+              {
+                "id": "56825707_19",
+                "type": "YELLOW_CARD",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": "Jon Ander Olasagasti",
+                "teamName": "Levante",
+                "text": null
+              },
+              {
+                "id": "56825708_20",
+                "type": "SUBSTITUTION",
+                "minute": 85,
+                "extraTime": null,
+                "playerName": "Jeremy Toljan",
+                "teamName": "Levante",
+                "text": "Dominik Prpić"
               }
             ]
           }
