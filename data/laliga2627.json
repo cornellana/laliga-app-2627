@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T14:45:02Z",
+  "lastUpdated": "2027-01-02T14:46:08Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95083,7 +95083,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "85'",
+          "clock": "86'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95584,6 +95584,15 @@
                 "playerName": "Florian Lejeune",
                 "teamName": "Rayo",
                 "text": "Pathé Ciss"
+              },
+              {
+                "id": "56814221_21",
+                "type": "SUBSTITUTION",
+                "minute": 84,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Rayo",
+                "text": null
               }
             ]
           }
