@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T13:15:35Z",
+  "lastUpdated": "2027-01-02T13:16:40Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95083,7 +95083,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "15'",
+          "clock": "16'",
           "statusText": "First Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95458,7 +95458,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56810970_5",
+                "type": "YELLOW_CARD",
+                "minute": 15,
+                "extraTime": null,
+                "playerName": "Adrià Pedrosa",
+                "teamName": "Rayo",
+                "text": null
+              }
+            ]
           }
         },
         {
