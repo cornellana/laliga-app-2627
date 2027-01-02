@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T14:49:27Z",
+  "lastUpdated": "2027-01-02T14:50:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95083,7 +95083,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "89'",
+          "clock": "90'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95593,6 +95593,24 @@
                 "playerName": "Pedro Díaz",
                 "teamName": "Rayo",
                 "text": "Unai López"
+              },
+              {
+                "id": "56814403_22",
+                "type": "SUBSTITUTION",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Robin Le Normand",
+                "teamName": "Atlético",
+                "text": "Alejandro Grimaldo"
+              },
+              {
+                "id": "56814404_23",
+                "type": "SUBSTITUTION",
+                "minute": 88,
+                "extraTime": null,
+                "playerName": "Rodrigo Mendoza",
+                "teamName": "Atlético",
+                "text": "Giuliano Simeone"
               }
             ]
           }
