@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T14:36:09Z",
+  "lastUpdated": "2027-01-02T14:37:16Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95083,7 +95083,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "76'",
+          "clock": "77'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95555,6 +95555,15 @@
                 "minute": 73,
                 "extraTime": null,
                 "playerName": "Giuliano Simeone",
+                "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "56813858_18",
+                "type": "YELLOW_CARD",
+                "minute": 75,
+                "extraTime": null,
+                "playerName": "Pablo Barrios",
                 "teamName": "Atlético",
                 "text": null
               }
