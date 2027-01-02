@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T14:19:38Z",
+  "lastUpdated": "2027-01-02T14:20:44Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95083,7 +95083,7 @@
           "done": false,
           "result": "1-1",
           "state": "in",
-          "clock": "59'",
+          "clock": "60'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95484,6 +95484,15 @@
                 "extraTime": null,
                 "playerName": "Álvaro García",
                 "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56813151_10",
+                "type": "SUBSTITUTION",
+                "minute": 60,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Atlético",
                 "text": null
               }
             ]
