@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T17:42:40Z",
+  "lastUpdated": "2027-01-02T17:43:46Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -96146,9 +96146,9 @@
           "jornada": 18,
           "tv": null,
           "done": false,
-          "result": "0-0",
+          "result": "0-1",
           "state": "in",
-          "clock": "11'",
+          "clock": "12'",
           "statusText": "First Half",
           "stadium": "Reale Arena",
           "venueCity": "San Sebastian",
@@ -96531,7 +96531,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56827383_1",
+                "type": "GOAL",
+                "minute": 11,
+                "extraTime": null,
+                "playerName": "Raúl Moro",
+                "teamName": "Osasuna",
+                "text": null
+              }
+            ]
           }
         },
         {
@@ -100715,6 +100725,12 @@
     },
     {
       "player": "Raúl García",
+      "team": "Osasuna",
+      "goals": 1,
+      "penalties": null
+    },
+    {
+      "player": "Raúl Moro",
       "team": "Osasuna",
       "goals": 1,
       "penalties": null
