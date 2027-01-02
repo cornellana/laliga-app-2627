@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T16:48:47Z",
+  "lastUpdated": "2027-01-02T16:49:53Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95625,7 +95625,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "75'",
+          "clock": "76'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -96098,6 +96098,15 @@
                 "playerName": "Petar Ratkov",
                 "teamName": "Levante",
                 "text": "Karl Etta Eyong"
+              },
+              {
+                "id": "56825024_17",
+                "type": "SUBSTITUTION",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": "Justin de Haas",
+                "teamName": "Valencia",
+                "text": "Copete"
               }
             ]
           }
