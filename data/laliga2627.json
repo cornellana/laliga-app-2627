@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T14:31:45Z",
+  "lastUpdated": "2027-01-02T14:32:51Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95083,7 +95083,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "71'",
+          "clock": "72'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95530,6 +95530,24 @@
                 "playerName": "Gnangoro",
                 "teamName": "Rayo",
                 "text": "Óscar Valentín"
+              },
+              {
+                "id": "56813717_15",
+                "type": "SUBSTITUTION",
+                "minute": 71,
+                "extraTime": null,
+                "playerName": "Dávid Hancko",
+                "teamName": "Atlético",
+                "text": "Julián Alvarez"
+              },
+              {
+                "id": "56813712_16",
+                "type": "YELLOW_CARD",
+                "minute": 72,
+                "extraTime": null,
+                "playerName": "Pathé Ciss",
+                "teamName": "Rayo",
+                "text": null
               }
             ]
           }
