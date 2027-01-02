@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T16:43:20Z",
+  "lastUpdated": "2027-01-02T16:44:26Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95625,7 +95625,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "69'",
+          "clock": "70'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -96080,6 +96080,24 @@
                 "playerName": "Ilias Akhomach",
                 "teamName": "Valencia",
                 "text": "Dani Raba"
+              },
+              {
+                "id": "56824578_15",
+                "type": "SUBSTITUTION",
+                "minute": 69,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Levante",
+                "text": null
+              },
+              {
+                "id": "56824579_16",
+                "type": "SUBSTITUTION",
+                "minute": 69,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Levante",
+                "text": null
               }
             ]
           }
