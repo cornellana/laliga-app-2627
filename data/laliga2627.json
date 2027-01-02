@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T15:35:59Z",
+  "lastUpdated": "2027-01-02T15:37:06Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95625,7 +95625,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "20'",
+          "clock": "21'",
           "statusText": "First Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -96008,7 +96008,17 @@
                 }
               ]
             },
-            "events": null
+            "events": [
+              {
+                "id": "56818455_1",
+                "type": "MISSED_PENALTY",
+                "minute": 21,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Levante",
+                "text": null
+              }
+            ]
           }
         },
         {
