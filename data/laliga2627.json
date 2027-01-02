@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T14:30:39Z",
+  "lastUpdated": "2027-01-02T14:31:45Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95083,7 +95083,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "70'",
+          "clock": "71'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95518,18 +95518,18 @@
                 "type": "SUBSTITUTION",
                 "minute": 69,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Giorgi Tsitaishvili",
                 "teamName": "Rayo",
-                "text": null
+                "text": "Sergio Camello"
               },
               {
                 "id": "56813648_14",
                 "type": "SUBSTITUTION",
                 "minute": 69,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Gnangoro",
                 "teamName": "Rayo",
-                "text": null
+                "text": "Óscar Valentín"
               }
             ]
           }
