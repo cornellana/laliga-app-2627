@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T14:28:27Z",
+  "lastUpdated": "2027-01-02T14:29:33Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95081,9 +95081,9 @@
           "jornada": 18,
           "tv": null,
           "done": false,
-          "result": "1-1",
+          "result": "1-2",
           "state": "in",
-          "clock": "68'",
+          "clock": "69'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95503,6 +95503,15 @@
                 "playerName": "Arnau Ortiz",
                 "teamName": "Atlético",
                 "text": "Jonathan David"
+              },
+              {
+                "id": "56813604_12",
+                "type": "GOAL",
+                "minute": 68,
+                "extraTime": null,
+                "playerName": "Giuliano Simeone",
+                "teamName": "Atlético",
+                "text": null
               }
             ]
           }
@@ -98729,6 +98738,12 @@
       "penalties": 1
     },
     {
+      "player": "Giuliano Simeone",
+      "team": "Atlético",
+      "goals": 6,
+      "penalties": null
+    },
+    {
       "player": "Jude Bellingham",
       "team": "Real Madrid",
       "goals": 6,
@@ -98761,12 +98776,6 @@
     {
       "player": "Gabriel Jesus",
       "team": "FC Barcelona",
-      "goals": 5,
-      "penalties": null
-    },
-    {
-      "player": "Giuliano Simeone",
-      "team": "Atlético",
       "goals": 5,
       "penalties": null
     },
