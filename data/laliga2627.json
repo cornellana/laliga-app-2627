@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T14:38:22Z",
+  "lastUpdated": "2027-01-02T14:39:29Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95083,7 +95083,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "78'",
+          "clock": "79'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95566,6 +95566,24 @@
                 "playerName": "Pablo Barrios",
                 "teamName": "Atlético",
                 "text": null
+              },
+              {
+                "id": "56813955_19",
+                "type": "SUBSTITUTION",
+                "minute": 77,
+                "extraTime": null,
+                "playerName": "Alemão",
+                "teamName": "Rayo",
+                "text": "Álvaro García"
+              },
+              {
+                "id": "56813956_20",
+                "type": "SUBSTITUTION",
+                "minute": 77,
+                "extraTime": null,
+                "playerName": "Florian Lejeune",
+                "teamName": "Rayo",
+                "text": "Pathé Ciss"
               }
             ]
           }
