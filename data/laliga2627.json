@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T16:55:21Z",
+  "lastUpdated": "2027-01-02T16:56:27Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95625,7 +95625,7 @@
           "done": false,
           "result": "0-0",
           "state": "in",
-          "clock": "81'",
+          "clock": "82'",
           "statusText": "Second Half",
           "stadium": "Estadi Ciutat de València",
           "venueCity": "Manises",
@@ -96113,9 +96113,9 @@
                 "type": "SUBSTITUTION",
                 "minute": 80,
                 "extraTime": null,
-                "playerName": null,
+                "playerName": "Filip Ugrinic",
                 "teamName": "Valencia",
-                "text": null
+                "text": "Pepelu"
               }
             ]
           }
