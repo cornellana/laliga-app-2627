@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T14:32:51Z",
+  "lastUpdated": "2027-01-02T14:33:57Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95083,7 +95083,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "72'",
+          "clock": "73'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95547,6 +95547,15 @@
                 "extraTime": null,
                 "playerName": "Pathé Ciss",
                 "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56813739_17",
+                "type": "YELLOW_CARD",
+                "minute": 73,
+                "extraTime": null,
+                "playerName": "Giuliano Simeone",
+                "teamName": "Atlético",
                 "text": null
               }
             ]
