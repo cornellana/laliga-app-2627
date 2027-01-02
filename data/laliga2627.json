@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T14:29:33Z",
+  "lastUpdated": "2027-01-02T14:30:39Z",
   "season": "2026-27",
   "matchDays": [
     {
@@ -95083,7 +95083,7 @@
           "done": false,
           "result": "1-2",
           "state": "in",
-          "clock": "69'",
+          "clock": "70'",
           "statusText": "Second Half",
           "stadium": "Estadio de Vallecas",
           "venueCity": "Madrid",
@@ -95511,6 +95511,24 @@
                 "extraTime": null,
                 "playerName": "Giuliano Simeone",
                 "teamName": "Atlético",
+                "text": null
+              },
+              {
+                "id": "56813647_13",
+                "type": "SUBSTITUTION",
+                "minute": 69,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Rayo",
+                "text": null
+              },
+              {
+                "id": "56813648_14",
+                "type": "SUBSTITUTION",
+                "minute": 69,
+                "extraTime": null,
+                "playerName": null,
+                "teamName": "Rayo",
                 "text": null
               }
             ]
